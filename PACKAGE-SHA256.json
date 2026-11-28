@@ -9,9 +9,14 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     {
+      "path": ".github/workflows/checks.yml",
+      "bytes": 960,
+      "sha256": "178d41a35764b140f431cc44bc0cc300796908d8200b8a6c795a6e85c86f0545"
+    },
+    {
       "path": ".gitignore",
-      "bytes": 25,
-      "sha256": "65c449a9610b8dd8255e76529e5ec9bd335bad7b743b30650a626c55b7b280d1"
+      "bytes": 381,
+      "sha256": "6b64d1842950ef10d09414da31941b309000b8429b6b77ccc185ffe25a6a439c"
     },
     {
       "path": ".serena/.gitignore",
