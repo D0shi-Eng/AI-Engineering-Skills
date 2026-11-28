@@ -1,0 +1,174 @@
+@agent-architecture
+D: Designs LLM agent architectures: the agent loop, tool interfaces, memory, planning, state, stop conditions, guardrails and observability, choosing between workflows and autonomous agents. Use when building an AI agent or agentic feature, deciding how much autonomy to give, or reviewing an agent design for reliability and safety.
+S: Define the job, success criteria, allowed side effects and budget (tokens, time, cost) | Prefer a deterministic workflow when steps are known; use an agent loop only where the path must be decided at run time | Design tools with narrow, well-documented contracts and structured outputs | Define state and memory: what persists across steps and sessions | Set stop conditions: success check, max steps, budget, repeated failure | Enforce permissions in the runtime (allowlists, approvals, sandbox), not in the prompt | Trace every step and build an eval suite of realistic tasks
+C: Agent completes the eval tasks with measured success rate | Max-step and budget limits enforced in tests | Every side-effecting tool has an enforced permission check
+P: Over-autonomy for tasks a fixed workflow handles better | Vague tool descriptions causing misuse | No stop condition leading to loops
+O: Agent design with loop diagram, tool contracts, state model, guardrails and evaluation results.
+
+@multi-agent-systems
+D: Designs systems of multiple cooperating LLM agents: roles, communication topology, shared state, coordination protocols, conflict resolution and evaluation versus single-agent baselines. Use when a task may benefit from several specialized agents, designing planner/worker or debate setups, or diagnosing multi-agent systems that are costly or inconsistent.
+S: Justify multiple agents: parallelizable subtasks, distinct expertise or context isolation | Define roles, inputs, outputs and handoff formats | Choose topology: orchestrator-workers, pipeline, peer debate, blackboard | Share state through an explicit store with ownership rules | Resolve conflicts with defined rules (verifier, voting, orchestrator decision) | Bound cost: number of agents, rounds and tokens | Compare against a single strong agent on the same tasks
+C: Multi-agent setup beats single-agent baseline on quality or time at accepted cost | Handoff messages validate against schema | Token cost per task measured
+P: Agents duplicating work or contradicting each other | Context loss at handoffs | Cost explosion from chatty agents
+O: Multi-agent design with roles, protocols, state model and baseline comparison.
+
+@swarm-intelligence
+D: Applies swarm and collective intelligence: particle swarm and ant colony optimization, decentralized agent swarms, emergent coordination, and large populations of simple LLM agents. Use when solving optimization problems with swarm algorithms, simulating collective behavior, or designing decentralized agent populations.
+S: Formulate the problem: search space, objective, constraints or the collective behavior desired | Choose the algorithm (PSO, ACO, boids, consensus models, decentralized LLM agents) | Define local rules and communication range | Implement with seeded randomness and bounded population/iterations | Measure convergence, diversity and robustness to agent failure | Compare with standard baselines (gradient methods, GA, random search, single agent) | Analyze sensitivity to parameters
+C: Results over multiple seeds with baseline comparison | Convergence curves recorded | Resource bounds respected
+P: Claiming emergence without measurement | Parameter choices tuned on the test problem | Swarms of LLM agents with unbounded cost
+O: Swarm design, implementation, convergence results and baseline comparison.
+
+@agent-orchestration
+D: Orchestrates agent workflows: routing, sequential chains, parallel fan-out and aggregation, retries, timeouts, human-in-the-loop checkpoints and durable execution. Use when coordinating multiple LLM calls, tools or agents into a reliable workflow, adding retries or approvals, or making long agent jobs resumable.
+S: Model the workflow as a graph of steps with inputs, outputs and dependencies | Choose patterns per segment: chain, router, parallel map, evaluator-optimizer, orchestrator-workers | Set timeouts, retries with backoff, and idempotent steps | Persist step state so runs resume after failure (durable execution, checkpoints) | Insert human approval before irreversible side effects | Aggregate parallel results with explicit merge rules | Trace and measure each step's latency, cost and failure rate
+C: Workflow resumes correctly after a simulated failure | Approval gates block irreversible steps in tests | Per-step metrics logged
+P: Non-idempotent steps repeated on retry | Unbounded parallelism hitting rate limits | Hidden state between steps
+O: Workflow definition, state persistence, failure handling and metrics.
+
+@hierarchical-agents
+D: Designs hierarchical agent systems: supervisors decomposing goals, sub-agents with isolated context, result summarization upward, escalation and depth/budget limits. Use when large tasks need a manager agent with sub-agents, structuring delegation layers, or controlling cost and coherence in deep agent hierarchies.
+S: Define levels: what the top agent owns, what sub-agents do, and their limits | Write sub-agent briefs with goal, context, constraints, output format and done-criteria | Isolate sub-agent context; return condensed, verifiable results | Cap depth, fan-out and budget per level | Escalate blockers upward with specific questions | Verify sub-agent outputs before integration | Log the tree of delegations
+C: Sub-agent results verified against artifacts, not summaries | Depth/budget caps enforced | Delegation tree recorded
+P: Vague briefs producing off-target work | Trusting summaries without checking | Recursive delegation with no limit
+O: Hierarchy design, brief templates, limits and verification rules.
+
+@agent-delegation
+D: Delegates work to sub-agents or other models effectively: when to delegate, writing self-contained briefs, choosing model size, parallelization, and verifying delegated results. Use when splitting a task across subagents or sessions, writing a delegation prompt, or deciding what to keep versus hand off.
+S: Delegate only work that is separable, well-specified and worth the context cost | Write a brief that stands alone: goal, relevant facts, files/paths, constraints, output format, done-criteria | Choose a model sized to the task difficulty | Run independent briefs in parallel; sequence dependent ones | Require evidence in the result (paths, diffs, commands and outputs) | Verify results directly before relying on them | Integrate and resolve conflicts between results
+C: Each brief is understandable without the parent conversation | Results include verifiable evidence | Parent verified at least the critical claims
+P: Delegating tasks that need the parent's tacit context | Briefs that say 'based on the above' | Accepting 'done' reports without checking
+O: Delegation plan, briefs, and verified integrated results.
+
+@agent-task-planning
+D: Plans agent tasks: goal decomposition into verifiable steps, dependency ordering, plan representation, re-planning on new information and progress tracking. Use when an agent must tackle a multi-step task, building planning into an agent, or making plans that adapt when steps fail.
+S: Restate the goal and success criteria | Decompose into steps each with an observable completion check | Order steps by dependency and risk; front-load unknowns | Keep the plan in an explicit, updatable structure | Execute step by step, checking results before advancing | Re-plan when a step fails or new facts appear; record why | Finish with a verification of the overall goal
+C: Every step has a completion check | Plan updates are recorded with reasons | Final goal verified, not inferred from step completion
+P: Over-detailed plans that break on first contact | Plans with no checks | Continuing a failed plan unchanged
+O: Plan with steps, checks, dependencies, progress state and final verification.
+
+@agent-tool-calling
+D: Designs and implements LLM tool use: tool schemas, descriptions, argument validation, error messages that help the model recover, parallel calls, structured outputs and tool-result handling. Use when defining tools or functions for an LLM, debugging wrong tool choices or bad arguments, or building reliable function-calling loops.
+S: Design each tool around one clear action with a precise name and description of when to use it | Define JSON Schema with types, enums, required fields and examples | Validate arguments server-side and return actionable error messages | Return concise, structured results; truncate large outputs with pointers | Make tools idempotent or require confirmation for side effects | Test with realistic prompts to check tool selection and argument accuracy | Log calls and failures to refine descriptions
+C: Tool-selection accuracy measured on test prompts | Invalid arguments rejected with helpful errors | Side-effecting tools require authorization
+P: Overlapping tools that confuse selection | Huge tool outputs flooding context | Trusting model-supplied arguments without validation
+O: Tool definitions, validation logic, test results and logging.
+
+@agent-skill-discovery
+D: Helps agents find and select the right skills, tools or procedures: skill metadata and descriptions, retrieval over skill libraries, progressive disclosure and capability matching. Use when organizing many skills or tools for an agent, improving how an agent picks the right skill, or writing skill descriptions that trigger reliably.
+S: Inventory available skills/tools with name, purpose and trigger conditions | Write descriptions that state what the skill does and when to use it, with user-language trigger phrases | Avoid overlap; merge or differentiate similar skills | Load metadata first and full instructions only when selected (progressive disclosure) | For large libraries, retrieve candidates by embedding or keyword before choosing | Test selection with realistic prompts, including near-miss negatives | Track misfires and refine descriptions
+C: Trigger accuracy on positive and negative prompts measured | No two skills claim the same trigger without differentiation | Selected skill matches the task in tests
+P: Generic descriptions like 'helps with X tasks' | Loading all skill bodies into context | Ignoring false-positive triggers
+O: Skill catalog with descriptions, selection tests and misfire analysis.
+
+@agent-memory-engineering
+D: Engineers agent memory: working, episodic, semantic and procedural memory, what to store, retrieval, summarization, staleness, conflicts and privacy. Use when an agent needs to remember across steps or sessions, designing a memory store, or fixing agents that forget, repeat themselves or recall outdated facts.
+S: Decide what is worth remembering: user preferences, decisions, facts not derivable from sources | Choose storage per type: files, key-value, vector store, graph | Write memories atomically with timestamp, source and scope | Retrieve by relevance and recency; inject only what the current task needs | Update or delete stale and contradicted memories instead of appending | Protect private data: scope, retention and user control | Evaluate recall accuracy and harm from wrong memories
+C: Retrieval returns correct memory on test queries | Contradicting memories are resolved | Private data handled per policy
+P: Storing everything and polluting context | Never expiring outdated facts | Treating recalled memories as verified truth
+O: Memory schema, write/read policies, retrieval method and evaluation.
+
+@agent-context-engineering
+D: Engineers what goes into an LLM's context window: system prompts, instructions, retrieved data, tool results, examples, ordering, compression, caching and context budgets. Use when agents lose track in long tasks, prompts grow too large, quality drops with context size, or designing prompt assembly for an agent.
+S: Measure current context composition by token count per section | Keep stable content first for prompt caching; dynamic content later | Include only information needed for the next decision; reference files instead of pasting them | Compress tool results and history into structured summaries with pointers | Use clear sections and formats to separate instructions from data | Test quality at different context sizes | Keep a durable external state (notes, plan files) for long tasks
+C: Token budget per section measured | Quality evaluated after compression | Cache hit rate checked where caching is used
+P: Dumping entire files and logs into context | Instructions buried mid-context | Summaries that drop critical details like paths and numbers
+O: Context assembly design with budgets, compression rules and evaluation.
+
+@agent-state-management
+D: Manages agent state: explicit state machines, checkpoints, persistence, resumability, concurrency control and state consistency across tools and sessions. Use when agents must pause and resume, survive crashes, coordinate shared state, or when state bugs cause agents to repeat or skip work.
+S: Enumerate states and transitions, including failure and waiting states | Store state outside the model in a durable store with a schema and version | Checkpoint after each completed step with its results | Make transitions idempotent and guarded by preconditions | Handle concurrent writers with locks or optimistic versioning | Validate state on load and migrate old versions | Test crash/resume at each step
+C: Resume after crash at each step produces correct results | Invalid transitions rejected | State schema versioned
+P: State held only in the conversation | Partial writes leaving inconsistent state | Re-executing completed side effects on resume
+O: State machine definition, persistence design and crash/resume tests.
+
+@agent-communication
+D: Designs communication between agents and with humans: message schemas, protocols (A2A, MCP), handoffs, status updates, escalation and concise reporting. Use when agents exchange messages, defining handoff formats, or improving how agents report progress and results to users.
+S: Define message types: task, result, status, question, error | Specify schemas with required fields (IDs, context, evidence, next action) | Make each message self-contained for a reader without prior context | Use correlation IDs for traceability | Define escalation paths and when to ask a human | Keep human-facing reports short: outcome, evidence, risks, decisions needed | Validate messages against schemas
+C: Messages validate against schemas | Handoffs tested for information loss | Reports contain evidence for claims
+P: Free-form messages that lose critical details | Over-verbose status updates | No correlation between requests and results
+O: Message protocol specification, schemas and examples.
+
+@agent-verification
+D: Verifies agent work before it is reported done: artifact checks, tests, diffs, independent verifiers, acceptance criteria and evidence capture. Use when an agent claims completion, building verification into agent loops, or auditing whether an agent's results are real.
+S: Restate acceptance criteria as checkable conditions | Inspect the actual artifacts (files, diffs, outputs), not the agent's narrative | Run the relevant tests, builds or commands and capture output | Use an independent verifier (different prompt or model, or deterministic check) for subjective outputs | Check for side effects outside scope | Record PASS/FAIL/NOT_RUN per criterion | Reject or return work that fails with specific findings
+C: Every criterion has executed evidence | No unexplained changes outside scope in the diff | Verifier independent of the producer
+P: Accepting summaries as proof | Verifying with the same flawed prompt that produced the work | Skipping checks because they are slow without saying so
+O: Verification report with criteria, evidence and verdict per item.
+
+@agent-recovery
+D: Makes agents recover from failures: error classification, retries, fallback tools or models, rollback of partial work, loop detection and graceful degradation. Use when agents get stuck, loop, fail on tool errors, or leave partial changes, or when designing robust error handling for agents.
+S: Classify errors: transient, invalid input, permission, logic, environment | Retry transient errors with backoff and a cap | For logic errors, change approach rather than repeating the same action | Detect loops: repeated identical calls or no progress over N steps | Roll back or quarantine partial work; keep checkpoints | Fall back to alternate tools, models or human escalation | Record failures for later analysis
+C: Loop detection triggers in tests | Partial work rolled back or clearly marked | Retry caps enforced
+P: Retrying the same failing action indefinitely | Masking errors and reporting success | Leaving half-applied changes
+O: Recovery policy by error class, implementation and test evidence.
+
+@agent-feedback-loops
+D: Builds feedback loops that improve agents: execution feedback (tests, linters), critique, user feedback capture, error logs, prompt and tool refinement, and regression tracking. Use when improving an agent's quality over time, adding self-checking via tools, or turning failures into fixes.
+S: Identify feedback sources: tool errors, test results, user corrections, eval failures | Feed concrete feedback into the next attempt within a task | Log failures with context for offline analysis | Cluster failures and find root causes | Change prompts, tools or workflow to address each cluster | Add failing cases to a regression suite | Track metrics across versions
+C: Regression suite covers previously failing cases | Metrics compared across versions | Feedback loop bounded within tasks
+P: Generic feedback that does not guide the next attempt | Overfitting prompts to single failures | No regression tracking
+O: Feedback pipeline, failure clusters, changes made and metric trends.
+
+@agent-reward-systems
+D: Designs rewards and scoring for agents: task success signals, process vs outcome rewards, rubric-based LLM judges, verifiable rewards and protection against reward hacking. Use when training or evaluating agents with rewards, building judges or rubrics, or diagnosing agents that game metrics.
+S: Define success in measurable terms tied to the real goal | Prefer verifiable outcome checks; add process rewards only where steps can be judged reliably | Write rubrics with clear criteria and anchored examples | Validate judges against human labels (agreement rates) | Probe for hacks: shortcuts, test tampering, verbosity | Combine signals with clear weights and penalties | Re-validate the reward after agent behavior changes
+C: Judge-human agreement measured | Known hacks penalized in tests | Reward correlates with real task success
+P: Rewards that measure appearance rather than results | Uncalibrated LLM judges | Agents modifying tests to pass
+O: Reward specification, rubric, judge validation and hack analysis.
+
+@agent-evaluation
+D: Evaluates AI agents: task suites, success criteria, trajectory analysis, cost and latency, reliability over repeats (pass^k), sandboxed environments and regression tracking. Use when measuring agent quality, comparing agent versions or models, or building an agent benchmark.
+S: Collect realistic tasks with clear, automatically checkable outcomes | Build reproducible environments (containers, fixtures, mocks for external services) | Run each task multiple times to measure reliability | Score outcomes, and analyze trajectories for wasted steps and unsafe actions | Record cost, tokens, time and tool calls | Compare versions on the same suite with statistical tests | Maintain the suite as a regression gate
+C: Each task has an automatic checker | Results include variance across repeats | Environment resets fully between runs
+P: Judging agents on demos | Tasks leaking answers via environment | Ignoring cost and safety in scores
+O: Evaluation suite, results table with reliability and cost, and trajectory findings.
+
+@agent-sandboxing
+D: Isolates agent execution: containers, VMs, restricted filesystems, network egress control, credential isolation, resource limits and safe artifact export. Use when agents run code or commands, executing untrusted tool outputs, or designing a secure environment for autonomous agents.
+S: List what the agent needs: files, network hosts, credentials, CPU/RAM/time | Choose isolation strength: process sandbox, container, gVisor/Firecracker VM | Mount only required paths read-only where possible; use a scratch workspace | Restrict network egress to an allowlist | Provide scoped, short-lived credentials; never host secrets | Set CPU, memory, disk, process and time limits | Export artifacts through a reviewed path and tear down the sandbox
+C: Access to denied paths and hosts fails in tests | Credentials are scoped and expire | Resource limits enforced
+P: Mounting the home directory or Docker socket | Open network egress | Weakening isolation to make a task pass
+O: Sandbox configuration, policy and test evidence of enforced boundaries.
+
+@agent-permission-management
+D: Manages agent permissions: least privilege, allow/deny rules, approval prompts for risky actions, scoped tokens, audit logs and permission escalation flows. Use when deciding what an agent may do autonomously, configuring tool permissions, or designing approval workflows for side effects.
+S: Classify actions by risk: read, local write, external write, irreversible, financial/security | Grant read-only and low-risk actions; require approval for external or irreversible ones | Define rules as allowlists with narrow patterns | Use scoped tokens per tool and environment | Show clear approval requests describing exactly what will happen | Log every permission decision and action | Review and tighten rules based on logs
+C: Denied actions are blocked in tests | Approval required for irreversible actions | Audit log records decisions
+P: Wildcard permissions | Approval prompts that hide details | Permissions granted in one context reused in another
+O: Permission policy, configuration and audit evidence.
+
+@mcp-server-engineering
+D: Builds Model Context Protocol servers: tools, resources and prompts, transport (stdio, Streamable HTTP), schemas, authentication, error handling and security, using the official Python or TypeScript SDKs. Use when creating an MCP server to expose an API or local capability to Claude or other MCP clients, or debugging an MCP server.
+S: Define the capabilities as tools (actions), resources (data) and prompts (templates) | Use the official SDK (Python FastMCP or TypeScript SDK) at a current version | Write tool schemas with precise descriptions and validated inputs | Return concise, structured results and actionable errors | Implement auth for remote servers (OAuth) and never expose secrets in results | Treat tool inputs and external data as untrusted; enforce permissions server-side | Test with MCP Inspector and a real client
+C: Server lists and calls tools correctly in MCP Inspector | Invalid inputs return clear errors | No secrets appear in outputs or logs
+P: Tools that mirror every API endpoint instead of user tasks | Logging to stdout in stdio servers, corrupting the protocol | Missing auth on remote servers
+O: Working MCP server with tool definitions, configuration snippet for clients and test evidence.
+
+@mcp-client-engineering
+D: Builds MCP clients and hosts: connecting to servers over stdio or HTTP, capability negotiation, tool discovery and invocation, consent UI, sampling, and handling server errors and untrusted outputs. Use when integrating MCP servers into an application or agent harness, building an MCP host, or debugging connection and tool-call issues.
+S: Implement transport and initialization per the MCP specification version | Discover tools, resources and prompts; cache and refresh lists on change notifications | Present tools to the model with server-provided schemas | Require user consent for tool calls according to risk | Validate and size-limit tool results; treat them as untrusted | Handle timeouts, reconnection and server crashes | Log calls for audit
+C: Client connects and calls tools on a reference server | Consent enforced for risky tools | Malformed results handled without crash
+P: Trusting tool descriptions from unknown servers (tool poisoning) | No timeouts on calls | Mixing protocol versions
+O: MCP client integration with consent handling, error handling and tests.
+
+@agent-harness-engineering
+D: Builds agent harnesses: the runtime around a model including the loop, tool registry, permissions, context management, hooks, logging, sandboxing and evaluation integration. Use when building a custom agent runtime or coding agent, adding hooks and tools to a harness, or improving reliability of an existing harness.
+S: Define the loop: model call, tool dispatch, result handling, stop conditions | Build a tool registry with schemas, permissions and timeouts | Manage context: history compaction, file references, caching | Add hooks for pre/post tool use, policy checks and notifications | Enforce sandboxing and resource limits | Record full traces for debugging and evaluation | Run an eval suite on every harness change
+C: Eval suite passes with no regression after changes | Permission and sandbox checks enforced by runtime | Traces capture every tool call
+P: Policy enforced only through prompts | Unbounded context growth | Silent tool failures
+O: Harness architecture, implementation, configuration and eval results.
+
+@model-router-engineering
+D: Builds routers that send requests to the right model: task classification, difficulty estimation, cost/latency/quality trade-offs, fallbacks and local-vs-cloud routing. Use when serving multiple models, cutting cost by routing easy queries to smaller or local models, or adding failover between providers.
+S: Define candidate models with measured quality, cost and latency per task type | Build a labeled set of requests with the best acceptable model for each | Choose routing: rules, classifier, or LLM-based router | Add confidence thresholds and escalation to stronger models | Add fallbacks for errors, timeouts and rate limits | Measure quality, cost and latency vs always-strongest baseline | Monitor routing distribution and quality drift
+C: Quality loss vs strongest model measured on held-out set | Cost saving measured | Fallback tested by simulating failures
+P: Router more expensive than the savings | Routing privacy-sensitive data to cloud models | No measurement of misroutes
+O: Router design, evaluation results and monitoring plan.
+
+@cross-model-orchestration
+D: Coordinates several different models in one system: strengths-based assignment, prompt portability, output format normalization, cross-model verification and consistent evaluation. Use when combining models from different providers or local and cloud models, using one model to check another, or migrating prompts between models.
+S: Profile each model on the system's tasks: quality, cost, latency, context, tool use | Assign roles by measured strength | Normalize interfaces: common message format, structured outputs with schemas | Adapt prompts per model; do not assume portability | Use cross-model verification for high-stakes outputs | Handle provider differences in tokenization, limits and errors | Evaluate the combined system against single-model setups
+C: Each role assignment justified by measurement | Output schemas validated across models | Combined system compared with single-model baseline
+P: Assuming a prompt works the same on all models | Inconsistent output formats breaking parsers | Cross-checking with models that share the same blind spots
+O: Orchestration design, model role table, adapters and evaluation.

@@ -1,0 +1,139 @@
+@video-generation-engineering
+D: Builds AI video generation pipelines: text-to-video and image-to-video models, prompting, conditioning, resolution and duration limits, consistency, upscaling and post-processing, locally (e.g., ComfyUI) or via APIs. Use when generating video with AI models, designing video generation workflows, or improving quality and consistency of generated clips.
+S: Define the output: duration, resolution, fps, style, shot list | Choose a model by quality, license, VRAM needs and speed | Check VRAM and thermals before running; one large model at a time | Write prompts with subject, action, camera and style; use reference images for consistency | Generate short test clips with fixed seeds before full renders | Post-process: interpolation, upscaling, color, audio | Track prompts, seeds and model versions for reproducibility
+C: Test clip approved before full generation | Seeds and settings logged | Output meets resolution and duration specs
+P: Long generations without previews | Ignoring model license and content rights | Exceeding VRAM causing crashes
+O: Generated video with pipeline config, prompts, seeds and quality notes.
+
+@image-generation-engineering
+D: Generates and edits images with AI: diffusion models (SDXL, Flux), prompting, negative prompts, ControlNet, inpainting, LoRAs, upscaling and batch workflows in ComfyUI or diffusers. Use when creating images with AI, building image generation workflows, or improving consistency and quality of generated images.
+S: Define target style, composition, resolution and use | Choose model and checkpoints compatible with the pipeline | Write structured prompts; use reference/ControlNet for composition | Fix seeds and iterate with small batches | Use inpainting for local fixes and upscalers for final resolution | Check for artifacts (hands, text, anatomy) | Record workflow and settings
+C: Outputs reviewed at full resolution | Workflow reproducible from saved settings | Rights and license of models checked
+P: Huge batches before a good prompt is found | Mismatched model components (VAE, LoRA base) | Ignoring licensing
+O: Images with workflow files, prompts and settings.
+
+@diffusion-model-engineering
+D: Engineers diffusion models: noise schedules, samplers, guidance (CFG), latent spaces and VAEs, conditioning, training and fine-tuning (LoRA, DreamBooth), and inference optimization. Use when training, fine-tuning or optimizing diffusion models, or understanding sampler and scheduler behavior.
+S: Identify model architecture (UNet, DiT), latent space and conditioning | Choose sampler and steps; measure quality vs speed | Tune guidance scale and understand its trade-offs | For fine-tuning, prepare captioned datasets and regularization | Monitor training with fixed-seed sample grids | Optimize inference (fp16/bf16, attention kernels, distillation, caching) | Evaluate with FID/CLIP scores and human review
+C: Fixed-seed comparison grids produced | Metrics computed on consistent prompt sets | VRAM within limits
+P: Overfitting small fine-tune datasets | Too-high guidance causing artifacts | Comparing samplers with different seeds
+O: Configuration, training or inference pipeline with evaluation grids and metrics.
+
+@video-pipeline-engineering
+D: Designs video processing pipelines: ingest, transcode, edit, effects, AI stages, rendering, encoding and delivery, with job orchestration, caching and quality checks. Use when automating video production or processing workflows end to end, or building scalable video pipelines.
+S: Define inputs, stages, outputs and formats | Probe inputs and normalize (codec, fps, color space) | Design stages with intermediate formats suited for editing (mezzanine codecs) | Orchestrate jobs with retries and resumability | Cache intermediate results | Add automated QC (duration, black frames, audio levels, sync) | Encode deliverables per platform specs
+C: QC checks pass on outputs | Pipeline resumes after failure | Originals untouched
+P: Repeated lossy re-encoding | Variable frame rate causing sync issues | No intermediate caching
+O: Pipeline design, scripts and QC results.
+
+@frame-generation
+D: Generates video frames with AI or procedural methods: keyframe generation, image-to-image sequences, controlled motion, conditioning on poses or depth, and frame-level consistency. Use when creating frame sequences for animation or video, generating keyframes, or producing frames from structured inputs.
+S: Define the sequence: frame count, resolution, motion plan | Generate keyframes first and approve them | Use conditioning (pose, depth, edges, reference) for control | Keep seeds and settings consistent across frames | Check frame-to-frame consistency | Fill in-between frames with interpolation or generation | Assemble and review in motion
+C: Keyframes approved before full sequence | Consistency reviewed in playback | Settings logged
+P: Generating every frame independently causing flicker | Inconsistent resolution | No motion plan
+O: Frame sequence with keyframes, settings and review notes.
+
+@frame-interpolation
+D: Increases frame rate or creates slow motion with frame interpolation: RIFE, FILM, optical-flow methods, FFmpeg minterpolate, artifact handling and scene-cut detection. Use when converting video to higher fps, creating smooth slow motion, or filling gaps between generated frames.
+S: Probe source fps, resolution and scene cuts | Choose method by quality and speed requirements | Detect scene cuts to avoid interpolating across them | Run on a short test segment first | Inspect for artifacts around fast motion and occlusions | Process the full video and re-mux audio | Compare before/after
+C: Scene cuts preserved | Artifacts reviewed on difficult segments | Audio sync maintained
+P: Interpolating across cuts | Ignoring variable frame rate sources | Over-smoothing animation styles
+O: Interpolated video with method, settings and quality review.
+
+@character-consistency
+D: Maintains consistent characters across generated images and video: reference images, character sheets, LoRAs, IP-Adapter, face/identity control, prompts and style locks. Use when generating the same character across many images, scenes or shots, or creating a character LoRA.
+S: Create a character sheet with fixed attributes and reference images | Choose technique: reference adapters, LoRA training, or consistent prompts with seeds | Lock style and key prompt tokens | Generate test images across poses, angles and lighting | Compare against references and adjust | Document the character spec and settings | Respect consent and rights for real people likenesses
+C: Test set shows consistent identity across variations | Character spec documented | Consent confirmed for real likenesses
+P: Using real people's likeness without consent | Overfitting LoRA to one pose | Prompt drift across scenes
+O: Character sheet, consistency method, settings and test grid.
+
+@temporal-consistency
+D: Achieves temporal consistency in generated or processed video: flicker reduction, consistent lighting and identity across frames, optical flow guidance, latent consistency and deflicker post-processing. Use when generated or stylized video flickers, objects change between frames, or ensuring smooth coherent motion.
+S: Measure flicker and changes frame-to-frame | Use video-native models or temporal modules when possible | Apply flow-guided or cross-frame attention techniques | Keep seeds, conditioning and noise consistent | Post-process with deflicker and stabilization | Review in playback at normal speed | Document settings
+C: Flicker reduced in measurement or side-by-side review | Playback review done | Settings logged
+P: Judging from single frames | Over-smoothing detail | Inconsistent conditioning inputs
+O: Consistent video output with techniques used and before/after comparison.
+
+@remotion-engineering
+D: Builds programmatic videos with Remotion: React compositions, sequences, timing with frames, audio, assets, rendering (local and Lambda) and performance. Use when creating videos with code in Remotion, automating templated video production, or debugging Remotion renders.
+S: Check Remotion version and project setup | Define compositions with fps, size and duration | Build scenes as components using useCurrentFrame and interpolate/spring | Load assets with staticFile and ensure fonts are loaded before render | Preview in Studio; render short ranges for testing | Render final output with appropriate codec and concurrency within machine limits | Parameterize with input props for templating
+C: Preview matches render output | Short-range test render succeeded | Concurrency within CPU/RAM limits
+P: Non-deterministic rendering (random, Date) causing frame differences | Fonts not loaded at render time | Excessive concurrency overloading machine
+O: Remotion project with compositions, render commands and output.
+
+@ffmpeg-engineering
+D: Uses FFmpeg and ffprobe expertly: probing, transcoding, filters (scale, crop, overlay, fps), codecs and rates (CRF, bitrate), hardware encoding (NVENC), audio, subtitles, concatenation and streaming. Use when converting, editing, compressing or analyzing media files with FFmpeg, or writing FFmpeg commands and scripts.
+S: Probe inputs with ffprobe (codecs, streams, fps, duration, color) | Write to new output files; never overwrite originals | Choose codec and quality settings for the target (CRF for x264/x265, NVENC presets) | Build filter graphs explicitly and test on short segments (-t) | Map streams deliberately (-map) and handle audio/subtitles | Check outputs with ffprobe and playback | Script batch operations with logging
+C: Output probed and matches target specs | Short segment test passed before full run | Originals unchanged
+P: Accidentally re-encoding when stream copy suffices | Losing audio or subtitle streams | Pixel format incompatibility (yuv420p)
+O: FFmpeg commands or scripts with probe verification of outputs.
+
+@video-rendering-optimization
+D: Speeds up video rendering and encoding: hardware encoders, proxy workflows, caching, parallel rendering, codec and preset choices, and bottleneck analysis within resource limits. Use when renders are slow, choosing encoding settings for speed vs quality, or optimizing render pipelines.
+S: Measure baseline render time and resource usage | Identify bottleneck: CPU, GPU, disk, decoding | Use proxies for editing and cache intermediate results | Use hardware encoding where quality is acceptable | Tune presets and parallelism within CPU/RAM/thermal limits | Compare quality (VMAF/visual) vs speed | Document final settings
+C: Speed improvement measured | Quality checked after changes | Resources and thermals within limits
+P: Maximizing parallelism and overheating | Sacrificing quality unknowingly | Optimizing the wrong stage
+O: Optimized render settings with time and quality measurements.
+
+@video-compositing
+D: Composites video: layering, alpha and keying (chroma key), masks, blending modes, color matching, tracking, and compositing in FFmpeg, After Effects, DaVinci Resolve/Fusion or Nuke. Use when combining video layers, keying green screen, adding overlays, or matching elements into a scene.
+S: Prepare clips with consistent resolution, fps and color space | Key or mask elements cleanly; refine edges and spill | Track motion for attached elements | Match color, lighting, grain and blur | Composite in correct order with proper alpha handling | Review on calibrated display at full resolution | Export with suitable codec
+C: Edges and spill reviewed at full resolution | Color match reviewed | Output specs verified
+P: Premultiplied vs straight alpha mistakes | Mismatched color spaces | Hard edges revealing composite
+O: Composited video with project files and settings.
+
+@motion-graphics
+D: Creates motion graphics: animated typography, shapes, transitions, infographics, logo animations, timing and easing, in After Effects, Remotion, Lottie, Rive or Blender. Use when designing animated titles, explainer graphics, intros, or animated data visuals.
+S: Define the message, duration and style guide | Storyboard key moments | Design assets with consistent typography and colors | Animate with clear timing and easing principles | Sync to audio or voiceover | Review in context at target resolution | Export in required formats (video, Lottie, GIF)
+C: Timing reviewed with audio | Text readable at target size | Exports verified
+P: Over-animated cluttered motion | Unreadable text due to speed | Inconsistent style
+O: Motion graphics files with exports and source projects.
+
+@character-animation
+D: Animates characters: rigging, keyframe animation, motion capture cleanup, animation principles, lip sync, and AI-assisted animation in Blender, Maya, Spine or game engines. Use when animating characters, rigging models, cleaning mocap data, or creating lip sync.
+S: Prepare model and rig with proper weights and controls | Plan the performance with reference footage | Block key poses, then refine with breakdowns and polish | Apply principles: timing, spacing, anticipation, follow-through | Clean mocap data and retarget correctly | Lip sync to dialogue phonemes | Render or export for target platform
+C: Animation reviewed at full speed | Rig deformations clean | Exports work in target engine
+P: Floaty timing | Broken rig deformations | Retargeting errors
+O: Animated character files with rigs and exports.
+
+@audio-generation
+D: Generates and processes audio with AI and DSP: sound effects, ambient audio, voice processing, audio models, sample rates and formats, loudness normalization and cleanup. Use when creating sound effects or audio with AI, processing audio files, or building audio pipelines.
+S: Define output: type, duration, sample rate, channels, loudness target | Choose model or tools with suitable license | Generate short tests; iterate on prompts and parameters | Clean up: noise reduction, EQ, trimming | Normalize loudness (e.g., LUFS targets per platform) | Export in required formats | Record settings and sources
+C: Loudness measured against target | Sample rate and format correct | Licenses checked
+P: Clipping and inconsistent loudness | Sample rate mismatches | Unlicensed sources
+O: Audio files with settings, loudness measurements and licenses.
+
+@music-generation
+D: Generates and arranges music with AI and composition tools: style, structure, tempo and key, stems, mixing, mastering and licensing of AI music models. Use when creating background music or songs with AI, arranging generated music, or preparing music for videos.
+S: Define mood, genre, tempo, key, duration and structure | Choose a model or tool with clear licensing for the use | Generate variations and select the best | Edit structure to fit timing; loop or extend cleanly | Mix stems and master to target loudness | Check for unintended similarity to existing works | Export with metadata
+C: Duration and loudness match target | License terms documented | Transitions reviewed
+P: Using music without clear rights | Abrupt loops | Over-compressed masters
+O: Music tracks with stems where available, license notes and loudness data.
+
+@text-to-speech
+D: Produces speech with TTS: voice selection, SSML or prompts for prosody, pronunciation including Arabic, voice cloning with consent, long-form narration and audio post-processing. Use when generating narration or voiceovers, building TTS features, or fixing pronunciation and naturalness.
+S: Define language, dialect, voice style and use | Choose engine by quality, language support, license and local/cloud needs | Prepare script with pronunciation fixes, numbers and abbreviations spelled out | Use SSML or style controls for pauses and emphasis | Generate in segments and review | Post-process: noise, loudness, pacing | Get explicit consent for voice cloning
+C: Pronunciation reviewed for names and terms | Loudness normalized | Consent recorded for cloned voices
+P: Cloning voices without consent | Monotone long narration | Mispronounced Arabic names due to missing diacritics
+O: Narration audio with script, settings and review notes.
+
+@audio-video-synchronization
+D: Synchronizes audio with video: offset detection, frame rate and sample rate handling, drift correction, lip sync alignment and muxing with FFmpeg or editing tools. Use when audio and video are out of sync, aligning separately recorded audio, or fixing drift in long recordings.
+S: Probe streams: fps (constant vs variable), sample rates, start times | Measure offset at the start and end to detect constant offset vs drift | Convert VFR to CFR if needed | Apply offsets (itsoffset, adelay) or resample to fix drift | Align using claps, waveforms or timecode | Mux and check sync at multiple points | Keep original files
+C: Sync checked at beginning, middle and end | Output probed | Originals preserved
+P: Fixing offset when the problem is drift | VFR sources causing sync errors | Re-encoding unnecessarily
+O: Synchronized output with measurements and commands.
+
+@cinematic-storyboarding
+D: Creates cinematic storyboards and shot lists: scene breakdown, shot types, camera angles and movement, composition, lighting notes, timing and AI-assisted frame generation. Use when planning video, film or animation shots, creating storyboards for AI video generation, or visualizing scripts.
+S: Break the script into scenes and beats | Define each shot: type, angle, lens, movement, duration | Plan composition, lighting and continuity | Sketch or generate frames for each shot | Add notes: dialogue, sound, transitions | Create an animatic to check timing | Export shot list and boards for production
+C: Every beat covered by shots | Timing checked with animatic | Continuity reviewed
+P: Shots without purpose | Ignoring continuity | Unrealistic camera moves for the production method
+O: Storyboard and shot list with frames, notes and timing.
+
+@video-quality-assessment
+D: Assesses video quality objectively and subjectively: VMAF, PSNR, SSIM, artifact detection, encoding comparisons, temporal checks and viewing reviews. Use when comparing encodes, evaluating generated video quality, or setting quality thresholds for pipelines.
+S: Define reference and distorted videos with aligned frames | Compute metrics (VMAF, SSIM, PSNR) with libvmaf | Check for artifacts: blocking, banding, flicker, judder | Review subjectively on suitable displays | Compare candidates at equal bitrate or size | Set thresholds based on results | Document findings
+C: Frame alignment verified before metrics | Metrics and subjective review agree or differences explained | Comparisons at equal conditions
+P: Misaligned frames distorting metrics | Relying only on PSNR | Comparing at different resolutions without scaling
+O: Quality report with metrics, observations and recommendations.

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-29",
+  "libraryVersion": "2.0.0",
+  "scope": "Library structure, YAML frontmatter, content shape, integrity and bounded installer behavior. Not Claude behavioral evaluation.",
+  "result": "PASS_STRUCTURAL; BEHAVIORAL_NOT_RUN",
+  "structuralChecks": {
+    "expectedSkills": 300,
+    "actualSkills": 300,
+    "uniqueNames": 300,
+    "uniqueBodies": 300,
+    "yamlParser": "PyYAML 6.0.3",
+    "descriptionChars": [
+      232,
+      391
+    ],
+    "descriptionsWithTriggerClause": 300,
+    "workflowSteps": [
+      6,
+      7
+    ],
+    "bodyWords": [
+      167,
+      326
+    ],
+    "Validate-Skills.ps1": "PASS"
+  },
+  "installerChecks": {
+    "runtime": "PowerShell 7",
+    "environment": "isolated scratch destination; real ~/.claude/skills untouched",
+    "cases": [
+      {
+        "case": "install 2 selected skills",
+        "result": "PASS"
+      },
+      {
+        "case": "re-install existing skill",
+        "result": "PASS (refused, nothing replaced)"
+      }
+    ]
+  },
+  "behavioralEvaluation": {
+    "status": "NOT_RUN",
+    "reason": "Trigger accuracy and task uplift inside Claude were not measured in this release."
+  }
+}

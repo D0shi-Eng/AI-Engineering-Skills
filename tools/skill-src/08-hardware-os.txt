@@ -1,0 +1,139 @@
+@windows-internals
+D: Explains and investigates Windows internals: processes, threads, handles, memory manager, registry, services, kernel objects, ETW, Sysinternals tools and WinDbg analysis. Use when diagnosing Windows behavior at a low level, analyzing crashes or hangs, inspecting processes and handles, or understanding how a Windows mechanism works.
+S: Define the symptom and collect basic facts (Windows build, process, timing) | Use read-only Sysinternals tools first: Process Explorer, Process Monitor, Handle, VMMap, Autoruns | Capture ETW traces with WPR and analyze in WPA for performance issues | For crashes, collect dumps (ProcDump, WER) and analyze with WinDbg (!analyze -v, stacks) | Map findings to the relevant subsystem (memory manager, I/O, scheduler) | Verify hypotheses with targeted traces | Recommend changes with rollback steps
+C: Evidence comes from traces or dumps, not guesses | Symbols configured correctly for analysis | Recommended changes are reversible
+P: Editing registry without backup | Misreading private bytes vs working set | Debugging without symbols
+O: Diagnosis with trace/dump evidence, explanation of the mechanism and safe recommendations.
+
+@linux-internals
+D: Investigates Linux internals: processes and scheduling, memory and OOM killer, cgroups and namespaces, file systems, syscalls, /proc and /sys, and tracing with strace, perf and eBPF. Use when diagnosing Linux performance or behavior, understanding kernel mechanisms, debugging containers, or tracing system calls.
+S: Collect facts: kernel version, distro, resource usage (top, vmstat, iostat, free) | Inspect /proc and /sys for the process and system state | Trace syscalls with strace and library calls with ltrace when appropriate | Profile with perf and bpftrace/BCC tools for latency and CPU | Check cgroup limits and namespaces for containerized processes | Read dmesg and journalctl for kernel and service events | Verify hypotheses before tuning sysctl parameters
+C: Diagnosis backed by trace or metric evidence | Tuning changes recorded with original values | Changes tested under the same workload
+P: Tuning sysctl values copied from the internet | Running heavy tracing on production without care | Confusing page cache with used memory
+O: Diagnosis with evidence, explanation and documented, reversible tuning.
+
+@operating-system-engineering
+D: Designs and builds operating system components: bootloaders, kernels, schedulers, memory management, file systems, drivers, system calls and OS-level abstractions, including hobby and research OSes. Use when writing kernel code, designing OS architecture, implementing low-level system components, or reasoning about OS design trade-offs.
+S: Define scope, target architecture and runtime environment (QEMU, real hardware) | Set up a reproducible toolchain and emulator-based test loop | Implement in layers: boot, memory, interrupts, scheduling, syscalls, drivers, file system | Write invariants and assertions; add a kernel debug console | Test each subsystem in the emulator with automated scripts | Use GDB with QEMU for debugging | Document design decisions and memory maps
+C: Boots and passes automated tests in emulator | Subsystem invariants checked | Design decisions documented
+P: Testing on real hardware before emulator stability | Undefined behavior in freestanding code | Ignoring interrupt and concurrency safety
+O: OS component code, build and emulator test setup, and design documentation.
+
+@windows-desktop-engineering
+D: Builds Windows desktop applications: WinUI 3, WPF, WinForms, Win32, Windows App SDK, MSIX packaging, high-DPI, accessibility, file associations, tray and notifications. Use when building or fixing native Windows desktop apps, choosing a Windows UI framework, or packaging and distributing a Windows application.
+S: Choose the framework for requirements (WinUI 3 for modern, WPF for mature .NET desktop, Win32 for low-level) | Set up the project with the Windows App SDK version and target OS | Structure with MVVM and dependency injection | Handle high-DPI, themes (light/dark), RTL languages and accessibility | Keep UI thread responsive; run work asynchronously | Package with MSIX or an installer; sign binaries | Test on clean machines and supported Windows versions
+C: App runs on a clean target machine | DPI scaling and dark mode verified | Accessibility checked with Accessibility Insights
+P: Blocking the UI thread | Ignoring per-monitor DPI | Unsigned binaries triggering SmartScreen
+O: Windows desktop app code, packaging configuration and verification on target systems.
+
+@process-management
+D: Manages processes and services: spawning, monitoring, signals, job objects and cgroups, resource limits, service managers (systemd, Windows services), process trees and safe termination. Use when launching or supervising processes, limiting resources of child processes, managing services, or cleaning up runaway processes safely.
+S: Identify processes by exact PID, command line and owner before acting | Prefer graceful termination (SIGTERM, close message) before force kill | Use job objects (Windows) or cgroups (Linux) to bound child processes | Configure service managers with restart policies and limits | Capture stdout/stderr and exit codes | Track process trees so children do not orphan | Only stop processes the task owns
+C: Target process identity verified before termination | Resource limits enforced in tests | No orphaned children after shutdown
+P: Killing by name and hitting unrelated processes | Force-killing databases and corrupting data | Zombie or orphan processes
+O: Process management configuration or code with verification of limits and clean shutdown.
+
+@filesystem-engineering
+D: Works with file systems and file I/O: NTFS, ext4, APFS semantics, permissions and ACLs, atomic writes, file locking, path handling, long paths, symlinks and junctions, and I/O performance. Use when building code that reads and writes files safely, debugging permission or path issues, or designing storage layouts.
+S: Resolve and normalize paths; handle spaces, Unicode and long paths | Check permissions/ACLs before operations | Write atomically: temp file, fsync, rename | Use proper locking for concurrent access | Detect symlinks/junctions/reparse points before recursive operations | Verify targets before delete or overwrite; prefer recycle bin or move to quarantine | Measure I/O patterns and batch small operations
+C: Atomic writes survive interruption in tests | Recursive operations skip or handle reparse points | Destructive operations verified against resolved paths
+P: Following junctions during recursive deletes | Assuming case sensitivity behavior | Partial writes on crash
+O: Safe file handling code or configuration with tests for edge cases.
+
+@gpu-computing
+D: Uses GPUs for general computation: CUDA, ROCm, OpenCL, Vulkan compute, DirectML, GPU libraries (cuBLAS, cuDNN, CuPy, Numba), and decisions about when GPU acceleration pays off. Use when accelerating computation on GPUs, choosing a GPU compute stack, or diagnosing GPU utilization and compatibility issues.
+S: Check GPU model, driver, compute capability and current utilization/VRAM | Decide if the workload is parallel and large enough to benefit | Prefer high-level libraries before custom kernels | Minimize host-device transfers; batch work | Validate results against CPU reference | Profile utilization and bottlenecks (Nsight, nvidia-smi dmon) | Respect thermal and VRAM limits
+C: GPU results match CPU reference | Speedup measured including transfer time | Temperature and VRAM within limits
+P: Small workloads slower on GPU due to overhead | Driver/toolkit version mismatches | Ignoring other GPU consumers
+O: GPU-accelerated implementation with correctness and speed evidence.
+
+@nvidia-hardware-optimization
+D: Optimizes workloads on NVIDIA GPUs including GeForce RTX (e.g., RTX 50-series): driver and CUDA compatibility, tensor cores and precisions (FP16, BF16, FP8, FP4), power and thermal limits, nvidia-smi monitoring and safe settings. Use when tuning AI or compute workloads on NVIDIA GPUs, checking driver/CUDA compatibility, or monitoring GPU power, clocks and temperature.
+S: Record GPU model, VRAM, driver version, CUDA version and compute capability | Check framework builds support the architecture (e.g., Blackwell sm_120 needs recent CUDA/PyTorch) | Use supported precisions to engage tensor cores | Monitor with nvidia-smi: utilization, VRAM, power, clocks, temperature | Optimize workload settings (batch, precision, kernels) before touching clocks or power | Only change power limits or clocks with explicit approval and record defaults | Stop work if temperature exceeds safe thresholds
+C: Driver/CUDA/framework compatibility verified | Monitoring logs captured during workload | Any hardware setting change approved and reversible
+P: Installing mismatched CUDA builds | Overclocking or undervolting without approval | Ignoring thermal throttling in benchmarks
+O: Optimized configuration with compatibility matrix, monitoring data and performance results.
+
+@cpu-optimization
+D: Optimizes CPU-bound code: profiling, cache-friendly data layouts, vectorization (SIMD), branch prediction, threading, compiler flags and memory access patterns. Use when code is CPU-bound, improving hot loops, or tuning compiler and threading settings for performance.
+S: Profile to find hotspots and measure IPC, cache misses and branch mispredicts (perf, VTune) | Improve algorithms first | Make data layouts cache-friendly (SoA, contiguous arrays) | Enable vectorization and check compiler reports | Reduce branches in hot paths | Use appropriate compiler optimization flags and PGO/LTO | Parallelize after single-thread efficiency
+C: Speedup measured over multiple runs | Correctness tests pass after optimizations | Profile confirms the hotspot improved
+P: Micro-optimizing cold code | -ffast-math changing results unnoticed | Benchmarks affected by turbo/thermal variance
+O: Optimized code with profile evidence and benchmark comparison.
+
+@gpu-memory-management
+D: Manages GPU memory in applications: allocation strategies, caching allocators, fragmentation, pinned memory, unified memory, memory pools, leak detection and multi-process sharing. Use when GPU memory usage grows, fragmentation causes OOM, or optimizing memory transfer and allocation behavior.
+S: Measure allocated vs reserved memory and process-level VRAM | Identify leaks: tensors kept alive, caches, growing lists | Reduce peak memory: free intermediates, use in-place ops carefully, checkpointing | Use memory pools and allocator settings to reduce fragmentation | Use pinned memory for faster transfers where helpful | Coordinate multiple processes sharing a GPU | Re-measure peak and steady-state memory
+C: Memory stable across iterations | Peak memory measured before/after | No other process starved
+P: Calling empty_cache as a fix for leaks | Pinned memory overuse exhausting RAM | Ignoring reserved memory
+O: Memory analysis, fixes and before/after measurements.
+
+@hardware-diagnostics
+D: Diagnoses hardware problems safely: system information, SMART disk health, memory tests, GPU/CPU stability symptoms, event logs, sensors and component isolation. Use when a computer crashes, freezes, reboots, has disk errors or performance drops that may be hardware-related.
+S: Collect symptoms, timing and recent changes | Read system info and event logs (Windows Event Viewer/Reliability Monitor, dmesg/journalctl) | Check sensors: temperatures, fan speeds, voltages using read-only tools | Check disk SMART data and file system health | Recommend non-destructive tests (memory diagnostic, vendor tools) with user approval | Isolate components step by step | Report likely causes with confidence levels
+C: Diagnosis cites logs or sensor readings | Tests run only with approval | Data backup recommended before risky tests
+P: Running stress tests that risk data or hardware without approval | Blaming hardware for software problems | Ignoring power supply issues
+O: Diagnostic report with evidence, likely causes, confidence and next steps.
+
+@thermal-management
+D: Monitors and manages thermals for CPUs and GPUs: temperature sensors, throttling detection, cooling, fan curves, power limits and workload scheduling to stay within safe temperatures. Use when hardware runs hot, performance throttles, or long AI/compute jobs need thermal safety limits.
+S: Read current temperatures, clocks and power under idle and load | Identify throttling from clock drops and throttle reasons | Set workload limits: pause or stop above a threshold (e.g., 80 °C) | Improve airflow and cooling before changing power settings | Adjust power limits or fan curves only with approval and recorded defaults | Schedule heavy jobs with breaks if needed | Log thermals during long runs
+C: Thermal log recorded during workload | Abort threshold implemented and tested | Changes reversible and documented
+P: Ignoring hotspot/memory junction temperatures | Aggressive undervolts causing instability | Running long jobs unmonitored
+O: Thermal assessment, monitoring setup, limits and recommendations.
+
+@driver-diagnostics
+D: Diagnoses driver problems on Windows and Linux: driver versions, device manager and dmesg errors, crash dumps from drivers, rollback, clean installs and compatibility checks. Use when devices malfunction, a driver update causes crashes or blue screens, or checking driver compatibility for GPUs and peripherals.
+S: Record device, current driver version and date, OS build | Collect errors: Device Manager codes, Event Viewer, minidumps, dmesg | Analyze crash dumps to identify the faulting driver | Check vendor release notes and known issues | Propose rollback or clean install with restore point and approval | Verify device function after change | Document the working driver version
+C: Faulting module identified from evidence | Restore point or rollback path exists before changes | Device verified working after changes
+P: Installing drivers from untrusted sources | Uninstalling drivers without a rollback path | Mixing driver versions
+O: Driver diagnosis, recommended action with rollback plan and verification.
+
+@embedded-systems
+D: Develops embedded firmware: microcontrollers (ARM Cortex-M, ESP32, AVR, RISC-V), RTOS, peripherals (GPIO, UART, SPI, I2C), interrupts, low power, memory constraints and hardware-in-the-loop testing. Use when writing or debugging firmware, interfacing sensors, using FreeRTOS/Zephyr, or optimizing embedded memory and power.
+S: Identify MCU, board, toolchain, SDK/HAL and debug probe | Read datasheet and reference manual for peripherals and timing | Structure firmware: drivers, HAL, application, with clear ISR rules | Keep ISRs short; use queues/flags to defer work | Budget RAM/flash and stack sizes; check map files | Test on host with mocks and on hardware with a debugger and logic analyzer | Implement watchdogs and safe failure states
+C: Fits in flash/RAM with margin | Peripheral behavior verified with measurements | Watchdog and fault handlers tested
+P: Long work inside ISRs | Stack overflow from deep calls | Ignoring electrical specs when connecting hardware
+O: Firmware code, build configuration, resource usage report and hardware test results.
+
+@fpga-engineering
+D: Designs FPGA systems: RTL in Verilog/SystemVerilog/VHDL, synthesis and timing closure, constraints, clock domains, simulation and testbenches, and vendor tools (Vivado, Quartus, open-source flows). Use when writing RTL for FPGAs, fixing timing violations, verifying designs in simulation, or planning FPGA architecture.
+S: Define the interfaces, clocks, throughput and resource targets | Write synthesizable RTL with clear clocking and reset strategy | Build self-checking testbenches; simulate before synthesis | Handle clock domain crossings with synchronizers or FIFOs | Write timing constraints (SDC/XDC) | Synthesize and implement; analyze timing reports and fix critical paths | Test on hardware with integrated logic analyzers
+C: Simulation passes self-checking tests | Timing closure with positive slack | CDC checks clean
+P: Simulation-synthesis mismatches from non-synthesizable constructs | Missing constraints | Unsynchronized clock domain crossings
+O: RTL, testbenches, constraints, timing report and hardware validation.
+
+@digital-logic-design
+D: Designs digital logic: Boolean algebra, combinational and sequential circuits, finite state machines, timing, hazards, and HDL implementation and simulation. Use when designing logic circuits or state machines, simplifying Boolean expressions, analyzing timing, or learning digital design fundamentals.
+S: Specify inputs, outputs and behavior with truth tables or state diagrams | Simplify logic (K-maps, Boolean algebra, tools) | Design sequential circuits with clocking and reset | Encode state machines and check unreachable states | Analyze timing and hazards | Implement in HDL and simulate exhaustively for small designs | Verify against the specification
+C: Simulation matches truth table/state diagram for all inputs | Timing constraints analyzed | No unintended latches
+P: Unintended latches from incomplete assignments | Asynchronous inputs without synchronization | Ignoring propagation delays
+O: Logic design with diagrams, HDL and simulation evidence.
+
+@pcb-engineering
+D: Designs printed circuit boards: schematics, component selection, footprints, layout, stackups, power integrity, signal integrity, DRC/ERC, and manufacturing outputs using KiCad or similar tools. Use when designing or reviewing a PCB, preparing boards for fabrication, or troubleshooting board-level issues.
+S: Capture requirements: functions, power, interfaces, size, environment | Draw the schematic with verified symbols and run ERC | Select components with availability and datasheet checks | Verify footprints against datasheets | Lay out with power and ground planning, decoupling, controlled impedance where needed | Run DRC with the fab's rules | Generate Gerbers, drill files, BOM and pick-and-place; review in a viewer
+C: ERC and DRC clean against fab rules | Footprints verified for critical parts | Fabrication outputs reviewed
+P: Wrong footprints or pinouts | Poor decoupling and return paths | Unavailable components in BOM
+O: Schematic, layout, verification reports and fabrication package.
+
+@semiconductor-architecture
+D: Explains and analyzes semiconductor and processor architecture: CPU/GPU microarchitecture, pipelines, caches, memory hierarchy, interconnects, process nodes, accelerators and performance modeling. Use when comparing chip architectures, understanding how hardware features affect software performance, or analyzing accelerator designs.
+S: Identify the chips and the questions being asked | Gather specs from vendor documentation and reputable analyses | Explain relevant microarchitecture: cores, pipelines, caches, memory bandwidth, special units | Model performance with roofline or bandwidth/compute bounds | Relate architecture to workload behavior | Compare on equal terms with sources | State uncertainties and unpublished details
+C: Specs cited from primary sources | Performance models stated with assumptions | Speculation labeled
+P: Comparing marketing numbers | Ignoring memory bandwidth limits | Treating rumors as facts
+O: Architecture analysis with sourced specs, models and implications.
+
+@hardware-software-codesign
+D: Co-designs hardware and software: partitioning functions between hardware and software, accelerators, interfaces, performance/power trade-offs and co-simulation. Use when deciding what to implement in hardware vs software, designing accelerators with drivers, or optimizing a system across both layers.
+S: Profile the workload to find candidate functions for acceleration | Estimate gains and costs of hardware implementation | Define the hardware-software interface: registers, DMA, interrupts, memory sharing | Prototype in software or HLS first | Co-simulate or test on FPGA | Write drivers and APIs | Measure end-to-end performance and power
+C: End-to-end speedup measured including transfer overhead | Interface specification documented | Software fallback exists
+P: Accelerating functions that are not bottlenecks | Interface overhead erasing gains | Hardware/software version mismatches
+O: Partitioning analysis, interface specification, prototype results and measurements.
+
+@safe-hardware-optimization
+D: Improves hardware performance without risking damage or data loss: settings audits, driver and firmware hygiene, power plans, cooling, memory profiles and reversible tuning with strict approval and rollback. Use when the user wants to make their PC or workstation faster or more stable, considers overclocking or undervolting, or asks for safe system tuning.
+S: Read current state: hardware, firmware, drivers, power plan, temperatures, stability history | Identify safe, reversible gains first (drivers, power plans, background load, cooling) | Explain risks of any advanced tuning (XMP/EXPO, undervolt, overclock) | Require explicit approval and record original settings before changes | Change one setting at a time and validate stability within safe limits | Monitor thermals and errors | Roll back on any instability
+C: Original settings recorded | Each change approved and validated | Stability and temperatures logged
+P: Stacking multiple tunings at once | Firmware updates without backup power or recovery path | Running stability tests beyond thermal limits
+O: Tuning plan, approved changes with rollback, and validation results.

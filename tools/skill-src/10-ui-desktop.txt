@@ -1,0 +1,104 @@
+@ui-ux-engineering
+D: Designs and implements user interfaces with strong UX: user flows, information architecture, interaction design, states (loading, empty, error), feedback, forms and usability heuristics. Use when designing screens or flows, improving the usability of an app, or turning requirements into an interface.
+S: Identify users, their goals and key tasks | Map user flows and information architecture | Design layouts with clear hierarchy and primary actions | Specify all states: loading, empty, error, success, disabled | Design forms with validation, helpful errors and sensible defaults | Apply usability heuristics and accessibility from the start | Prototype and test with real tasks; iterate
+C: Each key task completable in the running UI | All states implemented | Heuristic review done
+P: Designing only the happy path | Hidden primary actions | Error messages that blame users or lack fixes
+O: UX flows, screen designs or implemented UI with states and usability notes.
+
+@frontend-design
+D: Creates distinctive, polished frontend visual design: layout, typography, color systems, spacing, visual hierarchy, responsive design, dark mode and avoiding generic templated looks. Use when building web pages or app UIs that must look professional, restyling an interface, or creating landing pages and dashboards.
+S: Define the brand feel, audience and content priorities | Choose a type scale, color palette with tokens, spacing scale and grid | Build hierarchy with size, weight, contrast and whitespace | Design responsive layouts for mobile to desktop | Support dark mode and RTL where relevant | Add purposeful details: icons, imagery, micro-interactions | Review screenshots at multiple sizes and refine
+C: Screenshots reviewed at mobile and desktop widths | Contrast meets WCAG AA | Tokens used consistently
+P: Generic default styles | Too many fonts and colors | Layouts that break at narrow widths
+O: Styled UI with design tokens and verified screenshots.
+
+@design-system-engineering
+D: Builds design systems: design tokens, component libraries, theming, documentation (Storybook), accessibility, versioning and adoption across products. Use when creating or maintaining a design system, standardizing UI components, or implementing theming and tokens.
+S: Audit existing UI patterns and inconsistencies | Define tokens: color, type, spacing, radius, shadow, motion; with semantic aliases | Build components with accessible behavior and variants | Document usage, do/don't and examples in Storybook or similar | Add visual regression and accessibility tests | Version and publish with changelogs | Support theming (light/dark, brands)
+C: Components pass accessibility tests | Visual regression baseline exists | Tokens drive all styles
+P: Components without accessibility semantics | Tokens bypassed with hardcoded values | Breaking changes without versioning
+O: Token set, component library, documentation and tests.
+
+@react-engineering
+D: Builds React applications: components and hooks, state management, data fetching (TanStack Query), rendering performance, forms, testing with React Testing Library and modern React features. Use when writing or reviewing React code, fixing re-render or state bugs, or structuring a React app.
+S: Read React version, build tool and state/data libraries | Design components with clear props and minimal state | Keep server state in a data library; local state close to use | Follow hook rules; avoid unnecessary effects | Optimize renders only after measuring with React Profiler | Ensure accessibility with semantic elements | Test behavior with React Testing Library
+C: Tests pass and lint (eslint-plugin-react-hooks) clean | No unnecessary re-renders in profiled hot paths | Accessibility checks pass
+P: useEffect for derived state | Prop drilling vs premature global state | Missing keys or unstable keys in lists
+O: React components with tests and performance notes.
+
+@nextjs-engineering
+D: Builds Next.js applications with the App Router: server and client components, data fetching and caching, routing, server actions, middleware, metadata, rendering strategies and deployment. Use when building or debugging Next.js apps, choosing rendering strategies, or fixing caching and hydration issues.
+S: Check Next.js version and router (App vs Pages) since behaviors differ | Default to server components; mark client components only where interactivity is needed | Fetch data on the server with explicit caching and revalidation | Use server actions with validation and auth checks | Configure metadata, images and fonts | Handle loading and error boundaries per route | Build and test production output locally
+C: next build succeeds without warnings in touched routes | Hydration errors absent | Caching behavior verified
+P: Fetching on the client what could be server-rendered | Leaking secrets into client components | Assuming caching defaults from older versions
+O: Next.js routes and components with build evidence and caching notes.
+
+@tauri-engineering
+D: Builds desktop apps with Tauri 2: Rust backend, web frontend, commands and events, capabilities and permissions, plugins, sidecars, packaging, auto-update and security configuration. Use when creating or debugging Tauri apps, exposing Rust functions to the frontend, configuring permissions, or bundling a Tauri app for Windows.
+S: Check Tauri version (v1 and v2 APIs differ) and Rust/Node toolchains | Define Rust commands with typed inputs and error handling | Configure capabilities to allow only required APIs per window | Use events for backend-to-frontend updates | Manage state with tauri::State and proper synchronization | Configure CSP and avoid exposing dangerous APIs | Build installers and test on clean machines
+C: App builds and runs in release mode | Capabilities restrict APIs to the minimum | Commands validate inputs
+P: Overbroad permissions | Blocking the main thread in commands | Mixing v1 and v2 documentation
+O: Tauri app code, capability configuration and build/test evidence.
+
+@electron-engineering
+D: Builds secure Electron apps: main and renderer processes, preload scripts and contextBridge, IPC, security settings, packaging (electron-builder/forge), auto-update and performance. Use when creating or debugging Electron apps, securing IPC, or packaging Electron applications.
+S: Check Electron version and security defaults | Enable contextIsolation and sandbox; disable nodeIntegration in renderers | Expose a minimal API through preload with contextBridge | Validate all IPC messages in the main process | Set CSP and restrict navigation and new windows | Package, sign and configure auto-updates | Profile memory and startup time
+C: Security checklist settings verified | IPC handlers validate inputs | Packaged app runs on clean machine
+P: Exposing ipcRenderer or Node APIs directly | Loading remote content with privileges | Large bundles slowing startup
+O: Electron app code with security configuration and packaging evidence.
+
+@webview2-engineering
+D: Integrates Microsoft Edge WebView2 into Windows apps (Win32, WPF, WinForms, WinUI): runtime distribution, environment and user data folders, host objects, web messages, navigation control and security. Use when embedding web content in Windows apps, communicating between native code and WebView2, or troubleshooting WebView2 runtime issues.
+S: Choose runtime distribution: Evergreen or fixed version | Create environment with an explicit user data folder | Communicate with postMessage/WebMessageReceived using validated JSON | Limit host objects and navigation to trusted origins | Handle process failures and runtime missing scenarios | Configure security settings (disable dev tools in production, restrict downloads) | Test on clean machines without runtime installed
+C: App handles missing runtime gracefully | Messages validated on both sides | Navigation restricted to allowed origins
+P: Shared user data folders causing conflicts | Trusting messages from web content | Exposing powerful host objects to arbitrary pages
+O: WebView2 integration code with security settings and deployment tests.
+
+@desktop-ipc-engineering
+D: Designs inter-process communication for desktop apps: named pipes, Unix sockets, local HTTP/WebSocket, gRPC, shared memory, message schemas, authentication of local clients and versioning. Use when connecting a UI to a background service or sidecar, designing local APIs between processes, or debugging IPC issues.
+S: Choose transport by platform, performance and security needs | Define message schemas with versions | Authenticate local clients (pipe ACLs, tokens, peer credentials) | Bind local servers to localhost or private pipes only | Handle reconnection, timeouts and backpressure | Log messages with correlation IDs | Test with malformed messages and process restarts
+C: Unauthorized local clients rejected | Malformed messages handled | Reconnection after restart works
+P: Local HTTP servers without auth | Unversioned message formats | Blocking IPC calls on UI thread
+O: IPC design, schemas, implementation and tests.
+
+@frontend-backend-integration
+D: Connects frontends to backends reliably: API clients, typed contracts, auth flows, error handling, loading states, caching, real-time updates and CORS. Use when wiring a UI to an API, fixing integration bugs, or generating typed clients from API specs.
+S: Use the API contract to generate or define typed clients | Centralize auth token handling and refresh | Map API errors to user-friendly messages | Handle loading, retries and cancellation | Cache server state with invalidation rules | Configure CORS and cookies correctly | Test with a real or contract-mocked backend
+C: Types match API contract | Error states handled in UI | Integration tests pass
+P: Duplicated, drifting type definitions | Silent failures on errors | Race conditions from stale responses
+O: Integrated client code with typed contracts, error handling and tests.
+
+@real-time-dashboard
+D: Builds real-time dashboards: streaming data via WebSocket/SSE, efficient rendering of charts and tables, aggregation, throttling, alerts and resilience to disconnections. Use when building live monitoring or analytics dashboards, displaying streaming metrics, or optimizing dashboard performance.
+S: Define metrics, update rates and users' decisions | Choose transport (WebSocket, SSE, polling) and data format | Aggregate on the server; send deltas, not full states | Throttle rendering and use efficient chart libraries | Show freshness, connection status and gaps | Handle reconnection and backfill | Test with realistic data rates
+C: UI remains responsive at target data rate | Reconnection restores state correctly | Freshness indicator accurate
+P: Re-rendering everything on each message | Hiding stale data | Charts without units or context
+O: Dashboard implementation with performance and resilience tests.
+
+@accessibility-engineering
+D: Makes software accessible to WCAG 2.2 AA: semantic structure, keyboard navigation, focus management, ARIA, contrast, screen reader testing, captions and accessible forms. Use when building or auditing UIs for accessibility, fixing accessibility issues, or preparing compliance reports.
+S: Use semantic HTML or native controls first | Ensure full keyboard operability and visible focus | Provide labels, names and roles; use ARIA only when needed | Meet contrast and text sizing requirements | Support reduced motion and zoom | Test with automated tools (axe, Lighthouse, Accessibility Insights) and screen readers (NVDA, Narrator, VoiceOver) | Document issues with WCAG criteria
+C: Automated scans show no critical issues | Keyboard-only walkthrough completed | Screen reader test of key flows
+P: Div buttons without roles or keyboard support | ARIA misuse | Relying solely on automated tools
+O: Accessibility fixes or audit report with WCAG mapping and test evidence.
+
+@animation-engineering
+D: Implements UI and motion animations: CSS transitions and keyframes, Web Animations API, Framer Motion, GSAP, Lottie, performance (compositor-only properties) and reduced-motion support. Use when adding animations or transitions to interfaces, fixing janky animations, or designing motion systems.
+S: Define the purpose of each animation (feedback, orientation, delight) | Choose durations and easing from a motion scale | Animate transform and opacity for compositor performance | Use the right tool for complexity | Respect prefers-reduced-motion | Measure frame rate with performance tools | Test on low-end devices
+C: Animations run at 60 fps on target devices | Reduced-motion alternative works | No layout thrashing
+P: Animating layout properties | Overlong animations slowing tasks | Motion without purpose
+O: Animation implementation with motion tokens and performance evidence.
+
+@desktop-installer-engineering
+D: Builds installers for desktop apps: MSIX, MSI (WiX), NSIS, Inno Setup, DMG/pkg, AppImage; code signing, per-user vs per-machine installs, upgrades, uninstall cleanup and silent installs. Use when packaging a desktop application for distribution, fixing installer or update problems, or signing binaries.
+S: Choose format by platform, distribution channel and update needs | Decide install scope (per-user preferred) and required privileges | Include runtime dependencies or bootstrap them | Sign binaries and installers | Implement upgrades preserving user data and settings | Ensure uninstall removes program files but respects user data choices | Test install, upgrade, repair and uninstall on clean VMs
+C: Install, upgrade and uninstall tested on clean machine | Signatures valid | Silent install works where required
+P: Requiring admin unnecessarily | Deleting user data on upgrade | Unsigned installers
+O: Installer configuration, signing setup and lifecycle test results.
+
+@product-usability-audit
+D: Audits product usability: heuristic evaluation, task walkthroughs, consistency, clarity, error handling, accessibility and onboarding, with prioritized, evidence-backed findings. Use when assessing an app's user experience, before launch, or when users report confusion.
+S: Define user personas and key tasks | Walk through each task in the running product, capturing screenshots | Evaluate against heuristics (Nielsen) and accessibility basics | Note friction points, errors and inconsistencies | Rate severity by frequency and impact | Recommend specific fixes | Re-test after fixes
+C: Every finding has screenshot or step evidence | Severity criteria defined | Key tasks all walked through
+P: Opinions without evidence | Ignoring onboarding and empty states | Recommending redesigns instead of targeted fixes
+O: Usability audit report with findings, evidence, severity and recommendations.

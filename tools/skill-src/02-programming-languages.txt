@@ -1,0 +1,139 @@
+@python-engineering
+D: Writes production-grade Python: project layout, packaging with pyproject.toml and uv/pip, typing with mypy/pyright, ruff, pytest, async, performance and C-extension boundaries. Use when writing, reviewing, packaging, typing, testing or speeding up Python code, or setting up a Python project and virtual environment.
+S: Detect the Python version, environment manager (uv, venv, poetry, conda) and existing tool config before changing anything | Use a src/ layout with pyproject.toml, pinned lockfile and an isolated virtual environment | Add type hints on public functions; run mypy or pyright in strict mode for new modules | Lint and format with ruff (and ruff format); fix warnings rather than suppressing them | Write pytest tests with fixtures and parametrization; use tmp_path and monkeypatch instead of real resources | Handle resources with context managers; raise specific exceptions; log with the logging module | Profile (cProfile, py-spy, scalene) before optimizing; move hot loops to NumPy, vectorization or a compiled extension
+C: ruff, type checker and pytest all pass in the project's environment | Package builds and installs in a clean venv | Python version constraints in pyproject match features used
+P: Mutable default arguments and broad except Exception clauses | Installing into the global interpreter | Async code that calls blocking I/O
+O: Typed, tested Python code with project configuration and the commands used to verify it.
+
+@rust-engineering
+D: Writes idiomatic, safe and fast Rust: ownership and borrowing, lifetimes, traits and generics, error handling with Result, async with tokio, cargo workspaces, unsafe boundaries and FFI. Use when writing or reviewing Rust, fixing borrow-checker or lifetime errors, designing crate APIs, or optimizing Rust performance.
+S: Read Cargo.toml, edition, MSRV and workspace layout first | Model data so ownership is clear; prefer borrowing and slices over cloning; reach for Arc/Mutex only for real sharing | Fix borrow errors by restructuring scopes or data rather than sprinkling clone or unsafe | Use thiserror for library errors and anyhow for applications; never unwrap on fallible input outside tests | Design public APIs with traits, newtypes and builder patterns; keep them minimal and documented | Isolate unsafe in small modules with SAFETY comments and tests under Miri | Run cargo fmt, cargo clippy -- -D warnings, cargo test, and benchmark with criterion
+C: cargo clippy with -D warnings and cargo test pass | Unsafe code passes Miri where applicable | No unwrap/expect on untrusted input paths
+P: Fighting the borrow checker with Rc<RefCell<>> everywhere | Blocking inside async tasks | Over-generic APIs that explode compile times
+O: Idiomatic Rust with clippy-clean code, tests, documented unsafe boundaries and benchmark evidence if performance was in scope.
+
+@cpp-engineering
+D: Writes modern C++ (C++17/20/23): RAII, smart pointers, move semantics, templates and concepts, STL algorithms, CMake builds, sanitizers and undefined-behavior avoidance. Use when writing, reviewing or debugging C++ code, setting up CMake, fixing crashes or memory bugs, or modernizing older C++.
+S: Detect compiler, standard version and build system (CMake presets, vcpkg/conan) | Manage every resource with RAII; use unique_ptr by default, shared_ptr only for real shared ownership | Prefer value semantics, std::span/string_view, and standard algorithms over raw loops and pointers | Constrain templates with concepts and keep headers lean | Enable warnings (-Wall -Wextra -Werror or /W4) and fix them | Build debug variants with ASan, UBSan and TSan and run the tests under them | Profile release builds (perf, VTune, Tracy) before micro-optimizing
+C: Builds warning-free on the target compilers | Tests pass under ASan and UBSan | No raw new/delete outside low-level owning types
+P: Undefined behavior from dangling references, signed overflow or uninitialized values | Header-only template bloat slowing builds | Mixing exceptions and error codes inconsistently
+O: Modern C++ code with CMake configuration, sanitizer-clean tests and notes on any UB risk addressed.
+
+@c-engineering
+D: Writes robust C: memory ownership conventions, bounds-checked buffers, error handling, portable builds, POSIX/Win32 APIs, and defenses against undefined behavior and memory-safety bugs. Use when writing or reviewing C code, embedded or systems C, fixing segfaults or buffer overflows, or hardening a C codebase.
+S: Identify the C standard, compiler, target platform and build system | Define ownership for every allocation: who allocates, who frees, on every error path (goto cleanup pattern) | Pass buffer lengths explicitly; use snprintf, size_t arithmetic with overflow checks; avoid strcpy/sprintf/gets | Check every return value and errno; propagate errors consistently | Compile with -Wall -Wextra -Wpedantic -Werror and hardening flags (-D_FORTIFY_SOURCE, stack protector) | Run tests under ASan/UBSan/Valgrind; fuzz parsers with libFuzzer or AFL++ | Run static analysis (clang-tidy, cppcheck, scan-build)
+C: Sanitizer and Valgrind runs are clean | Static analyzer reports no new defects | Every malloc has a matching free on all paths
+P: Integer overflow in size calculations before allocation | Ignoring partial reads/writes from I/O calls | Relying on implementation-defined behavior across platforms
+O: Hardened C code with build flags, sanitizer/fuzz evidence and documented ownership rules.
+
+@typescript-engineering
+D: Writes strongly typed TypeScript: strict compiler settings, type modeling with unions and generics, type narrowing, module resolution, tsconfig, and runtime validation at boundaries (zod/valibot). Use when writing or reviewing TypeScript, fixing type errors, designing type-safe APIs, configuring tsconfig, or migrating JavaScript to TypeScript.
+S: Read tsconfig, TypeScript version, module system and bundler first | Enable strict mode (strict, noUncheckedIndexedAccess, exactOptionalPropertyTypes where feasible) | Model domain states with discriminated unions; make illegal states unrepresentable | Validate untrusted data at runtime boundaries and derive types from the schema | Avoid any; use unknown plus narrowing, and generics with constraints | Keep types close to code; export only what consumers need | Run tsc --noEmit, eslint (typescript-eslint) and tests in CI
+C: tsc --noEmit passes with strict settings | No new any or ts-ignore without a justification comment | Boundary data is validated at runtime
+P: Type assertions (as) that lie to the compiler | Overly clever conditional types no one can read | Trusting JSON.parse output without validation
+O: Strictly typed code, schema-validated boundaries, and passing type check, lint and tests.
+
+@javascript-engineering
+D: Writes modern JavaScript for Node.js and browsers: ES modules, async patterns, error handling, the event loop, npm packaging, bundling and performance. Use when writing or reviewing plain JavaScript, Node.js scripts or services, debugging async or event-loop issues, or packaging JS libraries.
+S: Detect runtime (Node version, browser targets, Deno/Bun) and module type (ESM vs CommonJS) | Use const/let, modules, async/await with explicit error handling for every promise | Never block the event loop: offload CPU work to workers, stream large data | Validate inputs at boundaries and avoid prototype pollution and eval-like constructs | Lint with ESLint and format with Prettier per project config | Test with the project's runner (node:test, Vitest, Jest) | Check bundle size and tree-shaking for browser code
+C: Lint and tests pass | No unhandled promise rejections in test runs | Package exports field resolves for the declared module types
+P: Mixing ESM and CommonJS incorrectly | Floating promises that swallow errors | Using == and implicit coercion in comparisons
+O: Modern JavaScript code with tests, lint results and runtime compatibility notes.
+
+@go-engineering
+D: Writes idiomatic Go: packages and modules, interfaces, error wrapping, goroutines, channels and context, testing with table tests, profiling with pprof. Use when writing or reviewing Go code, designing Go services or CLIs, fixing goroutine leaks or races, or optimizing Go performance.
+S: Read go.mod, Go version and project layout | Keep packages small and named for what they provide; define interfaces at the consumer side | Return errors, wrap with %w and context; check errors.Is/As at boundaries | Pass context.Context as the first parameter for cancellable work; never leak goroutines | Prefer simple synchronization; close channels from the sender only | Write table-driven tests and run with -race | Use gofmt, go vet, staticcheck and pprof
+C: go vet, staticcheck and go test -race pass | Every goroutine has a clear termination path | Errors carry enough context to diagnose
+P: Ignoring returned errors | Large interfaces defined by the implementer | Goroutines blocked forever on channels after cancellation
+O: Idiomatic Go code with race-clean tests and lint results.
+
+@csharp-dotnet-engineering
+D: Builds C#/.NET applications: modern C# features, nullable reference types, async/await, dependency injection, ASP.NET Core, EF Core, WPF/WinUI, testing and performance. Use when writing or reviewing C# code, building .NET services or Windows desktop apps, fixing async deadlocks or null reference issues, or upgrading .NET versions.
+S: Read the target framework, SDK version (global.json) and project structure | Enable nullable reference types and treat warnings as errors in new projects | Use async/await end to end; never .Result or .Wait() on async code; pass CancellationToken | Register services through the built-in DI container with correct lifetimes | Use EF Core migrations, AsNoTracking for reads, and inspect generated SQL | Write xUnit/NUnit tests; use WebApplicationFactory for integration tests | Profile with dotnet-counters, dotnet-trace and BenchmarkDotNet
+C: dotnet build has no warnings in touched projects and dotnet test passes | No sync-over-async calls in request paths | DI lifetimes do not capture scoped services in singletons
+P: async void outside event handlers | N+1 queries hidden by lazy loading | Mixing UI thread and background thread access in WPF/WinUI
+O: Modern C# code with tests, build evidence and notes on framework-specific choices.
+
+@java-engineering
+D: Writes modern Java (17/21+): records, sealed types, streams, virtual threads, Maven/Gradle builds, Spring Boot, JUnit 5, and JVM tuning and profiling. Use when writing or reviewing Java code, building Spring services, upgrading Java versions, or diagnosing JVM memory and performance issues.
+S: Detect the JDK version, build tool and frameworks | Use records for data carriers, sealed interfaces and pattern matching for closed hierarchies | Prefer immutability and Optional for return values, not fields or parameters | Use virtual threads or structured concurrency for blocking I/O workloads where supported | Write JUnit 5 tests with AssertJ; use Testcontainers for integration | Apply static analysis (Error Prone, SpotBugs) and formatting (Spotless) | Diagnose with JFR, JMC, async-profiler and GC logs
+C: Build and tests pass on the target JDK | Static analysis reports no new bugs | JVM settings justified by measurement
+P: Checked exceptions swallowed or wrapped without context | Overusing streams where loops are clearer | Tuning GC flags without GC logs
+O: Modern Java code with build configuration, tests and profiling evidence where relevant.
+
+@kotlin-engineering
+D: Writes idiomatic Kotlin for JVM, Android and multiplatform: null safety, data and sealed classes, coroutines and Flow, extension functions, Gradle Kotlin DSL. Use when writing or reviewing Kotlin, building Android or Ktor apps, using coroutines, or sharing code with Kotlin Multiplatform.
+S: Read Kotlin and Gradle versions and target platforms | Model state with data and sealed classes; avoid !! by designing nullability explicitly | Use structured concurrency: coroutineScope, proper dispatchers, cancellation-aware code | Expose streams with Flow/StateFlow; collect lifecycle-aware on Android | Keep extension functions discoverable and scoped | Test with kotlin.test/JUnit, kotlinx-coroutines-test and Turbine | Run ktlint/detekt
+C: Build, tests and detekt pass | No GlobalScope usage in production code | Nullability has no unchecked !! in new code
+P: Blocking calls on Dispatchers.Main | Leaking coroutines beyond their lifecycle | Overusing scope functions until code is unreadable
+O: Idiomatic Kotlin code with coroutine-safe design and passing tests and lint.
+
+@swift-engineering
+D: Writes modern Swift for Apple platforms: value types, protocols, Swift concurrency (async/await, actors, Sendable), SwiftUI, Swift Package Manager and testing. Use when writing or reviewing Swift, building iOS/macOS apps or packages, fixing concurrency warnings, or adopting SwiftUI and strict concurrency.
+S: Read Swift version, platform targets and concurrency checking level | Prefer structs and enums; use protocols with associated types sparingly | Adopt async/await and actors; mark types Sendable correctly; isolate UI to @MainActor | Use SwiftUI with observable models and unidirectional data flow | Handle errors with throws and typed results; avoid force unwrap | Organize code in SPM packages; test with XCTest or Swift Testing | Profile with Instruments
+C: Builds with no concurrency warnings at the chosen strictness | Tests pass on target platforms | No force unwraps on external data
+P: Data races hidden behind @unchecked Sendable | Massive view bodies mixing logic and layout | Retain cycles from strong self captures in closures
+O: Swift code with concurrency-safe design, tests and build evidence.
+
+@sql-engineering
+D: Writes correct, fast SQL: joins, window functions, CTEs, aggregation, set logic, NULL semantics, query plans, indexing and dialect differences (PostgreSQL, MySQL, SQL Server, SQLite, BigQuery, Snowflake). Use when writing or optimizing queries, translating between SQL dialects, debugging wrong results, or building reports and analytics queries.
+S: Confirm the dialect, version and schema (tables, keys, indexes, row counts) | Clarify the grain of the expected result: one row per what | Write the query with CTEs for readability; be explicit about join types and NULL handling | Use window functions for rankings, running totals and dedup instead of self-joins | Validate correctness on small known samples and edge cases (NULLs, duplicates, empty groups) | Read the execution plan; add or adjust indexes and rewrite non-sargable predicates | Parameterize queries; never concatenate user input
+C: Result row count and grain match expectation on test data | Plan shows index use for selective predicates | Query is parameterized
+P: Fan-out from joining one-to-many before aggregating | NOT IN with NULLs returning nothing | Dialect-specific functions used in the wrong engine
+O: The SQL query with explanation of grain and logic, plan/timing evidence and any index recommendations.
+
+@powershell-engineering
+D: Writes robust PowerShell 7 and Windows PowerShell 5.1 scripts and modules: advanced functions, pipeline input, error handling, parameter validation, Pester tests and Windows administration. Use when automating Windows tasks, writing or fixing .ps1 scripts or modules, managing services, registry, files or processes with PowerShell, or porting scripts between PS editions.
+S: Detect the edition and version ($PSVersionTable) and the execution context (admin, remote, scheduled) | Write advanced functions with [CmdletBinding(SupportsShouldProcess)] and validated parameters | Use Set-StrictMode and $ErrorActionPreference = 'Stop' with try/catch for terminating errors | Use -LiteralPath, Join-Path and Resolve-Path; quote paths with spaces | Support -WhatIf/-Confirm for destructive operations and dry-run first | Output objects, not formatted text; avoid Write-Host for data | Test with Pester and lint with PSScriptAnalyzer
+C: PSScriptAnalyzer reports no errors | Pester tests pass | Destructive commands were exercised with -WhatIf before real execution
+P: Relying on aliases (ls, rm, curl) that differ across editions | Non-terminating errors silently continuing | Encoding issues (BOM, UTF-16) when writing files
+O: A tested PowerShell script or module with parameter help, WhatIf support and analyzer results.
+
+@bash-engineering
+D: Writes safe, portable shell scripts for Bash and POSIX sh: strict mode, quoting, argument parsing, traps, error handling and ShellCheck-clean code. Use when writing or fixing shell scripts, automating Linux/macOS/Git Bash tasks, debugging quoting or word-splitting bugs, or making scripts portable.
+S: Decide the target shell (bash version, POSIX sh, busybox) and declare it in the shebang | Start with set -euo pipefail (bash) and IFS handling where appropriate | Quote every expansion; use arrays for argument lists | Parse arguments with getopts or a clear case loop; print usage on error | Use mktemp and trap for cleanup on EXIT and signals | Check required commands with command -v; avoid parsing ls output | Run ShellCheck and test with bats where scripts are non-trivial
+C: ShellCheck reports no warnings | Script handles paths with spaces and empty inputs in tests | Cleanup runs on failure
+P: Unquoted variables causing word splitting and globbing | rm -rf with an unset variable | Using GNU-only flags in scripts meant for macOS/BSD
+O: A ShellCheck-clean script with usage help, error handling and test evidence.
+
+@cuda-programming
+D: Writes and optimizes CUDA kernels: thread/block/grid design, memory hierarchy (global, shared, registers), coalescing, occupancy, streams, warp-level primitives, Triton, and profiling with Nsight. Use when writing custom GPU kernels, porting CPU code to CUDA, fixing CUDA errors, or optimizing GPU kernel performance.
+S: Confirm GPU model, compute capability, CUDA/driver versions and current VRAM usage before running | Start with a correct reference implementation on CPU or with a library (cuBLAS, cuDNN, CUTLASS, Thrust) | Map work to threads for coalesced global memory access; use shared memory tiling for reuse | Check every CUDA call and kernel launch for errors (cudaGetLastError, compute-sanitizer) | Tune block size and occupancy; minimize divergence and bank conflicts | Overlap transfers and compute with streams and pinned memory | Profile with Nsight Compute/Systems and compare against roofline limits
+C: Kernel output matches reference within stated tolerance | compute-sanitizer memcheck and racecheck are clean | Achieved bandwidth/FLOPs measured against hardware peak
+P: Writing a custom kernel when a library already does it faster | Uncoalesced access and excessive host-device transfers | Running long GPU jobs while another model occupies VRAM
+O: Correct, profiled kernel code with validation against reference and performance numbers.
+
+@assembly-programming
+D: Reads and writes assembly for x86-64 and ARM64: calling conventions, registers, SIMD, inline assembly, and analysis of compiler output. Use when reading disassembly, understanding compiler-generated code, writing performance-critical or low-level routines, or debugging crashes at the instruction level.
+S: Identify the ISA, OS ABI (System V, Windows x64, AAPCS64) and assembler syntax (Intel/AT&T) | For analysis, generate compiler output (-S, Compiler Explorer, objdump) from known source | Annotate registers, stack frame, calling convention and control flow | Prefer compiler intrinsics over hand-written assembly unless measured otherwise | When writing assembly, preserve callee-saved registers and stack alignment | Test against a C reference implementation with randomized inputs | Measure with cycle-accurate tools (perf, llvm-mca, uarch benchmarks)
+C: Routine matches reference output on randomized tests | ABI requirements (alignment, saved registers) verified | Measured speedup over compiler output
+P: Breaking stack alignment requirements and crashing in SIMD code | Hand-written assembly that is slower than modern compilers | Mixing assembler syntaxes
+O: Annotated assembly or analysis with ABI notes, tests and measurements.
+
+@webassembly-engineering
+D: Builds WebAssembly modules from Rust, C/C++, Go or AssemblyScript: toolchains (wasm-pack, Emscripten, wasi-sdk), JS interop, WASI and the component model, memory and performance. Use when compiling code to Wasm, embedding Wasm in web or server runtimes (wasmtime, wasmer), or optimizing Wasm size and speed.
+S: Choose the target: browser (wasm32-unknown-unknown with wasm-bindgen) or WASI (wasm32-wasip1/p2) | Define a narrow interface between host and module; minimize boundary crossings and copies | Manage linear memory explicitly; pass buffers rather than many small values | Build with release optimizations and run wasm-opt; strip debug info for production | Test in the target runtime, including feature support (SIMD, threads, exceptions) | Sandbox capabilities explicitly in WASI hosts | Measure size and execution time against a JS or native baseline
+C: Module runs correctly in each target runtime | Binary size and load time measured | Host grants only the needed WASI capabilities
+P: Chatty JS-Wasm interop that erases performance gains | Assuming threads or SIMD are available everywhere | Shipping debug builds
+O: A Wasm module with interop bindings, build scripts, runtime tests and size/performance numbers.
+
+@shader-programming
+D: Writes GPU shaders in HLSL, GLSL, WGSL and Metal: vertex, fragment and compute shaders, lighting, post-processing, precision and performance. Use when writing or debugging shaders, building rendering effects, porting shaders between APIs, or optimizing GPU frame time.
+S: Identify the graphics API, shading language version and target hardware | Define inputs/outputs, uniforms and resource bindings explicitly | Implement in clear stages; keep math in a consistent coordinate space and color space (linear vs sRGB) | Avoid divergent branching and expensive ops in fragment shaders; precompute where possible | Debug with RenderDoc, PIX or Xcode GPU tools | Validate across vendors and handle precision differences | Profile GPU time per pass
+C: Shader compiles without warnings for all targets | Output verified visually and against reference frames | Frame time measured before and after changes
+P: Doing lighting in gamma space | Assuming identical precision and behavior across GPU vendors | Overdraw and full-screen passes that tank frame rate
+O: Shader code with binding documentation, reference screenshots and GPU timing.
+
+@zig-engineering
+D: Writes Zig code: explicit allocators, error unions, comptime, slices and optionals, C interop and the build system (build.zig). Use when writing or reviewing Zig, using Zig as a C/C++ cross-compiler, interfacing Zig with C libraries, or managing memory explicitly in Zig.
+S: Check the Zig version: the language and std library change between releases | Pass allocators explicitly; pair each allocation with defer/errdefer cleanup | Use error unions and try; handle every error set at boundaries | Use comptime for generics and compile-time validation, not for clever metaprogramming | Interop with C via @cImport and translate-c; check ABI and ownership | Configure builds and cross-compilation in build.zig | Test with zig test and the testing allocator to detect leaks
+C: zig build test passes and the testing allocator reports no leaks | Code compiles on the pinned Zig version | Cross-compiled targets build
+P: Using APIs from a different Zig version | Forgetting errdefer on partially constructed state | Overusing comptime until code is unreadable
+O: Zig code with build.zig, leak-free tests and version notes.
+
+@lua-engineering
+D: Writes Lua for embedding and scripting: tables and metatables, modules, coroutines, LuaJIT FFI, and engines such as Neovim, Roblox (Luau), LÖVE and game modding. Use when writing or debugging Lua scripts, configuring Neovim in Lua, embedding Lua in a host application, or optimizing LuaJIT code.
+S: Identify the runtime: Lua 5.1/5.4, LuaJIT, Luau, and the host environment API | Use local variables and module tables; avoid polluting globals | Model objects with tables and metatables only as needed | Use coroutines for cooperative async in the host's event model | Validate inputs from the host and handle errors with pcall/xpcall | Lint with luacheck/selene and format with stylua | Test with busted or the host's test harness
+C: Linter reports no undefined globals | Tests or host-run checks pass | API calls match the host version
+P: 1-based indexing and nil holes in arrays | Accidental globals | Using Lua 5.4 features in a LuaJIT/5.1 host
+O: Lua code targeting the right runtime with lint and test results.

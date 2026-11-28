@@ -1,0 +1,209 @@
+@scientific-research
+D: Conducts scientific research end to end: question framing, background review, hypotheses, methods, data collection, analysis, interpretation and reporting with reproducibility. Use when planning or executing a research project, turning an idea into a study, or structuring an investigation rigorously.
+S: Frame a specific, answerable research question | Review prior work to position the question | Formulate hypotheses and predictions | Design methods with controls, measurements and analysis plan | Collect data with provenance and versioning | Analyze according to plan; separate exploratory from confirmatory results | Report findings, limitations and reproducibility materials
+C: Analysis plan defined before seeing results | Data and code versioned | Limitations stated
+P: Vague questions | Changing hypotheses after seeing data without disclosure | Overclaiming from small samples
+O: Research plan or report with question, methods, results, limitations and materials.
+
+@literature-review
+D: Conducts literature reviews: search strategy across databases (Semantic Scholar, arXiv, Google Scholar, PubMed), screening, extraction, synthesis, gap identification and accurate citations. Use when surveying research on a topic, writing related-work sections, or building an evidence map.
+S: Define the question and inclusion/exclusion criteria | Search multiple sources with documented queries and dates | Screen titles/abstracts then full texts; record reasons for exclusion | Extract key information into a structured table | Synthesize by themes, methods and findings; note agreements and conflicts | Assess quality and bias of sources | Verify every citation exists and supports the stated claim
+C: Search queries and dates documented | Every citation verified against the source | Extraction table complete
+P: Citing papers not read | Only recent or only popular papers | Fabricated references
+O: Review document with method, evidence table, synthesis, gaps and verified references.
+
+@research-novelty-analysis
+D: Assesses the novelty of a research idea or contribution: prior art search, closest related work, differentiation, and an honest novelty verdict. Use when checking whether an idea has been done before, positioning a paper's contribution, or evaluating claims of novelty.
+S: State the idea's core claims precisely | Search academic literature, preprints, patents and code repositories | Identify the closest prior works and compare claim by claim | Classify novelty: new problem, new method, new combination, new evidence, or not novel | Note partially overlapping work | Give a verdict with confidence and evidence | Suggest how to sharpen the contribution
+C: Closest works cited with verified links | Claim-by-claim comparison table | Search coverage documented
+P: Declaring novelty after a shallow search | Ignoring different terminology for the same idea | Overlooking non-academic prior art
+O: Novelty assessment with prior-art table, verdict and positioning advice.
+
+@research-gap-analysis
+D: Identifies research gaps: unexplored questions, conflicting results, methodological weaknesses, under-studied populations or settings, and promising directions grounded in literature. Use when looking for research opportunities, writing a gap statement, or planning future work.
+S: Map existing work by question, method, data and results | Identify contradictions and unresolved debates | Find methodological limitations repeated across studies | Look for missing settings, scales, populations or modalities | Check whether apparent gaps are filled by recent work | Prioritize gaps by importance and feasibility | State each gap with supporting citations
+C: Each gap backed by citations | Recent work checked | Feasibility assessed
+P: Gaps that are already addressed | Gaps that are not important | Unsupported claims of 'no one has studied'
+O: Gap list with evidence, importance, feasibility and suggested research questions.
+
+@hypothesis-development
+D: Develops testable scientific hypotheses: operational definitions, predictions, null and alternative hypotheses, variables, falsifiability and power considerations. Use when turning an idea into testable hypotheses or designing what an experiment should test.
+S: Start from the research question and theory | State hypotheses as clear, falsifiable predictions | Define variables and operational measurements | Specify null and alternative hypotheses and expected effect direction/size | Identify confounders and alternative explanations | Consider required sample size or power | Preregister hypotheses where appropriate
+C: Each hypothesis has a measurable prediction | Falsification condition stated | Confounders listed
+P: Unfalsifiable hypotheses | Vague variables | Multiple hypotheses without correction plans
+O: Hypothesis set with definitions, predictions, falsification criteria and confounders.
+
+@experimental-design
+D: Designs experiments: controls, randomization, blinding, sample size and power, factorial designs, confounder control, measurement validity and analysis plans, including ML experiments. Use when planning an experiment or A/B test, designing ML comparisons, or reviewing whether an experiment can support its conclusions.
+S: Define hypothesis, outcome measures and minimal meaningful effect | Choose design: randomized controlled, factorial, within/between subjects, A/B | Randomize and blind where possible | Compute sample size for desired power | Control confounders and fix seeds/environments for computational experiments | Write the analysis plan before running | Pilot test the procedure
+C: Power analysis documented | Analysis plan fixed before data | Controls and randomization described
+P: Underpowered experiments | Peeking and stopping early | Uncontrolled differences between conditions
+O: Experimental protocol with design, sample size, procedures and analysis plan.
+
+@scientific-validation
+D: Validates scientific results: reproducing analyses, checking assumptions, robustness and sensitivity analyses, independent replication and error analysis. Use when checking whether a result holds, validating a model or analysis, or reviewing claims before publication.
+S: Restate the claim and what evidence supports it | Reproduce the analysis from raw data and code | Check statistical assumptions and data quality | Run robustness checks: alternative methods, subsets, parameters | Quantify uncertainty | Seek independent data or replication | Report what holds, what is fragile and what fails
+C: Reproduction matches reported results or differences explained | Robustness checks recorded | Uncertainty quantified
+P: Validating with the same data used to discover | Ignoring failed robustness checks | Confirmation bias
+O: Validation report with reproduction status, robustness results and verdict.
+
+@scientific-peer-review
+D: Reviews scientific manuscripts and technical papers: contribution, soundness, methods, statistics, reproducibility, clarity and ethics, producing constructive, evidence-based reviews. Use when reviewing a paper, preprint or technical report, or self-reviewing before submission.
+S: Summarize the paper's claims and contributions in your own words | Assess novelty and significance relative to literature | Evaluate methods and whether they support the claims | Check statistics, baselines, ablations and reproducibility details | Identify missing related work | Write major and minor comments with specific suggestions | Give a calibrated recommendation
+C: Each criticism cites a specific section, figure or equation | Suggestions are actionable | Recommendation consistent with comments
+P: Reviewing the paper you wish they had written | Vague criticisms | Ignoring strengths
+O: A structured review with summary, strengths, weaknesses, questions and recommendation.
+
+@scientific-writing
+D: Writes scientific papers and reports: structure (IMRaD), precise claims, figures and tables, methods detail, related work, abstracts and revision for clarity. Use when drafting or improving a research paper, thesis chapter, technical report or abstract.
+S: Define the core message and target venue/audience | Outline sections and the claim each supports | Write methods with enough detail to reproduce | Present results with figures and tables that stand alone | Discuss limitations and alternative explanations | Write abstract and introduction last | Revise for precision, concision and consistency of terms
+C: Every claim supported by results or citations | Figures labeled with units and uncertainty | Terminology consistent
+P: Overclaiming in abstract | Methods missing key details | Results mixed with interpretation
+O: Manuscript draft or revision with structure, figures and verified references.
+
+@citation-verification
+D: Verifies citations: that referenced works exist, metadata is correct (authors, year, venue, DOI), quotes are accurate and the cited source actually supports the claim. Use when checking references in a document, validating AI-generated citations, or auditing claims against sources.
+S: Extract each citation and the claim it supports | Look up each work by DOI, title and authors in reliable databases | Correct metadata errors | Open the source and check that it supports the claim | Check quotes verbatim | Flag nonexistent, misattributed or unsupportive citations | Produce a corrected reference list
+C: Each citation marked verified, corrected or invalid | Claims checked against source text | DOIs resolve
+P: Accepting citations because they look plausible | Checking existence but not support | Relying on secondary sources
+O: Citation audit table and corrected references.
+
+@mathematical-modeling
+D: Builds mathematical models of real systems: assumptions, variables, equations (ODE/PDE, stochastic, optimization), parameter estimation, validation and sensitivity analysis. Use when modeling a physical, biological, economic or engineering system, or translating a real problem into mathematics.
+S: Define the question and the system boundaries | State assumptions explicitly with justification | Choose variables, units and model type | Derive equations and check dimensional consistency | Estimate parameters from data | Validate against independent data | Run sensitivity analysis and state model limits
+C: Dimensional analysis consistent | Validation against data reported | Sensitivity to key parameters quantified
+P: Overly complex models for limited data | Hidden assumptions | Extrapolating beyond validity
+O: Model specification with assumptions, equations, parameters, validation and limitations.
+
+@linear-algebra
+D: Solves and explains linear algebra: vectors, matrices, linear systems, eigenvalues, SVD, decompositions, projections, numerical stability and applications in ML and engineering. Use when solving linear algebra problems, proving properties, implementing matrix computations, or explaining concepts like SVD or eigenvectors.
+S: Identify the structure: dimensions, rank, symmetry, sparsity, conditioning | Choose the appropriate method or decomposition | Solve step by step with clear notation | Check results: substitute back, verify dimensions, compare with numerical libraries | Consider numerical stability and conditioning | Interpret results geometrically where helpful | State assumptions and edge cases
+C: Solution verified by substitution or numerical check | Dimensions consistent | Conditioning considered for numerical work
+P: Inverting matrices explicitly when solving systems | Ignoring rank deficiency | Confusing row and column conventions
+O: Solution or explanation with steps, verification and interpretation.
+
+@advanced-calculus
+D: Solves and explains advanced calculus: multivariable calculus, vector calculus, series, limits, integrals, differential equations and rigorous proofs. Use when solving calculus problems, deriving results, checking proofs, or explaining concepts in analysis and vector calculus.
+S: Parse the problem and identify the concepts involved | Choose methods (substitution, integration by parts, change of variables, theorems) | Work step by step with justification for each step | Check conditions of theorems used (continuity, convergence, differentiability) | Verify with an independent method or symbolic/numeric computation | Present the final answer clearly | Note edge cases and assumptions
+C: Result verified numerically or symbolically | Theorem conditions checked | Units or dimensions consistent where applicable
+P: Interchanging limits, sums and integrals without justification | Sign errors | Ignoring convergence
+O: Worked solution or proof with verification.
+
+@probability-theory
+D: Solves and explains probability: random variables, distributions, expectation, conditional probability, Bayes' theorem, limit theorems, stochastic processes and simulation checks. Use when solving probability problems, modeling uncertainty, deriving distributions, or checking reasoning about chance.
+S: Define the sample space and random variables precisely | Identify independence and conditioning structure | Apply appropriate rules and theorems | Compute step by step | Verify with Monte Carlo simulation where feasible | Interpret the result in context | Check edge cases and sanity bounds
+C: Simulation agrees with analytic result | Probabilities within [0,1] and sum correctly | Assumptions stated
+P: Assuming independence incorrectly | Base rate neglect | Confusing P(A|B) with P(B|A)
+O: Solution with derivation, simulation check and interpretation.
+
+@statistical-analysis
+D: Performs statistical analysis: descriptive statistics, hypothesis tests, confidence intervals, regression, Bayesian methods, multiple comparisons, effect sizes and assumption checks, with Python or R. Use when analyzing data, choosing statistical tests, interpreting p-values or confidence intervals, or checking statistical claims.
+S: Understand the data, its generation and the question | Explore and clean data; check distributions and outliers | Choose methods matching data type and assumptions | Check assumptions (normality, independence, variance) | Report effect sizes with confidence intervals, not just p-values | Correct for multiple comparisons | Interpret cautiously and state limitations
+C: Assumptions checked and reported | Effect sizes and intervals reported | Code reproduces results
+P: p-hacking | Treating non-significance as proof of no effect | Ignoring dependence in data
+O: Analysis report with methods, results, diagnostics and reproducible code.
+
+@optimization-theory
+D: Formulates and solves optimization problems: linear, convex, integer, nonlinear and stochastic optimization, duality, gradient methods, solvers (CVXPY, OR-Tools, Gurobi, SciPy) and convergence analysis. Use when formulating decisions as optimization, choosing solvers or algorithms, or analyzing optimization methods.
+S: Define decision variables, objective and constraints | Classify the problem: LP, QP, convex, MILP, nonconvex | Choose a solver or algorithm suited to the class | Check feasibility and scaling | Solve and inspect solution, duals and sensitivity | Validate against simple cases or bounds | Report optimality gap and assumptions
+C: Solution satisfies all constraints | Optimality gap or convergence reported | Sensitivity analyzed
+P: Nonconvex problems treated as convex | Poor scaling causing solver failure | Ignoring integrality
+O: Formulation, solver choice, solution and sensitivity analysis.
+
+@information-theory
+D: Applies information theory: entropy, mutual information, KL divergence, coding, channel capacity, compression bounds and their uses in ML and communications. Use when computing or explaining information measures, analyzing compression or coding, or using information-theoretic ideas in ML.
+S: Define the random variables and distributions | Choose the measure (entropy, cross-entropy, MI, KL) for the question | Compute analytically or estimate from data with appropriate estimators | Check units (bits vs nats) | Validate estimates on known distributions | Interpret results in context | State estimator bias and limitations
+C: Units consistent | Estimates checked on known cases | Estimator bias discussed
+P: Naive MI estimation in high dimensions | Confusing KL direction | Misinterpreting entropy of continuous variables
+O: Calculations or analysis with derivations, estimates and interpretation.
+
+@graph-theory
+D: Solves graph problems: graph modeling, traversal, shortest paths, flows, matching, connectivity, coloring, spectral methods and algorithm complexity, with NetworkX or custom code. Use when modeling relations as graphs, choosing graph algorithms, or proving graph properties.
+S: Model the problem as a graph: nodes, edges, weights, direction | Identify the graph problem class | Choose an algorithm with appropriate complexity | Implement or use a library | Test on small graphs with known answers | Analyze complexity and scalability | Interpret results
+C: Algorithm verified on known small cases | Complexity stated | Edge cases (disconnected, cycles) handled
+P: Using Dijkstra with negative weights | Exponential algorithms on large graphs | Wrong model of direction or weights
+O: Graph model, algorithm, implementation and results.
+
+@numerical-methods
+D: Implements numerical methods: root finding, interpolation, numerical integration and differentiation, ODE/PDE solvers, linear solvers, floating-point error analysis and convergence testing. Use when solving equations numerically, choosing solvers, or debugging numerical instability and inaccuracy.
+S: Classify the problem and its conditioning | Choose a method with suitable accuracy and stability | Use established libraries (SciPy, NumPy, PETSc) where possible | Set tolerances and step sizes deliberately | Run convergence tests by refining parameters | Compare with analytic solutions or benchmarks | Analyze floating-point error
+C: Convergence order observed matches theory | Results compared to known solutions | Tolerances documented
+P: Stiff ODEs with explicit methods | Catastrophic cancellation | Trusting results without convergence checks
+O: Numerical solution with method choice, convergence evidence and error analysis.
+
+@computational-physics
+D: Simulates physical systems computationally: classical mechanics, molecular dynamics, Monte Carlo, finite difference/element methods, conservation checks and validation against theory. Use when building physics simulations, numerically solving physical equations, or validating simulation results.
+S: Define the physical model, equations and assumptions | Non-dimensionalize and choose units | Choose numerical schemes respecting conservation and stability | Implement with tests on known solutions | Check conservation laws (energy, momentum) | Run convergence studies | Compare with theory or experiment
+C: Conservation quantities monitored | Convergence demonstrated | Validation against analytic or experimental results
+P: Integrators that drift in energy | Unit mistakes | Too-large time steps
+O: Simulation code, validation results and analysis.
+
+@quantum-mechanics
+D: Solves and explains quantum mechanics: Schrödinger equation, operators, eigenstates, spin, perturbation theory, entanglement, measurement and computational methods, including quantum computing basics. Use when solving quantum problems, explaining quantum concepts, or simulating quantum systems.
+S: Define the system, Hamiltonian and boundary conditions | Choose representation and basis | Solve analytically or numerically (diagonalization, perturbation, variational) | Check normalization, hermiticity and units | Interpret results physically | Verify with known limits or cases | State approximations
+C: Results reduce to known cases | Normalization and units checked | Approximations stated
+P: Mixing conventions (ħ=1 vs SI) | Misinterpreting measurement | Ignoring degeneracy
+O: Solution or explanation with derivation, checks and interpretation.
+
+@electromagnetism
+D: Solves electromagnetism problems: Maxwell's equations, electrostatics, magnetostatics, waves, circuits, boundary conditions and computational EM. Use when solving field problems, analyzing circuits and waves, or explaining EM concepts.
+S: Identify geometry, sources, materials and boundary conditions | Choose the formulation and symmetry | Solve with appropriate methods (Gauss, Ampère, Laplace, numerical) | Check units and limiting cases | Verify with simulation or alternative method | Interpret physically | State assumptions
+C: Dimensional analysis consistent | Limiting cases checked | Boundary conditions satisfied
+P: Sign and direction conventions | Ignoring material properties | Applying static formulas to time-varying fields
+O: Solution with derivation, checks and interpretation.
+
+@thermodynamics
+D: Solves thermodynamics and heat transfer problems: laws of thermodynamics, cycles, entropy, phase changes, conduction, convection, radiation and thermal system analysis. Use when analyzing energy systems, heat transfer, thermal design or explaining thermodynamic concepts.
+S: Define the system, boundaries and process type | List knowns, unknowns and assumptions | Apply conservation of energy and mass, and the second law | Use property tables or correlations correctly | Solve with consistent units | Check results for physical plausibility (efficiency limits, entropy generation ≥ 0) | State assumptions and uncertainty
+C: Energy balance closes | Second law satisfied | Units consistent
+P: Using wrong property states | Ignoring losses | Exceeding Carnot limits
+O: Analysis with balances, calculations and plausibility checks.
+
+@control-theory
+D: Designs and analyzes control systems: modeling, transfer functions and state space, stability, PID tuning, frequency response, observers, optimal and robust control, and simulation. Use when designing controllers, tuning PID loops, analyzing stability, or simulating dynamic systems.
+S: Model the plant from physics or system identification | Define performance specs: overshoot, settling time, steady-state error, robustness | Analyze stability and margins | Design the controller (PID, state feedback, LQR, MPC) | Simulate with disturbances, noise and saturation | Check robustness to parameter variation | Plan safe testing on real hardware
+C: Simulation meets specs | Stability margins reported | Saturation and noise included in simulation
+P: Ignoring actuator saturation and integrator windup | Over-aggressive gains | Untested on model uncertainty
+O: Controller design with model, analysis, simulation results and tuning parameters.
+
+@scientific-simulation
+D: Builds and runs scientific simulations: model implementation, parameter sweeps, verification and validation, uncertainty quantification, performance and reproducibility. Use when simulating systems, running parameter studies, or ensuring simulation results are trustworthy.
+S: Specify model, parameters, outputs and validation data | Verify implementation against analytic or benchmark cases | Validate against experimental or observational data | Design parameter sweeps and seeds | Quantify uncertainty from parameters and numerics | Manage compute within resource limits | Version code, inputs and outputs
+C: Verification tests pass | Validation metrics reported | Runs reproducible from saved configs
+P: Confusing verification with validation | Untracked parameters | Over-resolution wasting compute
+O: Simulation package with V&V evidence, results and uncertainty.
+
+@scientific-visualization
+D: Creates scientific figures and visualizations: plot type selection, accurate axes and units, uncertainty display, colormaps, multi-panel figures and publication-quality output with matplotlib, seaborn, plotly or ParaView. Use when visualizing data or simulation results, preparing figures for papers, or improving the clarity of plots.
+S: Identify the message and comparison the figure must show | Choose the plot type matching data and question | Label axes with units; include uncertainty (error bars, intervals) | Use perceptually uniform, colorblind-safe colormaps | Avoid misleading scales; start axes appropriately | Produce vector or high-resolution output at the venue size | Generate figures from scripts for reproducibility
+C: Figure reproducible from script | Units and uncertainty shown | Readable at final size
+P: Rainbow colormaps | Truncated axes exaggerating effects | Overcrowded figures
+O: Figures with generating scripts and captions.
+
+@technical-engineering-drawing
+D: Produces and reads technical engineering drawings: orthographic projections, dimensions and tolerances (GD&T), sections, assemblies, standards (ISO, ASME), and CAD-generated drawings and diagrams. Use when creating or reviewing engineering drawings, specifying dimensions and tolerances, or producing technical diagrams for manufacturing or documentation.
+S: Define the part or system and the drawing's purpose | Choose views, sections and scale | Dimension according to function and manufacturing | Apply tolerances and GD&T where needed | Follow the chosen standard for symbols and title block | Generate from CAD where possible | Check completeness: can it be manufactured without questions
+C: All features fully dimensioned without redundancy | Standard followed consistently | Drawing reviewed against model
+P: Over- or under-dimensioning | Inconsistent standards | Tolerances that are impossible or unnecessary
+O: Engineering drawing or diagram with views, dimensions, tolerances and notes.
+
+@scientific-reproducibility
+D: Makes research reproducible: environment capture, version control, data provenance, seeds, pipelines, containers, documentation and independent re-execution. Use when preparing code and data for others to reproduce, auditing a study's reproducibility, or reproducing someone else's results.
+S: Capture environment: OS, language versions, dependencies with lockfiles or containers | Version code and data; record hashes | Fix seeds and document nondeterminism | Automate the pipeline from raw data to figures | Document steps in a README | Re-run from scratch in a clean environment | Report any differences
+C: Clean re-run reproduces key results | Environment fully specified | Data hashes match
+P: Manual undocumented steps | Missing data versions | Hardware-dependent nondeterminism unreported
+O: Reproducibility package with environment, pipeline, documentation and re-run evidence.
+
+@ablation-study
+D: Designs and runs ablation studies: removing or replacing one component at a time under matched conditions, controlling parameter count and compute, multiple seeds and interaction analysis. Use when determining which components of a model or system cause its performance, or validating claims about a method's parts.
+S: List components and hypotheses about each one's contribution | Define the baseline and matched training/evaluation conditions | Remove or replace one component per run | Control for parameter count and compute differences | Run multiple seeds per configuration | Analyze effects with uncertainty and check interactions | Report all ablations, including null results
+C: Each ablation changes exactly one factor | Seeds and variance reported | Compute and parameter differences documented
+P: Changing several settings in one ablation | Single-seed conclusions | Omitting ablations that did not support the story
+O: Ablation table with configurations, results with uncertainty and interpretation.
+
+@research-falsification-testing
+D: Tries to falsify research claims: identifying the strongest counter-tests, adversarial cases, alternative explanations, negative controls and pre-registered failure criteria. Use when stress-testing a hypothesis or result, before trusting a surprising finding, or when asked to try to prove a claim wrong.
+S: State the claim and what observations would refute it | List alternative explanations and confounders | Design tests most likely to break the claim | Include negative and positive controls | Run tests and record outcomes without adjusting criteria | Update confidence based on results | Report surviving and failed claims
+C: Failure criteria set before tests | Controls behave as expected | Results reported regardless of outcome
+P: Running only tests likely to confirm | Moving goalposts | Ignoring alternative explanations
+O: Falsification report with tests, outcomes and updated confidence.

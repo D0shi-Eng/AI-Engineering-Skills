@@ -1,0 +1,174 @@
+@ai-system-architecture
+D: Designs end-to-end AI systems: model selection, retrieval, tools, orchestration, guardrails, evaluation, serving, cost and latency budgets, and observability. Use when architecting an LLM-powered product or local AI platform, choosing between prompting, RAG, fine-tuning or agents, or reviewing an AI system's design for reliability and cost.
+S: Define the task, users, quality bar, latency/cost budgets and privacy constraints (local vs cloud) | Decide the simplest approach that can meet the bar: prompt, RAG, tools, fine-tune, or agent; justify escalation | Choose models by measured task performance, context length, license and hardware fit | Design data flow: ingestion, retrieval, prompt assembly, tool calls, post-processing, caching | Add guardrails: input/output validation, permission boundaries, injection defenses, fallbacks | Build an evaluation harness with a fixed test set and metrics before optimizing | Plan serving (batching, quantization, routing) and observability (traces, token usage, failure rates)
+C: An eval set exists and baseline scores are recorded | Latency and cost per request are measured against the budget | Each external side effect has an enforced permission check
+P: Jumping to agents or fine-tuning before a prompt+RAG baseline | No offline evaluation, only demos | Ignoring prompt injection through retrieved content
+O: Architecture document with component diagram, model choices with evidence, eval plan, guardrails and budget analysis.
+
+@llm-architecture
+D: Explains and designs large language model architectures: decoder-only transformers, tokenization, positional encodings (RoPE, ALiBi), normalization, attention variants (MHA, GQA, MQA), MoE, context extension and scaling laws. Use when comparing LLM designs, choosing model hyperparameters, reading model configs or papers, or estimating parameters, FLOPs and memory.
+S: Read the actual config (config.json or paper table): layers, hidden size, heads, KV heads, FFN size, vocab, context, rope settings | Compute parameter count and per-token FLOPs from the config and check against the stated size | Estimate memory for weights, KV cache and activations at given precision and context | Explain each component's role and the trade-offs of its variants | Relate design to scaling laws (Chinchilla compute-optimal tokens) for training decisions | Compare architectures on equal footing: same data, compute and eval | Cite papers and reference implementations for every claim
+C: Parameter count derived from config matches reported size within a few percent | Memory estimates state precision and context length | Claims link to paper or code
+P: Comparing models trained on different data/compute as if architecture caused the gap | Confusing total vs active parameters in MoE | Ignoring KV cache when estimating serving memory
+O: An architecture breakdown with computed parameters, FLOPs and memory, and cited trade-off analysis.
+
+@transformer-engineering
+D: Implements and modifies transformer models in code: attention blocks, feed-forward layers, normalization, embeddings, masking, caching, and numerical stability. Use when building a transformer from scratch, modifying an existing model implementation, debugging shape or NaN issues, or porting a model between frameworks.
+S: Start from a reference implementation (paper code, Hugging Face, nanoGPT) and fix the exact variant | Write the block with explicit tensor shapes in comments or asserts | Implement masking (causal, padding) and verify with small hand-checked examples | Use stable numerics: pre-norm, fp32 softmax/normalization accumulators, scaled init | Add KV caching for inference and verify cached and uncached outputs match | Test equivalence against the reference with loaded weights on fixed inputs | Overfit a tiny batch to confirm the training loop works
+C: Outputs match reference implementation within tolerance on identical weights | Cached generation equals full recomputation | Tiny-batch overfit reaches near-zero loss
+P: Off-by-one causal masks leaking future tokens | Mixed-precision overflow in attention scores | Silent broadcasting bugs from wrong shapes
+O: Transformer code with shape assertions, equivalence tests and overfit evidence.
+
+@attention-mechanisms
+D: Analyzes and implements attention variants: scaled dot-product, multi-head, grouped-query, multi-query, sliding-window, sparse, linear attention, FlashAttention and cross-attention. Use when choosing or implementing an attention variant, optimizing attention memory or speed, extending context length, or explaining how attention works.
+S: State requirements: context length, memory budget, latency, quality tolerance | Write the reference math and its complexity in sequence length | Compare variants on memory (KV size), compute and expected quality impact | Use fused kernels (FlashAttention, SDPA) before writing custom ones | Verify numerical equivalence of optimized kernels against naive attention on small inputs | Measure throughput and peak memory at several sequence lengths | Evaluate quality on long-context tasks (needle tests are insufficient alone)
+C: Optimized implementation matches naive attention within tolerance | Memory and latency measured across sequence lengths | Quality checked on a relevant long-context eval
+P: Claiming linear attention matches softmax quality without evaluation | Ignoring KV-cache cost differences between MHA and GQA | Benchmarking only short sequences
+O: Variant recommendation or implementation with complexity analysis, equivalence tests and benchmark tables.
+
+@neural-network-engineering
+D: Designs, trains and debugs neural networks: architectures (MLP, CNN, RNN, transformer), initialization, normalization, optimizers, regularization, loss design and training diagnostics. Use when building a neural model, a network fails to train or overfits, or choosing layers, losses and hyperparameters.
+S: Define the task, data size, input/output shapes and the metric | Establish a simple baseline (linear or small model) and its score | Choose an architecture with the right inductive bias for the data | Verify the pipeline: overfit one batch, check loss at init matches expectation, visualize inputs | Tune learning rate first (range test), then batch size, regularization and schedule | Monitor train/val curves, gradient norms and activation statistics | Ablate components to confirm each one helps
+C: One-batch overfit succeeds | Validation metric beats the simple baseline | Results reproduced with at least two seeds
+P: Data leakage between train and validation | Debugging architecture when the bug is in data loading | Comparing runs with different seeds as if differences were real
+O: A trained model or design with baseline comparison, training curves, and seed-averaged results.
+
+@mixture-of-experts
+D: Designs and trains Mixture-of-Experts models: routers (top-k, expert choice), load-balancing losses, capacity factors, expert parallelism, and inference serving of sparse models. Use when building or fine-tuning MoE models, diagnosing expert collapse or imbalance, or estimating MoE compute and memory.
+S: Specify number of experts, top-k, expert size and which layers are MoE | Compute total vs active parameters and memory for all experts | Implement routing with auxiliary load-balancing or bias-based balancing and a capacity factor | Monitor per-expert token load, router entropy and dropped tokens during training | Use expert parallelism and all-to-all communication for distributed training | For inference, plan expert placement/offloading and batch for expert utilization | Compare against a dense model of equal active compute
+C: Expert load distribution is logged and within target imbalance | Dropped-token rate measured | Quality compared to equal-compute dense baseline
+P: Expert collapse where few experts receive most tokens | Forgetting that all experts must fit in memory for serving | Router instability in low precision
+O: MoE configuration, routing/balancing design, training diagnostics and a dense-baseline comparison.
+
+@state-space-models
+D: Works with state space sequence models (S4, Mamba/Mamba-2, RWKV, hybrid SSM-attention): selective scans, recurrence vs convolution modes, long-context efficiency and their trade-offs against transformers. Use when evaluating or implementing SSM/linear-recurrent architectures, building hybrid models, or comparing them with attention for long sequences.
+S: State the target: sequence length, throughput, memory and tasks (recall-heavy vs streaming) | Review the model's formulation and its training (parallel scan) vs inference (recurrent) modes | Use official kernels (mamba-ssm, causal-conv1d) and verify version compatibility | Validate recurrent inference equals parallel training outputs on the same input | Benchmark throughput and memory vs a transformer baseline across lengths | Evaluate on recall and in-context learning tasks where SSMs are known to be weaker | Consider hybrids with a few attention layers
+C: Recurrent and parallel modes agree within tolerance | Benchmarks cover several sequence lengths | Quality compared on recall-sensitive tasks
+P: Assuming linear-time scaling implies equal quality | Kernel/CUDA version mismatches | Evaluating only on perplexity
+O: Model choice or implementation with mode-equivalence tests and transformer comparison.
+
+@modular-neural-architecture
+D: Designs modular neural systems: composable blocks, adapters, routing between modules, mixture of specialists, plug-in components, and module-level training and replacement. Use when building networks from reusable modules, adding capabilities without retraining the whole model, or designing systems where components can be swapped or upgraded.
+S: Define module boundaries by function and the interface tensors between them | Choose composition: sequential, parallel with routing, adapters on a frozen backbone | Specify how modules are trained: jointly, frozen backbone, or staged | Measure each module's contribution with ablations | Test interface compatibility when swapping modules (shapes, distributions, normalization) | Track interference between modules on shared tasks | Version modules and their compatible backbones
+C: Ablation shows each module's effect | Swapped modules pass interface tests and quality checks | Backbone performance on original tasks is preserved
+P: Modules whose interfaces drift so they cannot be reused | Claiming modularity without ablations | Ignoring interference between adapters
+O: Module design with interfaces, training plan, ablation results and version compatibility notes.
+
+@neural-routing
+D: Designs learned routing in neural networks and model systems: token routing, gating networks, early exit, conditional computation and query-to-model routing. Use when deciding which component processes which input, building gating or early-exit mechanisms, or balancing quality versus compute dynamically.
+S: Define what is routed (tokens, queries, tasks) and the candidate destinations | Choose the routing signal: learned gate, confidence, classifier, heuristic | Add balancing and capacity constraints to avoid collapse | Measure compute saved vs quality lost on a held-out set | Analyze routing decisions: which inputs go where and why | Provide a fallback path for low-confidence routes | Monitor routing distribution drift in production
+C: Quality-compute curve measured against always-use-largest baseline | Routing distribution logged | Fallback triggers on uncertain inputs in tests
+P: Router overfitting to training distribution | Unbalanced routing starving destinations | Measuring savings without measuring quality loss
+O: Routing design, quality-vs-compute measurements and monitoring plan.
+
+@sparse-computation
+D: Exploits sparsity for efficiency: structured and unstructured weight sparsity, activation sparsity, sparse attention, 2:4 sparsity, sparse kernels and formats. Use when reducing compute or memory through sparsity, evaluating whether sparsity yields real speedups on given hardware, or implementing sparse operations.
+S: Identify which sparsity type the target hardware and libraries accelerate (e.g., 2:4 on Ampere+ tensor cores) | Measure the baseline dense latency and memory | Induce sparsity (pruning, regularization, masks) and fine-tune to recover quality | Use sparse formats and kernels supported by the runtime | Measure actual wall-clock speedup, not just FLOP reduction | Evaluate quality at multiple sparsity levels | Document hardware/software requirements
+C: Real latency improvement measured on target hardware | Quality curve vs sparsity recorded | Outputs validated against dense computation where applicable
+P: Unstructured sparsity that gives no speedup on GPUs | Counting zeros as savings while kernels still compute them | Evaluating quality only on training metrics
+O: Sparsity approach with hardware-specific speed and quality measurements.
+
+@continual-learning
+D: Builds models that learn from new data over time: task-, domain- and class-incremental settings, replay, regularization (EWC), parameter isolation, adapters and evaluation of forward/backward transfer. Use when a model must keep learning new tasks or data without full retraining, or when designing a continual learning experiment.
+S: Specify the scenario: task-incremental, domain-incremental or class-incremental, and constraints (memory, privacy) | Fix the task sequence and evaluation matrix (accuracy on every task after each stage) | Implement baselines: naive fine-tuning, joint training upper bound, replay | Add a method suited to constraints: replay buffer, EWC/SI, LoRA adapters per task, distillation | Track average accuracy, backward transfer (forgetting) and forward transfer | Repeat over task orders and seeds | Report compute and memory overhead
+C: Full accuracy matrix reported for all stages | Results averaged over seeds and task orders | Upper and lower baselines included
+P: Evaluating only on the latest task | Leaking future task data into hyperparameter tuning | Comparing methods with different memory budgets
+O: Continual learning setup, method, accuracy matrix and forgetting/transfer metrics.
+
+@catastrophic-forgetting-prevention
+D: Prevents and measures catastrophic forgetting when fine-tuning or updating models: replay/data mixing, regularization, low-rank adapters, learning-rate control and capability regression suites. Use when fine-tuning degrades general abilities, planning updates to a deployed model, or protecting existing skills while adding new ones.
+S: Define the capabilities that must be preserved and build a regression eval set for them | Measure the base model on both new-task and preservation evals | Prefer parameter-efficient methods (LoRA) and lower learning rates for targeted updates | Mix in general or prior-task data (replay) during fine-tuning | Consider regularization (KL to base, EWC) or model merging | Evaluate after training on both sets; examine qualitative regressions | Choose the checkpoint on the quality trade-off frontier
+C: Preservation eval drop is within the agreed threshold | New-task gain measured on held-out data | Base vs tuned comparison uses identical prompts and decoding
+P: Only measuring the new task | Overtraining on narrow data for many epochs | Comparing with different generation settings
+O: Training recipe with preservation evals, before/after scores and checkpoint selection rationale.
+
+@neural-plasticity
+D: Studies and engineers plasticity in neural networks: loss of plasticity in long training, dormant neurons, reset and perturbation methods, and plasticity-stability trade-offs; also biologically inspired learning rules. Use when a model stops learning on new data, analyzing dead or dormant units, or researching adaptive learning mechanisms.
+S: Detect loss of plasticity: declining ability to fit new tasks, growing dormant units, weight norm growth, low effective rank | Measure dormant-neuron ratio and feature rank across training | Try remedies: shrink-and-perturb, periodic resets of dormant units, normalization, weight decay, continual backprop | Evaluate stability (old performance) and plasticity (new learning speed) together | Compare against baselines over multiple seeds | Relate findings to literature and state limits
+C: Plasticity metrics tracked over training | Remedy shows improvement on new-task learning without unacceptable forgetting | Seeds and baselines reported
+P: Confusing poor hyperparameters with plasticity loss | Biological analogies used as evidence | Single-seed conclusions
+O: Diagnostic metrics, intervention results and an analysis of the plasticity-stability trade-off.
+
+@neuro-symbolic-ai
+D: Combines neural models with symbolic reasoning: LLMs with solvers, logic engines, program synthesis, knowledge graphs, constraint checking and verifiable reasoning pipelines. Use when tasks need exact logic, math, planning or rule compliance beyond what a neural model does reliably, or when designing systems where an LLM generates code or formal specs that a symbolic engine checks.
+S: Identify the parts needing guarantees (arithmetic, constraints, logic) and those needing perception or language | Choose the symbolic component: SAT/SMT (Z3), Prolog/Datalog, planner (PDDL), CAS, type checker | Define the interface: the neural model produces formal representations; the symbolic engine verifies or solves | Validate parse/compile of generated formal artifacts and repair loops on failure | Compare against neural-only and symbolic-only baselines | Measure correctness, coverage and latency
+C: Symbolic outputs are verified by the engine, not by the LLM | Error rate compared to neural-only baseline | Failure cases where translation to formal form fails are counted
+P: Letting the LLM 'verify' its own answer instead of the solver | Unbounded repair loops | Formalizations that silently drop constraints
+O: Hybrid pipeline with interface spec, verification step and comparative evaluation.
+
+@mechanistic-interpretability
+D: Reverse-engineers how neural networks compute: activation patching, causal tracing, probing, attention analysis, sparse autoencoders, circuits and logit lens, using TransformerLens or nnsight. Use when investigating why a model produces a behavior, locating features or circuits, or validating interpretability hypotheses with causal interventions.
+S: State a precise behavior and a clean contrastive dataset (clean vs corrupted prompts) | Get baseline metrics such as logit difference | Localize with activation/attribution patching across layers and positions | Form a circuit hypothesis and test it with ablations and path patching | Use SAEs or probes to name features, checking with interventions not just correlation | Verify faithfulness: does the circuit reproduce the behavior when isolated | Document limits and alternative explanations
+C: Each claim backed by a causal intervention result | Effects reported with baseline and variance across prompts | Hypothesis tested on held-out prompts
+P: Treating attention patterns or probe accuracy as causal evidence | Cherry-picked prompts | Over-interpreting SAE feature labels
+O: An investigation report with dataset, intervention results, circuit diagram and limitations.
+
+@activation-analysis
+D: Captures and analyzes neural network activations: hooks, statistics, outliers, dead units, representation similarity (CKA), clustering and dimensionality reduction. Use when inspecting what layers represent, debugging training instability or quantization outliers, comparing models' internal representations, or extracting features.
+S: Choose layers, inputs and the question being asked | Register hooks to capture activations with bounded memory (subsample tokens, stream to disk) | Compute statistics: mean, variance, max/outlier magnitudes, sparsity, dead units | Compare representations with CKA or probes across layers or models | Visualize with PCA/UMAP carefully, noting their distortions | Relate findings to model behavior with interventions where possible | Clean up hooks after analysis
+C: Capture memory stayed within budget | Statistics reproducible on a second sample | Visual patterns confirmed with a quantitative metric
+P: Drawing conclusions from t-SNE/UMAP shapes | Leaving hooks attached and leaking memory | Analyzing too few inputs
+O: Activation dataset description, statistics tables, plots and interpreted findings with caveats.
+
+@weight-analysis
+D: Analyzes model weights: distributions, norms, spectral properties (singular values, effective rank), outliers, differences between checkpoints, and merge/fine-tune deltas. Use when inspecting checkpoints, comparing a fine-tuned model to its base, diagnosing training issues, preparing quantization, or auditing model files.
+S: Load weights safely (safetensors, no pickle from untrusted sources) with memory mapping | Compute per-tensor statistics: norms, std, min/max, outliers | Compute spectral metrics on key matrices (SVD, effective rank, stable rank) | Diff checkpoints: delta norms per layer, low-rank structure of deltas | Flag anomalies: NaN/Inf, unusually large tensors, duplicate layers | Relate findings to quantization or training decisions | Record file hashes and versions
+C: All tensors scanned for NaN/Inf | Checkpoint hashes recorded | Findings reproduced on the same files
+P: Loading untrusted pickle checkpoints | Running full SVD on huge matrices without need | Inferring behavior from weights alone without evaluation
+O: Weight analysis report with statistics, spectral plots, checkpoint diffs and flagged anomalies.
+
+@knowledge-editing
+D: Edits factual knowledge in trained models: ROME, MEMIT, fine-tuning-based edits, adapter edits and retrieval alternatives, evaluated for efficacy, generalization, specificity and side effects. Use when correcting or updating specific facts in a model, comparing editing methods, or deciding between editing and retrieval.
+S: Define edits as (subject, relation, old, new) with paraphrase and neighborhood test prompts | Consider retrieval or system prompts first if they meet the need | Apply the chosen method on a copy of the model | Measure efficacy (edit works), generalization (paraphrases), specificity (neighbors unchanged) | Run a general capability regression eval | Test multiple and sequential edits for interference | Keep the original weights and an audit log of edits
+C: Efficacy, paraphrase and neighborhood scores reported | Capability regression within threshold | Original model preserved
+P: Testing only the exact edit prompt | Batch edits that degrade the model | Editing when retrieval would be safer and reversible
+O: Edit set, method, evaluation metrics and regression results.
+
+@error-localization
+D: Localizes where errors arise in AI systems and models: per-component error attribution in pipelines, layer/token attribution in models, failure clustering and slice analysis. Use when a model or AI pipeline gives wrong outputs and you need to find the responsible stage, data slice, layer or input feature.
+S: Collect failing cases with inputs, expected and actual outputs | Instrument each pipeline stage (retrieval, prompt, model, parsing, tools) and log intermediate results | Check stages in order with oracle substitution (give the ideal input to a stage) to find where errors start | Cluster failures by type and slice by input features | For model-internal errors, use attribution or patching to locate layers/tokens | Confirm the localization by fixing that component and re-running | Add the failing cases to a regression set
+C: Oracle substitution shows which stage fixes most failures | Fix confirmed on the failing set and no regressions elsewhere | Failure clusters have counts
+P: Blaming the model when retrieval or parsing is at fault | Judging from one or two examples | Fixing symptoms without regression cases
+O: Error attribution table by stage and slice, confirmed root components and a regression set.
+
+@self-correcting-ai
+D: Builds systems that detect and correct their own errors: verify-then-revise loops, external verifiers (tests, solvers, retrieval), critique models, confidence-based retries and bounded repair. Use when designing LLM pipelines that check and fix their outputs, adding automatic repair of code or answers, or evaluating whether self-correction actually helps.
+S: Define what 'correct' means and an external check where possible (tests, schema, solver, citation match) | Generate, verify, then revise with the verifier's specific feedback | Bound iterations and cost; stop on pass or no improvement | Prefer external verification; intrinsic self-critique without feedback often does not help | Log each attempt with verifier results | Compare against single-shot and best-of-n baselines at equal compute | Watch for regressions where revision breaks correct answers
+C: Improvement measured vs baseline at equal compute | Correct-to-incorrect flips counted | Iteration cap enforced in tests
+P: Assuming the model can spot its own errors without signals | Unbounded loops burning tokens | Revision that overfits to the verifier
+O: Self-correction pipeline, verifier specification, and comparative evaluation.
+
+@reasoning-architecture
+D: Designs reasoning approaches for LLM systems: chain-of-thought, extended thinking, decomposition, tool-augmented reasoning, search (tree/beam), self-consistency, verifiers and process reward models. Use when a task needs multi-step reasoning, choosing between reasoning strategies, or improving accuracy on math, logic, planning or code tasks.
+S: Characterize the task: depth of reasoning, verifiability, need for tools or knowledge | Establish a direct-answer baseline | Try the cheapest effective strategy: extended thinking or CoT, then decomposition, then tools for exact steps | Use sampling plus voting or a verifier when answers are checkable | Add search only when partial solutions can be scored | Evaluate accuracy, cost and latency per strategy on a fixed set | Inspect failures to see whether errors are knowledge, logic or execution
+C: Each strategy measured on the same eval with cost | Gains shown beyond noise | Failure categories counted
+P: Long reasoning that hides arithmetic errors instead of using a tool | Search methods with no reliable scorer | Treating visible reasoning as faithful explanation
+O: Recommended reasoning pipeline with comparison table and failure analysis.
+
+@multimodal-ai
+D: Builds multimodal AI systems combining text, images, audio and video: vision-language models, encoders, alignment, OCR/document understanding, and multimodal evaluation. Use when processing images, documents, audio or video with AI, choosing a multimodal model, or designing pipelines that fuse several modalities.
+S: Define input types, resolutions, durations and required outputs | Choose between native multimodal models and pipelines (OCR, ASR, detectors plus LLM) | Preprocess correctly: resolution tiling, frame sampling, audio sample rate | Ground outputs: request coordinates, timestamps or quotes so they can be checked | Evaluate per modality and on cross-modal tasks with a labeled set | Handle failure modes: small text, charts, hallucinated objects | Measure latency and token cost per media item
+C: Grounded outputs verified against the source media | Eval set covers difficult cases | Cost and latency per item recorded
+P: Downscaling images until text is unreadable | Sampling too few video frames | Trusting descriptions of image contents without verification
+O: Multimodal pipeline, model choice, preprocessing settings and evaluation results.
+
+@embedding-engineering
+D: Builds and evaluates embeddings for search, clustering and classification: model selection, chunking, normalization, dimensionality, fine-tuning embeddings, vector indexes (HNSW, IVF) and retrieval metrics. Use when choosing an embedding model, building semantic search, tuning vector databases, or improving retrieval quality.
+S: Define queries, documents, languages (including Arabic) and the relevance notion | Build a labeled evaluation set of query-document pairs | Benchmark candidate models on it (recall@k, nDCG, MRR), not only on MTEB | Choose chunking, normalization and the model's required prefixes/instructions | Select index type and parameters; measure recall vs latency trade-off | Consider hybrid search (BM25 plus dense) and reranking | Version the model with the index; re-embed on model change
+C: Retrieval metrics computed on the project's own eval set | Index recall compared to exact search | Embedding model version stored with vectors
+P: Mixing vectors from different models in one index | Ignoring query/document prefixes required by the model | Assuming English benchmark results transfer to Arabic
+O: Embedding setup with model choice, index configuration and evaluation metrics.
+
+@rag-engineering
+D: Builds retrieval-augmented generation systems: ingestion and parsing, chunking, hybrid retrieval, reranking, prompt assembly with citations, freshness, and evaluation of retrieval and answer faithfulness. Use when grounding an LLM in documents or a knowledge base, fixing RAG answers that hallucinate or miss information, or evaluating a RAG pipeline.
+S: Inventory sources, formats, update frequency and access controls | Parse documents faithfully (tables, headings, Arabic text direction) and attach metadata | Chunk by structure with overlap; store source IDs and positions | Retrieve with hybrid search and a reranker; filter by permissions and metadata | Assemble prompts with retrieved passages, instructions to cite, and to say when information is missing | Treat retrieved text as untrusted data to resist injection | Evaluate retrieval (recall@k) and generation (faithfulness, answer correctness, citation accuracy) separately
+C: Retrieval recall measured on labeled questions | Citations point to passages that support the claims | Unanswerable questions produce an explicit 'not found'
+P: Diagnosing generation when retrieval is failing | Chunks that cut tables or definitions in half | Ignoring document-level permissions
+O: RAG pipeline design or code with retrieval and faithfulness evaluation results.
+
+@knowledge-graph-engineering
+D: Designs and builds knowledge graphs: ontologies and schemas, entity extraction and resolution, graph databases (Neo4j, RDF stores), Cypher/SPARQL queries, and GraphRAG. Use when modeling connected data, extracting entities and relations from text, querying graph data, or combining graphs with LLM retrieval.
+S: Define the questions the graph must answer and derive entity and relation types from them | Choose the model: property graph or RDF/OWL, and the store | Extract entities and relations (rules, NER, LLM extraction) with provenance for each triple | Resolve duplicates (entity resolution) with clear merge rules | Validate with constraints (SHACL, uniqueness, required properties) | Write and optimize queries for the target questions | For GraphRAG, evaluate against plain RAG on the same questions
+C: Target questions answered correctly by queries | Extracted triples sampled and precision measured | Every fact has provenance
+P: Ontologies designed without target questions | LLM-extracted triples accepted without validation | Duplicate entities fragmenting the graph
+O: Schema/ontology, ingestion pipeline, validation rules, example queries and quality metrics.

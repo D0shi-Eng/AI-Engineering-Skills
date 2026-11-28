@@ -1,0 +1,104 @@
+@project-discovery
+D: Discovers an unfamiliar project quickly and safely: reads docs, structure, build and run commands, key modules, conventions, current state and open issues before any change. Use when starting work on a new or unfamiliar codebase, resuming an old project, or onboarding to a repository.
+S: Read README, CLAUDE.md/AGENTS.md, contributing guides and recent changelog | Map the directory structure, languages and entry points | Identify build, test, run and lint commands from config files | Read recent git history and open branches | Locate the modules relevant to the task | Note conventions: style, patterns, testing approach | Summarize current state, risks and questions before acting
+C: Commands identified from actual config, not guessed | Summary cites files | No changes made during discovery
+P: Making changes before understanding conventions | Trusting stale documentation | Reading everything instead of targeting the task
+O: Project brief with structure, commands, conventions, relevant modules and open questions.
+
+@requirements-engineering
+D: Elicits, analyzes and specifies requirements: stakeholder needs, user stories, acceptance criteria, non-functional requirements, priorities, ambiguities and traceability. Use when turning an idea or request into clear requirements, writing specs or user stories, or clarifying ambiguous asks.
+S: Identify stakeholders and their goals | Elicit needs through questions, examples and existing artifacts | Write requirements as testable statements with acceptance criteria | Capture non-functional requirements with measurable targets | Identify ambiguities, conflicts and assumptions; resolve or flag them | Prioritize (MoSCoW or value/effort) | Maintain traceability to tests and design
+C: Each requirement testable | Ambiguities listed and resolved or flagged | Priorities agreed
+P: Solution-first requirements | Vague words like fast or user-friendly without metrics | Missing edge cases
+O: Requirements specification with acceptance criteria, priorities and open questions.
+
+@complex-task-decomposition
+D: Breaks complex tasks into manageable, verifiable subtasks: dependency mapping, sizing, critical path, parallelizable work and clear done-criteria. Use when facing a large or ambiguous task, planning multi-step work, or splitting work for parallel execution.
+S: Restate the overall goal and success criteria | Identify major components or phases | Break each into subtasks small enough to complete and verify | Map dependencies and the critical path | Mark parallelizable subtasks | Define done-criteria and evidence for each | Identify risks and unknowns to tackle first
+C: Each subtask has a done-criterion | Dependencies acyclic | Sum of subtasks covers the goal
+P: Subtasks too large to verify | Missing integration steps | Ignoring unknowns until late
+O: Task breakdown with dependencies, done-criteria and order.
+
+@execution-planning
+D: Creates executable plans: steps, sequencing, resources, checkpoints, verification gates, risks and rollback points for technical work. Use when preparing to implement a feature, migration or project, or when the user asks for a step-by-step plan before execution.
+S: Gather requirements, constraints and current state | Define steps with inputs, outputs and verification | Sequence by dependencies and risk | Add checkpoints and gates (tests, reviews, approvals) | Identify rollback points for risky steps | Estimate effort and resources | Get approval for scope before execution
+C: Every step has a verification | Risky steps have rollback | Plan matches constraints
+P: Plans with no checks | Overly rigid plans | Missing approvals for irreversible steps
+O: Execution plan with steps, gates, risks and rollback points.
+
+@autonomous-task-execution
+D: Executes multi-step tasks autonomously and reliably: following a plan, verifying each step, handling errors, staying in scope, keeping state and reporting honestly. Use when the user asks to complete a task end to end without stopping, or when running long tasks with minimal supervision.
+S: Confirm scope, success criteria and boundaries (what not to touch) | Create a written plan and progress tracker | Execute step by step, verifying results before proceeding | Handle errors by diagnosing, not repeating | Pause for approval before irreversible or out-of-scope actions | Keep state updated for resumption | Finish with full verification and an honest report
+C: Each step verified | Scope respected (diff limited to task) | Final report distinguishes done, partial and not done
+P: Claiming completion without verification | Scope creep | Silent workarounds for failures
+O: Completed task with evidence of verification and an honest status report.
+
+@task-progress-tracking
+D: Tracks progress on tasks and projects: status per item, blockers, evidence of completion, burndown, and concise status updates. Use when managing a multi-step task list, reporting progress, or keeping work resumable across sessions.
+S: List tasks with owners and done-criteria | Maintain status: pending, in progress, blocked, done (with evidence) | Record blockers with what is needed to unblock | Update status at each meaningful change | Summarize progress with numbers | Keep the tracker in a durable place | Close items only with evidence
+C: Done items have evidence | Blockers have next actions | Tracker current
+P: Marking done without evidence | Stale trackers | Status updates without numbers
+O: Progress tracker and status summary.
+
+@risk-management
+D: Identifies, assesses and mitigates project and technical risks: risk registers, likelihood and impact, mitigations, contingencies, owners and monitoring. Use when planning projects, before risky changes, or when assessing what could go wrong.
+S: Brainstorm risks across technical, schedule, resource, security and external categories | Assess likelihood and impact | Prioritize top risks | Define mitigations and contingency plans | Assign owners and triggers | Monitor and update regularly | Record realized risks and lessons
+C: Top risks have mitigations and owners | Triggers defined | Register updated
+P: Listing risks without actions | Ignoring low-likelihood high-impact risks | Never updating
+O: Risk register with ratings, mitigations, owners and triggers.
+
+@change-impact-analysis
+D: Analyzes the impact of a proposed change: affected code, dependencies, data, APIs, users, tests and operations, with risk rating and verification plan. Use before modifying shared code, APIs, schemas or configuration, or when estimating what a change might break.
+S: Define the change precisely | Find direct references (search, call graphs, LSP references) | Trace indirect impacts: consumers, data, configuration, deployments | Identify affected tests and gaps | Assess compatibility: breaking or not | Rate risk and plan mitigations | Define verification steps
+C: References found with tools, not memory | Breaking changes identified | Verification plan covers affected areas
+P: Missing dynamic or cross-repo usage | Underestimating data migrations | No rollback plan
+O: Impact analysis with affected areas, risk and verification plan.
+
+@rollback-engineering
+D: Designs and executes rollbacks: reversible deployments, database migration rollback, feature flags, backups, blue-green/canary, and tested rollback procedures. Use when planning risky changes, a deployment fails, or ensuring any change can be undone safely.
+S: Identify what must be reversible: code, config, data, infrastructure | Choose mechanisms: version pinning, feature flags, blue-green, backups | Make migrations backward compatible (expand/contract) | Take and verify backups before changes | Write a step-by-step rollback procedure | Test rollback in a non-production environment | Define rollback triggers and decision owner
+C: Rollback tested successfully | Backups verified restorable | Triggers defined
+P: Irreversible migrations | Untested rollback scripts | Data written by new version incompatible with old
+O: Rollback plan, tested procedure and backup evidence.
+
+@release-engineering
+D: Manages releases: versioning (SemVer), changelogs, release branches and tags, build reproducibility, artifact signing, release notes and staged rollouts. Use when preparing a release, setting up release automation, or tagging and publishing versions.
+S: Decide the version number by change type | Ensure the build is reproducible from a tag | Generate changelog and release notes from commits/PRs | Run full test and quality gates | Build, sign and checksum artifacts | Publish with staged rollout where possible | Verify published artifacts and monitor
+C: Tag matches built artifacts | Checksums published | Release notes reviewed
+P: Releasing from dirty working trees | Missing changelog entries | Unsigned artifacts
+O: Release with tag, artifacts, checksums, notes and verification.
+
+@ci-cd-engineering
+D: Builds CI/CD pipelines: GitHub Actions, GitLab CI, Azure Pipelines; build, test, lint and security stages, caching, secrets, environments, approvals and deployment automation. Use when setting up or fixing CI/CD, speeding up pipelines, or automating deployments.
+S: Map required stages: build, lint, test, security scan, package, deploy | Pin action and tool versions | Cache dependencies correctly | Use least-privilege tokens and secrets from the platform store | Separate environments with approvals for production | Make pipelines fast with parallel jobs and test splitting | Add status checks and notifications
+C: Pipeline passes on clean runner | Secrets not printed in logs | Production deploy requires approval
+P: Unpinned third-party actions | Overprivileged tokens | Flaky tests blocking pipelines
+O: Pipeline configuration with documentation and run evidence.
+
+@devops-engineering
+D: Practices DevOps: infrastructure as code (Terraform, Pulumi), containers (Docker), orchestration (Kubernetes), configuration management, environments, automation and reliability practices. Use when provisioning infrastructure, containerizing apps, setting up environments, or automating operations.
+S: Define environments and infrastructure requirements | Write infrastructure as code with modules and state management | Containerize with minimal, non-root images and pinned bases | Manage configuration and secrets per environment | Automate provisioning and deployment | Add monitoring and backups | Review plans (terraform plan) before applying; apply only with approval
+C: IaC plan reviewed before apply | Images scanned and non-root | Environment reproducible from code
+P: Manual changes drifting from IaC | Running containers as root | Applying infrastructure changes without plan review
+O: IaC, container files, deployment automation and plan/apply evidence.
+
+@observability-engineering
+D: Builds observability: structured logs, metrics, distributed traces with OpenTelemetry, dashboards, SLOs, alerting and debugging with telemetry. Use when instrumenting services, setting up monitoring and alerts, defining SLOs, or diagnosing issues with logs and traces.
+S: Define key questions and SLOs from user experience | Instrument with OpenTelemetry: traces, metrics, logs with correlation IDs | Use structured logging with consistent fields; avoid sensitive data | Build dashboards for golden signals (latency, traffic, errors, saturation) | Create alerts on SLO burn rates with runbooks | Control cardinality and cost | Test alerts with simulated failures
+C: Traces connect across services | Alerts fire in simulated failure | No sensitive data in logs
+P: Alerting on every metric | High-cardinality labels exploding costs | Logs without correlation
+O: Instrumentation, dashboards, SLOs, alert rules and runbooks.
+
+@incident-management
+D: Manages incidents: detection, triage, severity, roles (incident commander), communication, mitigation, resolution and postmortems. Use when handling an outage or production issue, setting up incident processes, or coordinating response.
+S: Declare the incident and set severity | Assign roles: commander, communications, operations | Stabilize first: mitigate impact (rollback, failover, feature flag) | Communicate status regularly to stakeholders | Gather evidence and timeline as you go | Resolve and verify recovery | Run a blameless postmortem with actions
+C: Mitigation verified by metrics | Timeline recorded | Postmortem actions assigned
+P: Debugging root cause before mitigating | Silent incidents without updates | Blame culture
+O: Incident record with timeline, actions, communications and postmortem.
+
+@project-completion-verification
+D: Verifies that a project or task is genuinely complete: requirements traceability, tests, builds, documentation, deployment and evidence-backed sign-off. Use when declaring a project or feature done, before handoff, or when auditing claimed completion.
+S: List all requirements and acceptance criteria | Map each to evidence: tests, demos, artifacts | Run full builds and test suites | Check docs, configuration and deployment readiness | Verify no leftover TODOs, stubs or debug code | Record PASS/PARTIAL/FAIL/NOT_RUN per item | Summarize remaining gaps honestly
+C: Every requirement mapped to evidence | Full suite executed | Gaps listed
+P: Declaring done because code was written | Ignoring documentation and deployment | Hiding partial items
+O: Completion report with traceability matrix, evidence and remaining gaps.

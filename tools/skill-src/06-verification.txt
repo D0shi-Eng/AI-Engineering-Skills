@@ -1,0 +1,139 @@
+@systematic-debugging
+D: Debugs systematically: reproduce, observe, form hypotheses, test them one at a time, bisect, find the root cause and verify the fix with a regression test. Use when encountering a bug, crash, failing test, flaky behavior or any unexpected result, before proposing a fix.
+S: Reproduce the problem reliably with the smallest input and record exact error text | Gather facts: logs, stack traces, recent changes (git log/diff), environment versions | Form explicit hypotheses ranked by likelihood and cheapness to test | Test one hypothesis at a time with a decisive experiment (log, breakpoint, assertion) | Narrow down with bisection (git bisect, input reduction, disabling components) | Identify the root cause and explain the full causal chain | Write a failing test, fix, confirm it passes, run the broader suite
+C: Regression test fails before the fix and passes after | Full relevant suite passes | Root cause explains all observed symptoms
+P: Guessing fixes without reproducing | Changing several things at once | Stopping at the first plausible cause that does not explain all symptoms
+O: Root-cause explanation, the fix, a regression test and before/after evidence.
+
+@root-cause-analysis
+D: Performs root cause analysis of incidents and defects: timeline reconstruction, 5 Whys, fishbone, fault trees, contributing factors and corrective actions, in a blameless format. Use when analyzing an outage, production incident, recurring defect or process failure, or writing a postmortem.
+S: Collect evidence: logs, metrics, alerts, deploys, chat and tickets with timestamps | Build a precise timeline from first trigger to recovery | Separate trigger, root causes and contributing factors | Ask why repeatedly, backing each answer with evidence | Check detection and response: why it was not caught earlier | Define corrective actions that remove causes, with owners and dates | Verify actions are implemented and effective later
+C: Every causal link has cited evidence | Actions address root and contributing causes, not just the trigger | Timeline timestamps reconciled across sources
+P: Stopping at 'human error' | Blame-oriented language | Actions that are vague ('be more careful')
+O: A blameless RCA/postmortem with timeline, causes, evidence and tracked corrective actions.
+
+@test-driven-development
+D: Practices test-driven development: write a failing test, write the minimal code to pass, refactor, repeat; with test naming, granularity and design feedback. Use when implementing a feature or bugfix test-first, when the user asks for TDD, or when designing code that must be testable.
+S: Pick the next small behavior and write a test for it that states the expected outcome | Run it and confirm it fails for the expected reason | Write the simplest code that passes | Run all tests; keep them green | Refactor code and tests while green | Repeat with the next behavior, including edge and error cases | Commit at green checkpoints
+C: Each test was observed failing before implementation | All tests pass after each cycle | Tests describe behavior, not implementation details
+P: Writing tests after the code and calling it TDD | Tests coupled to internals so refactoring breaks them | Giant steps that skip the red phase
+O: Implemented feature with tests created in red-green-refactor cycles and a passing suite.
+
+@unit-testing
+D: Writes effective unit tests: isolation, arrange-act-assert, test doubles, parametrization, edge cases, determinism and coverage that matters, in pytest, Jest/Vitest, xUnit, JUnit, cargo test and others. Use when adding unit tests, improving test quality, testing tricky logic, or fixing flaky or brittle tests.
+S: Identify units with logic worth testing and their behaviors | Use the project's framework and conventions | Structure tests as arrange-act-assert with descriptive names | Cover happy path, boundaries, invalid input and error handling | Use fakes/stubs for external dependencies; avoid over-mocking internals | Control nondeterminism: time, randomness, concurrency, file system | Check coverage for untested branches, prioritizing risk
+C: Tests pass reliably on repeated runs | Each test fails when the behavior it covers is broken (mutation check where practical) | No real network or external state in unit tests
+P: Testing implementation details | Asserting too little (only no exception) | Shared mutable fixtures causing order dependence
+O: Unit tests with clear names, edge-case coverage and passing results.
+
+@integration-testing
+D: Tests integration between components: databases, APIs, queues, file systems and third-party services, with Testcontainers, test databases, contract tests and controlled fixtures. Use when verifying that modules work together, testing database or API layers against real dependencies, or setting up integration test environments.
+S: Define the integration points and the contracts to verify | Use real dependencies in containers or local instances where feasible | Create isolated test data per test and clean up | Mock only external services you do not own, at the network boundary | Test failure behavior: timeouts, errors, retries | Keep tests deterministic and parallel-safe | Run in CI with the same setup
+C: Tests run against real dependency versions used in production | Test data isolated and cleaned up | Failure scenarios covered
+P: Tests depending on shared mutable environments | Mocks that diverge from real behavior | Slow suites with no parallelism
+O: Integration test suite with environment setup and passing evidence.
+
+@end-to-end-testing
+D: Builds end-to-end tests for web and desktop apps with Playwright, Cypress or WebDriver: user flows, stable selectors, test data, waiting strategies and flake control. Use when testing complete user journeys, setting up E2E automation, or fixing flaky UI tests.
+S: Select critical user journeys that justify E2E cost | Use resilient selectors (roles, labels, test IDs) | Seed test data through APIs or fixtures, not the UI | Wait on conditions, never fixed sleeps | Capture traces, screenshots and videos on failure | Run in CI against a deployed or local test environment | Track and fix flaky tests immediately
+C: Tests pass repeatedly (e.g., 5 consecutive runs) | Failure artifacts captured | Run time within CI budget
+P: Testing everything through E2E | Fixed waits causing flakiness | Tests depending on each other
+O: E2E suite covering critical flows with stability evidence.
+
+@regression-testing
+D: Prevents regressions: regression suites, golden/snapshot tests, test selection by impact, baselines for performance and quality, and bisecting regressions. Use when changes might break existing behavior, building a regression suite, investigating something that used to work, or comparing behavior before and after a change.
+S: Capture current behavior as a baseline before changes | Add a regression test for every fixed bug | Select tests by change impact, then run the full suite before merge | Use snapshot/golden tests for complex outputs, reviewing diffs deliberately | Track performance baselines with thresholds | When a regression appears, bisect to the introducing change | Report differences with before/after evidence
+C: Baseline captured before the change | Full suite passes before merge | Any changed snapshot reviewed and justified
+P: Blindly updating snapshots | Running only tests near the change | Performance regressions unnoticed due to no baseline
+O: Regression results with before/after comparison and any bisected cause.
+
+@stress-testing
+D: Stress-tests systems beyond normal load to find breaking points: resource exhaustion, degradation behavior, recovery and limits, under explicit authorization and safety bounds. Use when the user explicitly asks to find capacity limits or failure behavior under extreme load, and has authorized resource-intensive testing.
+S: Confirm explicit authorization, target environment (never production unless approved) and abort conditions | Read baseline resource usage and set hard caps (CPU, RAM, disk, temperature, time) | Ramp load gradually while monitoring | Record the breaking point and failure mode | Verify recovery after load drops | Stop immediately if limits or instability appear | Report limits and weak points with evidence
+C: Authorization recorded before running | Monitoring captured throughout | System recovered to baseline after test
+P: Stress-testing shared or production systems without approval | No abort criteria | Confusing a load generator bottleneck with a system limit
+O: Stress test report with configuration, breaking points, failure modes and recovery behavior.
+
+@load-testing
+D: Load-tests services at expected and peak traffic with k6, Locust, JMeter or wrk: realistic scenarios, ramp profiles, SLO-based thresholds and bottleneck analysis. Use when validating that a service meets latency/throughput targets, capacity planning, or comparing performance before and after changes.
+S: Define SLOs and expected traffic mix from real data | Write scenarios with realistic think time, data variety and auth | Use an isolated, production-like environment | Ramp up, hold steady state, ramp down | Monitor server metrics alongside client metrics | Check that the load generator is not the bottleneck | Analyze p50/p95/p99, errors and saturation points
+C: Thresholds evaluated against SLOs | Generator resource usage checked | Results reproducible across runs
+P: Testing a single cached endpoint | Ignoring error rates while reporting latency | Running against production without approval
+O: Load test scripts, results versus SLOs and bottleneck findings.
+
+@fault-injection
+D: Injects faults to test resilience: latency, errors, dropped connections, process kills, disk full and dependency outages, using toxiproxy, chaos tools or test doubles, with blast-radius control. Use when verifying timeouts, retries, fallbacks and recovery, or running controlled chaos experiments.
+S: State the hypothesis: under fault X, system behaves as Y | Choose the smallest safe environment and blast radius | Inject one fault type at a time | Observe user-facing behavior, metrics and recovery | Have an abort switch and restore procedure | Compare observed behavior with the hypothesis | Fix gaps and re-run
+C: Each experiment has a written hypothesis and result | Fault was removed and system restored | Fixes verified by re-running the experiment
+P: Chaos without hypotheses | Faults injected in production without safeguards | Multiple simultaneous faults obscuring causes
+O: Experiment log with hypotheses, results, gaps found and fixes.
+
+@property-based-testing
+D: Writes property-based tests with Hypothesis, fast-check, proptest, QuickCheck or FsCheck: invariants, generators, shrinking, round-trip and oracle properties. Use when testing functions with large input spaces, parsers and serializers, algorithms with invariants, or when example-based tests miss edge cases.
+S: Identify properties: round-trip, invariants, idempotence, commutativity, oracle comparison, metamorphic relations | Write generators that cover the real input domain including edge cases | Start with simple properties and add complex ones | Let the framework shrink failures to minimal cases | Save failing examples as regression tests | Tune example counts for CI time | Combine with example tests for readability
+C: Properties catch a deliberately introduced bug | Shrunk counterexamples saved as regression tests | Generator covers boundary values
+P: Properties that restate the implementation | Generators too narrow to find bugs | Filtering too many generated values
+O: Property tests with generators, any found bugs and saved regressions.
+
+@performance-profiling
+D: Profiles performance of CPU, memory, I/O and GPU: sampling and instrumenting profilers, flame graphs, benchmarks, and hotspot analysis across languages (perf, py-spy, dotnet-trace, async-profiler, Chrome DevTools, Nsight). Use when code is slow, latency is high, resource usage is excessive, or before optimizing anything.
+S: Define the metric and target (latency, throughput, memory) | Build a reproducible benchmark with realistic input | Profile with low-overhead sampling first; produce flame graphs | Identify top hotspots and whether they are CPU, memory, I/O or lock bound | Form an optimization hypothesis and change one thing | Re-measure with multiple runs and compare distributions | Stop when the target is met
+C: Before/after measurements on identical workload with variance | Profile identifies the hotspot that was changed | Results not distorted by background load
+P: Optimizing without profiling | Micro-benchmarks that do not reflect real usage | Profiling debug builds
+O: Profiling evidence, changes made and before/after benchmark results.
+
+@code-review
+D: Reviews code changes for correctness, security, performance, maintainability, tests and adherence to project conventions, producing prioritized, actionable findings. Use when reviewing a pull request, diff or file, before merging, or when the user asks for feedback on code.
+S: Understand the intent: read the PR description, linked issue and tests | Read the diff in context of surrounding code | Check correctness first: logic, edge cases, error handling, concurrency | Check security: input validation, auth, secrets, injection | Check tests: do they cover the change and would they fail without it | Check maintainability: naming, structure, duplication, conventions | Write findings ranked by severity with file:line, problem, and suggested fix
+C: Each finding references a specific location and failure scenario | Critical issues verified by reasoning or running code | Distinguishes blocking issues from nits
+P: Nitpicking style while missing logic bugs | Vague comments without suggested fixes | Reviewing only the diff without the context
+O: Prioritized review findings with locations, explanations and suggested fixes.
+
+@architecture-review
+D: Reviews system architecture against quality attributes: structure, dependencies, coupling, scalability, reliability, security, operability and alignment with documented decisions. Use when assessing an existing system's design, preparing for scaling or a major change, or auditing architectural drift.
+S: Gather architecture docs, ADRs and the actual code and deployment structure | Reconstruct the real architecture from code (dependency graphs, call graphs) | Compare intended vs actual architecture | Evaluate against quality attribute scenarios | Identify risks, sensitivity points and trade-offs | Prioritize findings by impact and effort | Recommend changes with incremental paths
+C: Findings cite code or config evidence | Intended vs actual differences documented | Recommendations linked to quality attributes
+P: Reviewing diagrams instead of the real system | Recommending rewrites without incremental paths | Ignoring operational aspects
+O: Architecture review report with actual architecture map, risks, findings and recommendations.
+
+@read-only-project-audit
+D: Audits a project without changing anything: structure, build and test status, dependencies, documentation, security hygiene and gaps, using only read operations. Use when the user asks to inspect, assess or audit a project or repository without modifications, or before starting work on an unfamiliar codebase.
+S: Confirm read-only scope; use only read commands and no installs or writes | Map structure: languages, entry points, modules, configs | Read docs and compare to actual code | Inspect build/test configuration and recent CI results if available | Check dependency manifests, lockfiles and obvious security issues (secrets in repo) | Note test coverage gaps and dead areas | Produce findings with file paths and evidence
+C: No files were modified (git status unchanged) | Every finding cites a path or command output | Unverified items marked NOT_RUN
+P: Running builds or installers that write files | Accepting README claims without checking code | Reporting guesses as findings
+O: Audit report with project map, findings by severity, evidence and next steps.
+
+@gap-analysis
+D: Compares current state with a target (requirements, spec, standard, roadmap) to find missing, partial and incorrect items, with evidence and prioritized remediation. Use when checking what is missing to meet requirements, comparing implementation against a spec, or preparing a compliance or readiness gap list.
+S: Define the target as a checklist of requirements | Collect evidence of current state for each item | Classify each as met, partial, missing or unknown | Record evidence and the gap description | Assess impact and effort for each gap | Prioritize remediation | Identify items that need clarification
+C: Every requirement has a status with evidence | Unknowns listed explicitly | Prioritization criteria stated
+P: Marking items met based on intent | Vague requirements left uninterpreted | Missing evidence links
+O: Gap matrix with status, evidence, impact and remediation plan.
+
+@dead-code-detection
+D: Finds and safely removes dead code: unused functions, files, exports, dependencies, feature flags and unreachable branches, using static tools, coverage and runtime data. Use when cleaning up a codebase, reducing bundle size, or verifying whether code is still used before deleting it.
+S: Run static detectors (vulture, ts-prune/knip, unused-imports, IDE inspections, cargo-udeps) | Cross-check with coverage and production usage data where available | Account for dynamic use: reflection, plugins, string-based imports, public APIs | Classify candidates by confidence | Remove in small batches with tests | Check build, tests and bundle size after each batch | Keep removals revertible
+C: Build and tests pass after removal | Dynamic usage checked for each candidate | Size reduction measured where relevant
+P: Deleting public API used by external consumers | Missing reflection-based usage | Large removals in one commit
+O: Dead code inventory with confidence and evidence, and verified removal commits.
+
+@mock-detection
+D: Detects fake, stubbed or simulated implementations presented as real: hardcoded responses, placeholder logic, mocked services in production paths, and tests that only test mocks. Use when verifying that a feature is truly implemented, auditing AI-generated code, or checking whether results come from real execution.
+S: Trace the feature from entry point to the real side effect or data source | Search for markers: hardcoded returns, TODO stubs, sleep-based fakes, 'mock', 'fake', 'dummy', random results | Check configuration for test doubles wired into production builds | Inspect tests: do they assert real behavior or only mock interactions | Run the feature against a real dependency in a safe environment | Report each finding with evidence and impact
+C: End-to-end execution against real dependency attempted or marked NOT_RUN | Each finding has file:line evidence | Production wiring inspected
+P: Confusing legitimate test doubles in tests with fakes in production | Trusting UI output without tracing the backend | Missing feature flags that swap implementations
+O: Report of real vs simulated components with evidence and remediation.
+
+@evidence-based-verification
+D: Verifies claims with direct evidence: running commands, reading outputs, checking files, hashes and logs, and labeling each claim as observed, inferred or unverified. Use when confirming that something works, before reporting results, or when asked to prove a claim.
+S: List the claims to verify | For each claim, define what evidence would prove or disprove it | Collect evidence directly: run the command, open the file, query the system | Record exact commands, outputs, timestamps and versions | Label each claim observed, inferred or unverified | Report contradictions and failed checks prominently | Keep evidence reproducible
+C: Each claim mapped to evidence | Commands and outputs recorded | Unverified claims labeled as such
+P: Using memory or earlier summaries as evidence | Selective reporting of passing checks only | Evidence from a different environment or version
+O: Verification table of claims, evidence and status.
+
+@production-readiness-audit
+D: Audits whether a system is ready for production: reliability, observability, security, performance, data protection, deployment, rollback, documentation and on-call readiness. Use when preparing a launch, reviewing a service before go-live, or creating a production readiness checklist.
+S: Gather architecture, runbooks, CI/CD, monitoring and security configuration | Check reliability: health checks, timeouts, retries, capacity, failover | Check observability: logs, metrics, traces, alerts with owners | Check security: authn/authz, secrets, dependencies, data protection | Check deployment: automated, versioned, reversible, tested rollback | Check operations: runbooks, on-call, incident process, backups and restore test | Rate each area and list blockers
+C: Each checklist item has evidence or NOT_RUN | Rollback and restore actually tested | Blockers clearly separated from recommendations
+P: Checklist ticking without evidence | Untested backups | Alerts without owners
+O: Readiness report with scored areas, evidence, blockers and remediation plan.

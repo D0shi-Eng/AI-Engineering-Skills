@@ -1,0 +1,104 @@
+@technical-content-writing
+D: Writes technical content: tutorials, blog posts, guides, explainers and documentation articles with accurate, tested examples and clear structure for the target reader. Use when writing technical articles, tutorials or explainers, or turning engineering work into publishable content.
+S: Define the reader's level and what they should be able to do after reading | Outline with a logical progression | Write with concrete examples and tested code | Explain why, not only how | Use visuals and diagrams where they clarify | Edit for concision and accuracy | Verify every command and claim
+C: Code samples run as shown | Technical claims verified | Structure matches reader goal
+P: Untested code | Jargon without explanation | Burying the main point
+O: Article or tutorial with tested examples and sources.
+
+@arabic-professional-writing
+D: Writes professional Modern Standard Arabic: clear structure, correct grammar and spelling, appropriate register, Arabic punctuation, consistent technical terminology and natural phrasing rather than literal translation. Use when writing or editing Arabic reports, emails, proposals, documentation, announcements or business content.
+S: Identify audience, purpose and register (formal, semi-formal) | Structure content with clear headings and short paragraphs | Use correct grammar, hamzas, taa marbuta and Arabic punctuation (، ؛ ؟) | Choose established Arabic technical terms and keep English terms in parentheses when helpful | Write naturally; avoid literal translation structures | Keep numbers, dates and units consistent | Proofread for spelling, agreement and flow
+C: Spelling and grammar reviewed | Terminology consistent | Register matches audience
+P: Literal translation from English | Mixing dialect and MSA unintentionally | Inconsistent terms for the same concept
+O: Polished Arabic text ready for use.
+
+@english-professional-writing
+D: Writes clear professional English: concise business and technical writing, plain language, structure, tone, emails, reports, proposals and editing for clarity. Use when writing or editing English emails, reports, proposals, documentation or announcements.
+S: Identify audience, purpose and desired action | Lead with the main point | Structure with headings, lists and short paragraphs | Use plain language and active voice | Cut redundant words | Match tone to context | Proofread for grammar and consistency
+C: Main point in the first lines | Action requested clear | Proofread
+P: Burying the ask | Overly formal or vague language | Long unbroken paragraphs
+O: Polished English text ready for use.
+
+@technical-translation
+D: Translates technical content between Arabic and English (and other languages): terminology management, glossaries, preserving meaning, code and formatting, localization and review. Use when translating documentation, UI strings, technical articles or specifications, or localizing software.
+S: Identify domain, audience and target dialect/register | Build or use a glossary of key terms | Translate meaning, not word by word | Preserve code, identifiers, placeholders and formatting | Adapt units, dates and cultural references when localizing | Check RTL layout issues for Arabic | Review with a second pass against the source
+C: Glossary applied consistently | Placeholders and code intact | Meaning verified against source
+P: Translating code identifiers | Inconsistent terminology | Broken placeholders in UI strings
+O: Translated content with glossary and review notes.
+
+@social-media-strategy
+D: Builds social media strategy: goals, audience, platform selection, content pillars, posting cadence, community engagement, analytics and iteration. Use when planning social media presence for a brand or product, creating a content calendar, or improving engagement.
+S: Define goals and KPIs | Research audience and platforms they use | Define content pillars and formats per platform | Create a content calendar and cadence | Plan engagement and community management | Measure performance | Iterate based on data
+C: KPIs defined | Calendar covers pillars | Analytics reviewed
+P: Posting everywhere without strategy | Vanity metrics | Inconsistent voice
+O: Social media strategy with pillars, calendar and KPIs.
+
+@x-content-writing
+D: Writes content for X (Twitter): hooks, threads, concise posts, formatting, tone, engagement tactics and Arabic/English audiences, within platform norms and limits. Use when writing tweets or threads, building an X presence, or repurposing content for X.
+S: Define the goal and audience of the post or thread | Write a strong first line hook | Keep posts concise and specific | Structure threads with one idea per post and a clear ending | Add visuals where helpful | Respect platform limits and norms | Review for clarity and accuracy
+C: Character limits respected | Claims accurate | Thread flows logically
+P: Clickbait without substance | Overlong posts | Misinformation
+O: Ready-to-post tweets or threads.
+
+@youtube-strategy
+D: Builds YouTube channel strategy: niche, audience, content formats, titles and thumbnails, SEO, retention analytics, publishing cadence and growth. Use when starting or growing a YouTube channel, planning video topics, or analyzing channel performance.
+S: Define niche, audience and channel promise | Research topics with demand | Plan formats and series | Design titles and thumbnails that set accurate expectations | Optimize descriptions and metadata | Analyze retention and CTR | Iterate cadence and content
+C: Topic choices backed by research | Analytics reviewed | Titles match content
+P: Misleading thumbnails | Inconsistent publishing | Ignoring retention data
+O: Channel strategy with content plan and metrics.
+
+@youtube-scriptwriting
+D: Writes YouTube video scripts: hooks, structure, retention techniques, pacing, B-roll notes, calls to action and voiceover-ready text in Arabic or English. Use when scripting YouTube videos, explainers or tutorials, or improving viewer retention through better scripts.
+S: Define the video goal and audience | Write a hook that states the value in the first seconds | Structure with clear segments and transitions | Keep pacing tight; remove filler | Add visual and B-roll notes | End with a clear call to action | Read aloud to check flow and timing
+C: Timing estimated by read-through | Claims accurate | Hook delivers on title
+P: Long intros | Walls of narration without visuals | Inaccurate claims
+O: Script with timing, visual notes and CTA.
+
+@tiktok-marketing
+D: Creates TikTok marketing: short-form video concepts, hooks, trends, captions, posting strategy, creator collaborations and analytics. Use when planning TikTok content for a brand or product, writing short video scripts, or improving TikTok performance.
+S: Define goals and audience | Study relevant trends and formats | Create concepts with hooks in the first second | Script short videos with clear structure | Plan posting cadence and hashtags | Consider creator partnerships | Analyze metrics and iterate
+C: Concepts aligned with brand and goals | Metrics tracked | Content follows platform rules
+P: Copying trends without relevance | Long slow intros | Ignoring platform guidelines
+O: TikTok content plan with scripts and metrics.
+
+@children-content-design
+D: Designs content for children: age-appropriate language and visuals, educational goals, safety, cultural and religious sensitivity, engagement and parental guidance, including Arabic children's content. Use when creating stories, educational materials, videos or apps for children.
+S: Define age group, learning goals and context | Use language and concepts suited to the age | Design visuals and pacing appropriate to attention spans | Ensure safety, positive values and cultural sensitivity | Avoid manipulative engagement patterns and data collection | Test with feedback from parents or educators | Review for accuracy
+C: Age appropriateness reviewed | Safety and privacy checked | Learning goals addressed
+P: Content too complex or too fast | Manipulative design | Collecting children's data
+O: Children's content with age notes and safety review.
+
+@digital-product-creation
+D: Creates digital products: ebooks, templates, courses, toolkits, prompt packs and downloadable resources, from concept to packaging, pricing and delivery. Use when creating a digital product to sell or share, planning its content, or packaging it professionally.
+S: Validate demand and define the target buyer | Define the product scope and outcome | Create content with high quality and structure | Design packaging: cover, formats, file organization | Set pricing and licensing terms | Choose delivery platform | Collect feedback and iterate
+C: Content complete and reviewed | Files open correctly in target formats | License terms clear
+P: Overbuilding before validating | Poor file organization | Unclear licensing
+O: Digital product files, packaging and launch notes.
+
+@pdf-engineering
+D: Creates and processes PDFs: generation from HTML/Markdown/LaTeX, Arabic and RTL text with correct font shaping, forms, merging and splitting, extraction, OCR, accessibility tags and compression. Use when generating PDFs, extracting text or tables from PDFs, fixing Arabic rendering in PDFs, or manipulating PDF files.
+S: Define the PDF's purpose, page size and accessibility needs | Choose the tool: HTML-to-PDF (Playwright, WeasyPrint), LaTeX (XeLaTeX/LuaLaTeX for Arabic), libraries (pypdf, pdfplumber, PyMuPDF) | Embed fonts that support Arabic shaping and set RTL direction | Generate and inspect output visually | For extraction, check text layer and use OCR when needed | Compress and optimize without degrading quality | Validate accessibility tags where needed
+C: Output reviewed visually including Arabic text | Fonts embedded | Extracted text verified against source
+P: Broken Arabic letter shaping or reversed text | Missing fonts | Assuming PDFs have text layers
+O: PDF files or processing scripts with verification.
+
+@presentation-design
+D: Designs presentations: narrative structure, slide layouts, visual hierarchy, data visualization, speaker notes and design consistency for decks in PowerPoint, Google Slides or HTML. Use when creating or improving presentations, pitch decks or talks.
+S: Define audience, goal and key message | Outline the narrative | One idea per slide with clear titles | Use visuals and charts instead of text walls | Keep design consistent: grid, fonts, colors | Add speaker notes | Review flow and timing
+C: Each slide supports the narrative | Text readable at presentation size | Timing rehearsed
+P: Text-heavy slides | Inconsistent styling | Charts without takeaways
+O: Presentation deck with notes.
+
+@spreadsheet-engineering
+D: Builds robust spreadsheets in Excel and Google Sheets: structure, formulas (XLOOKUP, dynamic arrays), data validation, pivot tables, charts, Power Query, documentation and error checking. Use when building or fixing spreadsheets, writing complex formulas, automating data processing in Excel, or creating trackers and models.
+S: Define the purpose and users | Separate inputs, calculations and outputs | Use structured tables and named ranges | Write clear formulas; avoid hardcoded values | Add data validation and protection | Build pivots and charts for summaries | Test formulas with edge cases and document
+C: Formulas tested with edge cases | No hardcoded numbers in calculations | Validation rules work
+P: Mixing data and calculations | Fragile references | Circular references
+O: Spreadsheet with documented structure and tested formulas.
+
+@brand-identity-design
+D: Develops brand identity: positioning, personality, name considerations, logo concepts, color palettes, typography (including Arabic type pairing), voice and tone, and brand guidelines. Use when creating or refreshing a brand, designing a logo direction, or writing brand guidelines.
+S: Define positioning, audience and personality | Research competitors and category conventions | Develop visual direction: logo concepts, colors, typography | Pair Arabic and Latin typefaces harmoniously | Define voice and tone with examples | Test across applications | Document guidelines
+C: Identity tested across applications | Colors accessible | Guidelines complete
+P: Trendy designs that age quickly | Poor Arabic-Latin pairing | Inconsistent application
+O: Brand identity package with guidelines.

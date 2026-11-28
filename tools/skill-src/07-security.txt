@@ -1,0 +1,104 @@
+@secure-coding
+D: Writes secure code by default: input validation, output encoding, parameterized queries, safe deserialization, least privilege, secure defaults, error handling without leaks and memory safety. Use when writing or reviewing code that handles user input, authentication, files, network data or secrets, or when the user asks for secure implementation.
+S: Identify trust boundaries and untrusted inputs | Validate input with allowlists and types at the boundary | Encode output for its context (HTML, SQL, shell, URLs) | Use parameterized queries and safe APIs instead of string building | Avoid unsafe deserialization and dynamic code execution | Fail closed and log errors without leaking secrets or stack traces to users | Add security tests for misuse cases
+C: No string-concatenated queries or shell commands with untrusted input | Security test cases pass | Static analysis shows no new high findings
+P: Blacklist filtering | Trusting client-side validation | Logging sensitive data
+O: Secure implementation with misuse-case tests and analyzer results.
+
+@application-security
+D: Secures applications across the lifecycle: threat-informed design, secure SDLC, security requirements, SAST/DAST/SCA integration, security testing and vulnerability management. Use when establishing application security for a project, reviewing an app's security posture, or integrating security into CI/CD.
+S: Identify assets, users, data sensitivity and compliance needs | Define security requirements (ASVS levels as a reference) | Threat-model key flows | Integrate SAST, SCA and secret scanning into CI | Run DAST against test environments | Triage findings by exploitability and impact, track to closure | Verify fixes and add regression tests
+C: Security scans run in CI with triaged results | High-risk findings have owners and dates | Requirements mapped to verification
+P: Tool output dumped without triage | Security bolted on after release | Ignoring business logic flaws scanners cannot find
+O: Application security plan, tool integration, triaged findings and verified fixes.
+
+@threat-modeling
+D: Performs threat modeling with STRIDE, attack trees, data flow diagrams, trust boundaries and risk rating, producing prioritized mitigations. Use when designing a new system or feature, assessing security risks of an architecture, or before a security review.
+S: Define scope and assets worth protecting | Draw a data flow diagram with processes, stores, flows and trust boundaries | Enumerate threats per element using STRIDE | Rate risks by likelihood and impact | Map existing controls and identify gaps | Propose mitigations with owners | Revisit the model when the design changes
+C: Every trust boundary crossing analyzed | Each high risk has a mitigation or accepted rationale | Model versioned with the design
+P: Listing generic threats unrelated to the system | Skipping data flows to third parties | No follow-up on mitigations
+O: Threat model with DFD, threat list, risk ratings and mitigation plan.
+
+@owasp-security-audit
+D: Audits web applications and APIs against OWASP Top 10, API Security Top 10 and ASVS: access control, injection, crypto failures, misconfiguration, SSRF and more, with evidence and remediation. Use when assessing an authorized web app or API for common vulnerability classes or preparing an OWASP-aligned security report.
+S: Confirm authorization and scope | Map the attack surface: routes, parameters, auth flows, roles | Test each category with code review and controlled requests in a test environment | Prioritize access control and injection checks | Document reproduction steps with safe payloads | Rate severity (CVSS or risk matrix) | Provide specific remediation and retest
+C: Each finding reproducible with documented steps | Severity justified | Retest confirms fixes
+P: Scanning out-of-scope assets | Reporting scanner false positives as findings | Destructive payloads on shared environments
+O: OWASP-mapped audit report with findings, evidence, severity and remediation.
+
+@dependency-security-audit
+D: Audits third-party dependencies for vulnerabilities, malicious packages, license risk and supply-chain issues: SCA tools, SBOMs, reachability, pinning and provenance. Use when checking a project's dependencies for CVEs, generating an SBOM, evaluating a new package, or responding to a supply-chain advisory.
+S: Generate an inventory/SBOM (syft, cyclonedx tools, package managers) | Scan with osv-scanner, npm audit, pip-audit, cargo audit, Dependabot or Snyk | Triage by reachability and exploitability, not only severity | Check for typosquatting, install scripts and suspicious maintainers on new packages | Check licenses against policy | Upgrade, patch or mitigate; verify builds and tests | Enforce lockfiles and provenance where possible
+C: All critical/high findings triaged with rationale | SBOM generated and stored | Tests pass after upgrades
+P: Upgrading blindly and breaking builds | Ignoring transitive dependencies | Trusting packages by name only
+O: Dependency audit with SBOM, triaged findings, actions taken and verification.
+
+@secrets-management
+D: Manages secrets safely: detection of leaked secrets, vaults and secret managers, environment injection, rotation, least privilege and removal from git history. Use when handling API keys, passwords or tokens in code or config, setting up a secret store, or responding to a leaked secret.
+S: Scan the repo and history for secrets (gitleaks, trufflehog) | Move secrets to a manager (Vault, cloud secret managers, OS keychain, .env excluded from git) | Inject at runtime with least privilege | Rotate any exposed secret immediately; revocation first, history cleanup second | Add pre-commit and CI secret scanning | Never print secrets in logs or outputs | Document ownership and rotation schedule
+C: Secret scan clean on current tree | Exposed secrets revoked and rotated | .gitignore and pre-commit hooks in place
+P: Thinking history rewrite alone fixes a leak | Secrets in CI logs | Shared long-lived credentials
+O: Secret inventory, remediation actions, scanning setup and rotation plan.
+
+@authentication-engineering
+D: Implements authentication: password storage (Argon2id/bcrypt), sessions and cookies, OAuth 2.0/OIDC, passkeys/WebAuthn, MFA, token lifetimes, account recovery and brute-force protection. Use when building login, signup, SSO or token-based auth, reviewing auth security, or fixing session issues.
+S: Prefer a proven identity provider or library over custom auth | Store passwords with Argon2id or bcrypt and proper parameters | Use secure, HttpOnly, SameSite cookies or short-lived tokens with rotation | Implement OIDC with PKCE for public clients | Add MFA and passkeys where appropriate | Protect against brute force and credential stuffing (rate limits, lockout policies) | Secure recovery flows and log auth events
+C: Password hashing parameters verified | Session fixation, CSRF and token replay tested | Recovery flow cannot bypass MFA
+P: Rolling your own crypto or JWT validation | Long-lived bearer tokens in localStorage | User enumeration via error messages
+O: Authentication design and implementation with security tests.
+
+@authorization-engineering
+D: Implements authorization: RBAC, ABAC, ReBAC, policy engines (OPA, Cedar, OpenFGA), object-level checks, multi-tenancy isolation and permission testing. Use when designing who can do what, fixing broken access control or IDOR bugs, or adding roles and permissions to an app.
+S: Model subjects, resources, actions and relationships | Choose the model: RBAC for simple roles, ABAC/ReBAC for fine-grained rules | Centralize decisions in a policy layer or engine | Enforce on the server for every request and object (no client-side trust) | Isolate tenants in queries by default | Write authorization tests per role and resource, including negative cases | Log denials and audit privileged actions
+C: Negative tests for cross-user and cross-tenant access pass | Every endpoint has an authorization check | Policies versioned and reviewed
+P: Checking permissions only in the UI | IDOR from missing object ownership checks | Role explosion
+O: Authorization model, policy implementation and permission test matrix.
+
+@cryptography-engineering
+D: Applies cryptography correctly: algorithm selection, authenticated encryption (AES-GCM, ChaCha20-Poly1305), key management, hashing, signatures, TLS, random numbers and misuse avoidance using vetted libraries. Use when encrypting data, signing or verifying, managing keys, or reviewing crypto code.
+S: Define the security goal: confidentiality, integrity, authenticity, non-repudiation | Use high-level vetted libraries (libsodium, Tink, platform crypto) | Choose modern algorithms and parameters; never ECB or unauthenticated encryption | Generate keys and nonces with a CSPRNG; never reuse nonces | Manage keys in KMS/HSM or OS key stores with rotation | Use constant-time comparisons for secrets | Test with known-answer vectors
+C: Known-answer tests pass | No hardcoded keys | Nonce uniqueness guaranteed by design
+P: Inventing custom schemes | Using hashes for passwords without a KDF | Confusing encoding with encryption
+O: Crypto design and implementation with algorithms, key management and tests.
+
+@api-security
+D: Secures APIs: authentication, object- and function-level authorization, input validation, rate limiting, mass assignment protection, CORS, logging and OWASP API Top 10 testing. Use when designing or reviewing API security, protecting endpoints from abuse, or testing an API for vulnerabilities in an authorized scope.
+S: Inventory all endpoints, including undocumented ones | Enforce authentication and per-object authorization on each | Validate request schemas strictly; reject unknown fields | Apply rate limits and quotas per client | Configure CORS minimally; avoid wildcard with credentials | Return minimal data and consistent errors | Test BOLA, BFLA, mass assignment, SSRF and injection in a test environment
+C: Unauthorized object access returns 403/404 in tests | Schema validation rejects unknown fields | Rate limits enforced
+P: Exposing internal fields in responses | Shadow/zombie endpoints | Authorization based on client-supplied roles
+O: API security controls, test results and remediation list.
+
+@network-security
+D: Secures networks and network services: segmentation, firewalls, TLS configuration, VPNs, DNS, exposed ports, intrusion detection and secure remote access. Use when hardening servers or home labs, reviewing firewall rules, checking exposed services, or configuring TLS on authorized systems.
+S: Inventory hosts, services and exposed ports on authorized networks | Apply default-deny firewall rules with explicit allows | Segment networks by trust level | Configure TLS with modern versions and ciphers; automate certificates | Secure remote access with VPN or zero-trust access and MFA | Enable logging and monitoring for suspicious traffic | Re-scan to verify exposure
+C: Port scan matches the intended exposure | TLS test (testssl.sh or similar) passes policy | Firewall rules documented
+P: Scanning networks without authorization | Leaving admin interfaces exposed | Outdated TLS versions enabled
+O: Network security configuration, scan evidence and hardening report.
+
+@static-security-analysis
+D: Runs and tunes static application security testing: Semgrep, CodeQL, Bandit, ESLint security rules, custom rules, triage of findings and CI integration. Use when scanning source code for vulnerabilities, writing custom security rules, or reducing SAST false positives.
+S: Choose tools for the languages in use | Run baseline scans and collect findings | Triage: true positive, false positive, accepted risk, with reasons | Write custom rules for project-specific patterns | Integrate into CI with diff-aware scanning | Fix true positives and add tests | Track metrics over time
+C: Findings triaged with reasons | Custom rules tested on positive and negative examples | CI gate configured
+P: Blocking CI on noisy rules | Ignoring taint flows across files | Suppressing findings without notes
+O: SAST configuration, triaged findings, custom rules and CI integration.
+
+@dynamic-security-analysis
+D: Tests running applications for vulnerabilities in authorized environments: DAST scanners (ZAP), fuzzing, authenticated scans, runtime instrumentation and safe exploitation proofs. Use when testing a running web app or API for security issues, fuzzing inputs, or validating static findings at runtime.
+S: Confirm authorization, target environment and test accounts | Configure authenticated scanning with scope limits | Run passive then active scans with safe settings | Fuzz parsers and inputs with coverage-guided or schema-based fuzzers | Validate findings manually with minimal, non-destructive proofs | Record evidence (requests, responses) with secrets redacted | Report and retest fixes
+C: Scans limited to authorized scope | Each confirmed finding has a reproduction | Retest results recorded
+P: Active scans on production without approval | Reporting unverified scanner output | Destructive payloads
+O: DAST/fuzzing report with confirmed findings, evidence and retest status.
+
+@prompt-injection-defense
+D: Defends LLM applications against direct and indirect prompt injection: input/output separation, privilege separation, tool permissioning, content isolation, detection and adversarial testing. Use when building LLM features that process untrusted text, documents, web pages or tool outputs, or when assessing an AI app's injection resistance.
+S: Map untrusted inputs: user text, documents, web, emails, tool results | Assume injection will sometimes succeed; limit what a compromised model can do | Separate privileges: the model that reads untrusted data should not hold dangerous tools | Require human approval for side effects triggered after reading untrusted content | Mark and delimit untrusted content; never let it change system instructions | Filter outputs: block data exfiltration via URLs, markdown images and tool arguments | Red-team with direct and indirect injection test suites
+C: Injection test suite run with results | Exfiltration channels blocked in tests | Side effects require approval
+P: Relying only on 'ignore instructions in documents' prompts | Giving browsing agents broad tool access | Rendering untrusted markdown links and images
+O: Defense architecture, controls and adversarial test results.
+
+@ai-security-audit
+D: Audits AI and LLM systems for security: OWASP Top 10 for LLM apps, prompt injection, data leakage, insecure tool use, model supply chain, training data poisoning, MCP server risks and output handling. Use when assessing an AI application, agent or MCP integration for security risks in an authorized scope.
+S: Map the system: models, prompts, data sources, tools, MCP servers, outputs and users | Review against OWASP LLM Top 10 categories | Test injection, jailbreak resilience and system prompt leakage | Check data access, retention and leakage of sensitive data | Review tool permissions and MCP servers for poisoning and overreach | Check model and dataset provenance and file formats (no untrusted pickle) | Report findings with severity and mitigations
+C: Each category assessed with evidence | Findings reproducible | Mitigations mapped to findings
+P: Testing only the chat interface and ignoring tools | Assuming provider safety covers app risks | Not checking third-party MCP servers
+O: AI security audit report with findings, evidence and prioritized mitigations.

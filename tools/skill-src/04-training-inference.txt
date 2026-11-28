@@ -1,0 +1,174 @@
+@llm-pretraining
+D: Plans and runs LLM pretraining: data mixture and tokenization, compute-optimal sizing, architecture config, learning-rate schedules, stability (loss spikes), checkpointing and evaluation during training. Use when pretraining or continued-pretraining a language model from scratch or on new domains, sizing a training run, or debugging pretraining instability.
+S: Fix the budget: GPU-hours, hardware, target model size and tokens (use scaling laws as a guide) | Prepare the corpus: dedup, quality filtering, decontamination against eval sets, mixture weights | Train or choose the tokenizer and verify coverage of target languages | Configure the model and optimizer (AdamW, warmup + cosine/WSD schedule, weight decay, gradient clipping) | Run small-scale proxies to tune LR and mixture before the main run | Monitor loss, grad norm, throughput (MFU) and spikes; checkpoint frequently with resumable data state | Evaluate periodically on held-out perplexity and downstream benchmarks
+C: Small proxy runs justify hyperparameters | Decontamination report against eval sets exists | Resume from checkpoint reproduces the loss curve
+P: Launching the full run without proxy experiments | Data loader state not saved so resumes repeat or skip data | Ignoring early loss spikes
+O: Training plan and config, data pipeline report, training logs and evaluation summary.
+
+@supervised-fine-tuning
+D: Runs supervised fine-tuning (SFT/instruction tuning) of LLMs: dataset formatting with chat templates, loss masking, hyperparameters, evaluation and overfitting control using TRL, Axolotl, Unsloth or LLaMA-Factory. Use when fine-tuning a model on instructions, conversations or domain tasks, preparing SFT data, or diagnosing a fine-tune that performs poorly.
+S: Define target behaviors and build eval prompts before collecting data | Clean and format data with the model's exact chat template; mask loss on prompt tokens | Split train/validation; check duplicates and leakage | Choose full fine-tune vs LoRA based on VRAM and preservation needs | Start with conservative LR, few epochs, and monitor validation loss | Evaluate generations against the base model on target and general prompts | Save adapters/checkpoints with the exact config and data version
+C: Chat template matches the base model's tokenizer template | Validation loss and generation eval recorded per checkpoint | General capability regression checked
+P: Wrong or missing chat template | Training many epochs on small data and memorizing | Evaluating only training loss
+O: Fine-tuned checkpoint or adapter, config, data card and base-vs-tuned evaluation.
+
+@lora-training
+D: Trains LoRA adapters for LLMs and diffusion models: rank and alpha, target modules, learning rates, merging, multiple adapters and evaluation, with PEFT, Unsloth or kohya-style trainers. Use when fine-tuning with low-rank adapters on limited VRAM, choosing LoRA hyperparameters, merging or stacking adapters, or training style/character LoRAs for image models.
+S: Check free VRAM and pick base model precision accordingly | Choose target modules (attention and MLP projections for LLMs) and rank/alpha (start r=16, alpha=16-32) | Set LR higher than full fine-tuning (e.g., 1e-4 to 2e-4) with warmup | Train a short smoke run, then the full run with periodic eval | Compare adapter vs base on target and general prompts | Merge only after evaluation; keep the unmerged adapter | Record base model hash, adapter config and data version
+C: Adapter loads on the exact base model and improves target eval | No regression beyond threshold on general eval | VRAM peak recorded
+P: Rank too high for small data causing overfitting | Applying an adapter to a different base model version | Merging into quantized weights incorrectly
+O: LoRA adapter with config, training logs, VRAM usage and evaluation results.
+
+@qlora-training
+D: Fine-tunes large models on limited VRAM with QLoRA: 4-bit NF4 base weights, double quantization, paged optimizers, gradient checkpointing and adapter training via bitsandbytes and PEFT/Unsloth. Use when the model does not fit in VRAM for LoRA in 16-bit, planning fine-tuning on a single consumer GPU, or debugging QLoRA speed or quality issues.
+S: Estimate memory: 4-bit weights + adapters + optimizer states + activations at the chosen sequence length | Load the base with NF4, double quant and bf16 compute dtype (if the GPU supports bf16) | Enable gradient checkpointing and a paged 8-bit optimizer | Use LoRA on all linear layers; tune rank and LR as with LoRA | Run a smoke test checking loss decreases and VRAM stays below the limit with margin | Evaluate in 16-bit with the adapter applied | Export: merge into the 16-bit base, then quantize for inference if needed
+C: Peak VRAM measured below the safe limit | Loss decreases in smoke run | Evaluation compares tuned vs base under identical inference settings
+P: Merging adapter into the 4-bit weights directly | Sequence length too long causing OOM mid-run | Running training while an inference server holds VRAM
+O: QLoRA recipe, memory estimate vs actual, adapter and evaluation.
+
+@reinforcement-learning
+D: Designs and trains reinforcement learning agents: MDP formulation, reward design, algorithm choice (PPO, SAC, DQN), environments with Gymnasium, hyperparameters, and evaluation over seeds. Use when solving control or sequential decision problems with RL, building environments, debugging agents that do not learn, or evaluating RL results rigorously.
+S: Formulate the MDP: observations, actions, reward, episode termination, discount | Validate the environment with random and scripted policies; check for reward exploits | Pick the algorithm for the action space and sample budget; use a tested library (Stable-Baselines3, CleanRL) | Normalize observations/rewards and tune key hyperparameters | Log episode return, length, entropy, value loss, KL | Evaluate deterministic policies over multiple seeds with confidence intervals | Inspect behavior videos for reward hacking
+C: Results reported over at least 3-5 seeds with intervals | Environment passes check_env and sanity policies | Learned behavior visually inspected
+P: Reward shaping that the agent exploits | Single-seed claims | Bugs in termination vs truncation handling
+O: Environment, training config, learning curves over seeds and behavioral analysis.
+
+@rlhf-training
+D: Implements RLHF for language models: preference data collection, reward model training, PPO-based policy optimization with KL control, and evaluation for helpfulness, harmlessness and reward hacking. Use when aligning an LLM with human preferences via a reward model, building a preference pipeline, or diagnosing reward hacking or KL blow-up.
+S: Start from a good SFT model | Collect pairwise preferences with clear rubrics and annotator agreement checks | Train the reward model; validate accuracy on held-out pairs and check length bias | Run PPO with KL penalty against the reference model; monitor reward, KL, response length | Evaluate with held-out human or strong-model judgments, not only the reward model | Look for reward hacking: verbosity, sycophancy, formatting tricks | Compare with simpler alternatives (DPO) at equal cost
+C: Reward model held-out accuracy reported | KL and length tracked over training | Independent evaluation beyond the trained reward model
+P: Optimizing against a weak reward model until it is exploited | Ignoring length bias | Judging success by reward model score alone
+O: Preference data card, reward model metrics, PPO logs and independent evaluation.
+
+@dpo-training
+D: Aligns LLMs with Direct Preference Optimization and variants (IPO, KTO, ORPO, SimPO): preference pair preparation, beta selection, reference models and evaluation with TRL. Use when training on chosen/rejected preference data without a reward model, choosing between DPO variants, or diagnosing DPO runs that degrade quality.
+S: Prepare (prompt, chosen, rejected) pairs from the policy's own distribution when possible | Check pair quality: real preference differences, no label noise, balanced lengths | Start from the SFT model as reference; choose beta (e.g., 0.1) and a low LR | Monitor reward margins, chosen/rejected log-prob trends and accuracy | Evaluate generation quality and win rate vs SFT model | Check for degeneration: chosen log-probs dropping, verbosity increase | Compare variants only on the same data and eval
+C: Win rate against SFT measured on held-out prompts | Length change reported | Chosen log-probability trend inspected
+P: Off-policy pairs from a very different model | Overtraining causing likelihood collapse | Treating reward accuracy as quality
+O: Preference dataset card, DPO config, training curves and win-rate evaluation.
+
+@grpo-training
+D: Trains reasoning models with Group Relative Policy Optimization: verifiable rewards, group sampling, advantage normalization, KL settings and reward design for math or code tasks, using TRL, verl or OpenRLHF. Use when doing RL on LLMs with programmatic rewards, improving reasoning on checkable tasks, or debugging GRPO training dynamics.
+S: Choose tasks with reliable automatic verification (exact answers, unit tests) | Write reward functions and test them on known correct/incorrect outputs, including format edge cases | Set group size, sampling temperature, max length and KL coefficient | Run a small smoke run; monitor mean reward, reward variance within groups, length and entropy | Guard against reward hacking (format exploits, test tampering) | Evaluate on held-out problems with pass@1 and pass@k | Check for regressions on general tasks
+C: Reward functions unit-tested | Held-out accuracy improvement measured | Response length and entropy trends reviewed
+P: Buggy reward functions that reward wrong answers | Groups where all samples get the same reward providing no signal | Evaluating on training problems
+O: GRPO setup, tested reward functions, training curves and held-out evaluation.
+
+@knowledge-distillation
+D: Distills large teacher models into smaller students: logit/soft-label distillation, sequence-level distillation from generated data, feature distillation, temperature and loss weighting. Use when compressing a model, training a small model from a stronger one's outputs, or building synthetic training data from a teacher model.
+S: Define the student's target tasks, size and latency budget | Choose distillation type: logit-level (same tokenizer), sequence-level (generated text), or feature-level | Generate or collect teacher outputs with diverse prompts; filter with verifiers | Train with combined distillation and ground-truth losses; tune temperature | Evaluate student vs teacher vs a same-size model trained without distillation | Check license terms of the teacher model's outputs | Measure inference speed gains
+C: Student quality gap to teacher quantified on held-out data | Baseline without distillation compared | Teacher output license reviewed
+P: Distilling teacher errors without filtering | Tokenizer mismatch with logit distillation | Violating model terms of use
+O: Distillation recipe, data card, student checkpoint and comparison table.
+
+@model-quantization
+D: Quantizes models for efficient inference: PTQ and QAT, weight-only vs activation quantization, GPTQ, AWQ, bitsandbytes, GGUF k-quants and imatrix, FP8, and quality evaluation after quantization. Use when shrinking a model to fit VRAM or speed up inference, choosing a quantization format or bit width, or measuring quality loss from quantization.
+S: State the target runtime (llama.cpp, vLLM, TensorRT-LLM, ExLlama, ONNX) since it decides the format | Measure the baseline quality (perplexity and task eval) and speed in 16-bit | Pick the method and bit width for the runtime and VRAM budget | Use representative calibration data (imatrix for GGUF, calibration set for GPTQ/AWQ) | Quantize and verify the file loads and generates coherent output | Evaluate perplexity and task metrics vs baseline; compare multiple bit widths | Measure tokens/s and VRAM at target context
+C: Quality delta vs 16-bit measured on the same eval | VRAM and speed measured at the target context length | Quantized file hash recorded
+P: Calibrating on unrepresentative data | Judging quality by a few chat samples | Quantizing embeddings/output layers too aggressively
+O: Quantized model with method, bit width, quality-vs-size table and speed measurements.
+
+@model-pruning
+D: Prunes neural networks to reduce size and compute: magnitude, structured (heads, channels, layers), SparseGPT/Wanda for LLMs, and fine-tuning to recover accuracy. Use when reducing model size or latency by removing weights or components, or evaluating whether pruning is worthwhile on target hardware.
+S: Set the target: size, latency or memory, and the acceptable quality loss | Choose structured pruning if real speedups are needed on dense hardware | Compute importance scores on calibration data | Prune incrementally and evaluate at each sparsity level | Fine-tune or distill to recover quality | Measure real latency and memory on target hardware | Compare against a smaller dense model of equal size
+C: Quality vs sparsity curve recorded | Real speedup measured | Compared against an equally sized dense model
+P: Unstructured pruning with no runtime benefit | Removing layers critical for specific capabilities | Skipping recovery fine-tuning
+O: Pruned model, importance method, quality and latency measurements.
+
+@tokenizer-engineering
+D: Designs, trains and analyzes tokenizers: BPE, Unigram, WordPiece, byte-level fallback, vocabulary size, special tokens, chat templates, multilingual and Arabic coverage, and tokenizer extension. Use when training a tokenizer, adding tokens to an existing model, diagnosing tokenization issues, or measuring token efficiency for a language.
+S: Collect representative training text per target language and domain | Choose algorithm and vocab size; keep byte fallback for full coverage | Normalize carefully (Unicode NFC/NFKC) without destroying meaningful characters such as Arabic diacritics if needed | Train with sentencepiece or Hugging Face tokenizers | Measure fertility (tokens per word) and compression per language | Verify round-trip decode equals input on diverse samples | When extending a model's vocab, initialize new embeddings sensibly and fine-tune
+C: Round-trip encode/decode is lossless on test samples | Fertility measured per language | Special tokens and chat template tested
+P: Normalization that alters user text | Adding tokens without resizing and training embeddings | Ignoring whitespace and digit handling
+O: Tokenizer files, training config, fertility/compression tables and round-trip tests.
+
+@dataset-curation
+D: Builds high-quality training and evaluation datasets: sourcing, licensing, cleaning, deduplication (exact and near-dup with MinHash), filtering, labeling, balancing, splits and datasheets. Use when preparing data for training or evaluation, cleaning a noisy dataset, removing duplicates, or documenting dataset provenance.
+S: Define the intended use, required coverage and quality criteria | Record source, license and consent for each data source | Clean: normalize encoding, strip boilerplate, remove PII where required | Deduplicate exact and near-duplicates; dedup across train/test splits | Filter by quality (heuristics, classifiers) and inspect samples from each filter bucket | Create stratified splits and freeze them with hashes | Write a datasheet: composition, collection, preprocessing, known biases
+C: Overlap between splits measured after dedup | Random samples manually reviewed with error rate | License recorded for every source
+P: Train-test leakage via near-duplicates | Filters that silently remove whole subpopulations | Unknown or incompatible licenses
+O: Curated dataset with splits, hashes, datasheet and quality statistics.
+
+@synthetic-data-generation
+D: Generates synthetic data with LLMs or simulators: prompt design for diversity, seed data, persona and task variation, verification and filtering, dedup, and measuring real benefit. Use when creating training or evaluation data with models, augmenting scarce data, or generating test cases and instruction datasets.
+S: Specify the target distribution and what real data lacks | Design generation prompts with explicit variation axes (topic, difficulty, persona, format, language) | Seed with real examples and constraints | Verify outputs automatically (execution, schema, answer checks) and by sampled human review | Deduplicate and check diversity metrics | Check terms of use of the generating model | Prove value: train/evaluate with vs without synthetic data
+C: Verification pass rate and human review error rate recorded | Diversity measured | Ablation shows gain from synthetic data
+P: Mode collapse into repetitive examples | Unverified synthetic answers teaching errors | Evaluating on synthetic data generated the same way
+O: Synthetic dataset with generation config, filters, statistics and ablation results.
+
+@data-contamination-detection
+D: Detects overlap between training data and evaluation benchmarks: n-gram and embedding overlap, canary strings, membership inference, perturbed benchmarks and time-based splits. Use when benchmark scores look suspiciously high, before reporting evaluation results, or when decontaminating a training corpus.
+S: Gather the benchmark items and the training corpus (or a searchable index) | Run exact and n-gram overlap (e.g., 13-gram) and near-duplicate checks | Run embedding similarity for paraphrased contamination | Use model-side tests where data is unavailable: completion of benchmark prefixes, perturbed vs original performance gap | Compare with post-cutoff or rewritten benchmark versions | Remove contaminated items from training or report clean-subset scores | Document method and thresholds
+C: Overlap rates reported per benchmark | Scores reported on clean subset | Method and thresholds documented
+P: Only checking exact matches | Concluding 'clean' from model-side tests alone | Decontaminating evaluation but not validation used for tuning
+O: Contamination report with overlap statistics, flagged items and clean-subset results.
+
+@training-optimization
+D: Speeds up and stabilizes model training: mixed precision (bf16/fp16), gradient accumulation and checkpointing, compiled models, efficient data loading, optimizer and LR schedule tuning, and throughput profiling. Use when training is slow, runs out of memory, is unstable, or needs better GPU utilization.
+S: Profile a few steps: GPU utilization, step time breakdown, data loader wait, memory peak | Fix input pipeline bottlenecks (workers, pinned memory, pre-tokenized data) | Enable bf16 autocast where supported; use loss scaling for fp16 | Use fused/flash attention kernels and torch.compile where stable | Use gradient checkpointing and accumulation to fit memory | Tune LR with warmup and schedule; clip gradients | Re-measure throughput (tokens/s, MFU) and confirm loss curve unchanged
+C: Throughput before/after measured on identical config | Loss curve matches baseline for the first steps | Peak memory measured
+P: Optimizing GPU kernels when the data loader is the bottleneck | fp16 overflow without loss scaling | Changing several variables at once
+O: Optimized training config with profiler evidence and throughput/memory comparisons.
+
+@distributed-training
+D: Scales training across GPUs and nodes: DDP, FSDP/ZeRO (DeepSpeed), tensor and pipeline parallelism, communication backends, launchers and failure recovery. Use when training on multiple GPUs or machines, a model does not fit on one GPU, or debugging hangs, NCCL errors or poor scaling.
+S: Choose the strategy by model and batch size: DDP if the model fits, FSDP/ZeRO-3 if not, TP/PP for very large models | Verify single-GPU correctness first | Configure launch (torchrun, accelerate, deepspeed) with correct ranks and environment | Ensure deterministic data sharding and seed handling | Check NCCL connectivity and set timeouts; log per-rank | Measure scaling efficiency at increasing GPU counts | Implement sharded checkpointing and resume tests
+C: Multi-GPU loss matches single-GPU baseline for equal global batch | Scaling efficiency measured | Resume from sharded checkpoint verified
+P: Different effective batch size silently changing results | Rank-dependent code paths causing hangs | Saving full checkpoints from every rank
+O: Distributed config, launch scripts, scaling measurements and checkpoint/resume evidence.
+
+@pytorch-engineering
+D: Writes efficient, correct PyTorch: tensors and autograd, nn.Module design, DataLoader, devices and dtypes, torch.compile, mixed precision, custom ops, profiling and reproducibility. Use when building or debugging PyTorch models and training loops, fixing shape/device/dtype errors or memory leaks, or optimizing PyTorch code.
+S: Check PyTorch, CUDA and driver versions and device availability | Structure code: model, data, training loop, evaluation, config separate | Assert shapes and dtypes at module boundaries | Use torch.no_grad/inference_mode for eval; detach tensors stored for logging | Set seeds and deterministic flags when reproducibility matters | Profile with torch.profiler and memory snapshots | Test modules on tiny inputs and overfit a batch
+C: Tiny overfit succeeds | No growing GPU memory across iterations | Profiler shows no unexpected CPU-GPU syncs in the loop
+P: Accumulating graph history by storing loss tensors | .item() or .cpu() calls inside hot loops | Mismatched devices between model and data
+O: PyTorch code with tests, profiler notes and reproducibility settings.
+
+@huggingface-engineering
+D: Works with the Hugging Face ecosystem: transformers, datasets, tokenizers, PEFT, TRL, accelerate, Hub model cards, safetensors and version-pinned pipelines. Use when loading, fine-tuning, evaluating or publishing models and datasets with Hugging Face libraries, or fixing version and loading errors.
+S: Pin library versions and record them | Load models with explicit dtype, device_map and revision (commit hash) | Use the tokenizer's chat template via apply_chat_template | Use datasets with streaming or memory-mapped Arrow for large data | Prefer safetensors; avoid trust_remote_code unless the code is reviewed | Push to the Hub with model cards, license and eval results | Cache paths and disk usage controlled (HF_HOME)
+C: Model revision and library versions recorded | trust_remote_code only for reviewed repos | Model card includes intended use and eval
+P: Silently loading a newer model revision | Running untrusted remote code | Filling disk with duplicate caches
+O: Reproducible Hugging Face pipeline with pinned versions, model card and evaluation.
+
+@llama-cpp-engineering
+D: Builds, configures and tunes llama.cpp and llama-server: CUDA/Vulkan builds, GPU layer offload, context and batch sizes, KV-cache types, flash attention, speculative decoding, the OpenAI-compatible API and benchmarking with llama-bench. Use when running local GGUF models, tuning llama-server performance or VRAM use, building llama.cpp with GPU support, or debugging local inference issues.
+S: Check GPU, driver, CUDA version, free VRAM and whether a server is already running on the port | Build with the right backend flags (e.g., -DGGML_CUDA=ON) or use a matching release binary | Choose quant and set -ngl to fit VRAM with margin for KV cache at the target -c | Tune --batch-size/--ubatch-size, -fa, KV cache type (-ctk/-ctv), and threads | Enable parallel slots and continuous batching only if needed | Benchmark with llama-bench for prompt processing and generation speeds | Monitor VRAM and GPU temperature during load; stop if above limits
+C: Server health endpoint responds and generates correctly | tokens/s for prompt and generation measured | VRAM peak and temperature recorded
+P: Starting a second large model while one is already loaded | Context size too large for VRAM causing CPU fallback | Mismatched chat templates producing bad outputs
+O: llama.cpp build/run configuration with benchmark numbers, VRAM usage and settings rationale.
+
+@gguf-engineering
+D: Creates and inspects GGUF model files: conversion from Hugging Face with convert_hf_to_gguf, quantization types and imatrix, metadata (chat template, rope, tokenizer), splitting and validation. Use when converting models to GGUF, choosing a GGUF quant type, fixing GGUF metadata or template issues, or verifying GGUF files.
+S: Use a llama.cpp version that supports the model architecture | Convert from the original HF checkpoint at f16/bf16 | Generate an imatrix from representative text for low-bit quants | Quantize to candidate types (Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ types) | Inspect metadata (gguf-dump) for chat template, context length, rope settings, tokenizer | Test generation and perplexity for each quant | Record hashes and sizes
+C: Each quant loads and generates coherent text | Perplexity compared across quants | Metadata chat template verified
+P: Converting from an already quantized model | Missing or wrong chat template in metadata | Unsupported architecture producing silent garbage
+O: GGUF files with conversion commands, metadata check, quality/size table and hashes.
+
+@llm-inference-optimization
+D: Optimizes LLM serving: batching and continuous batching, paged attention (vLLM), speculative decoding, quantization, prefix caching, parallelism, and latency/throughput trade-offs (TTFT, TPOT). Use when LLM inference is slow or expensive, choosing a serving engine, tuning throughput vs latency, or capacity-planning LLM endpoints.
+S: Define SLOs: time to first token, time per output token, throughput, concurrency | Measure a baseline with a realistic request mix (prompt/output lengths) | Choose the engine (vLLM, SGLang, TensorRT-LLM, llama.cpp) for hardware and model | Apply levers one at a time: quantization, batching limits, prefix caching, speculative decoding, tensor parallelism | Measure each change against the baseline | Check output quality is unchanged | Document final config and capacity per GPU
+C: TTFT/TPOT/throughput measured before and after each change | Output equivalence or quality check passed | Benchmark load mirrors real traffic
+P: Benchmarking with unrealistic short prompts | Optimizing throughput while violating latency SLOs | Speculative decoding with a poor draft model
+O: Serving configuration with benchmark tables and capacity estimate.
+
+@kv-cache-optimization
+D: Reduces and manages KV-cache memory: GQA/MQA effects, KV quantization (q8/q4), paged attention, prefix caching and reuse, sliding windows, offloading and eviction. Use when long contexts or concurrent requests run out of VRAM, tuning context size vs concurrency, or enabling prompt/prefix caching.
+S: Compute KV size: 2 x layers x kv_heads x head_dim x bytes x tokens x concurrent sequences | Measure current usage at target context and concurrency | Apply KV quantization if the runtime supports it and evaluate quality | Enable prefix caching for shared system prompts | Use paged attention to reduce fragmentation | Set limits on context and parallel slots to stay within VRAM | Re-evaluate quality on long-context tasks
+C: Computed and measured KV memory agree | Long-context quality checked after KV quantization | VRAM headroom maintained under peak concurrency
+P: Ignoring KV growth with concurrency | Aggressive KV quantization degrading long-context recall | Assuming cache hits without measuring
+O: KV-cache configuration with memory math, measurements and quality checks.
+
+@vram-optimization
+D: Fits models and workloads into limited GPU memory: memory budgeting, quantization, offloading, gradient checkpointing, batch/context tuning, fragmentation control and monitoring with nvidia-smi. Use when hitting CUDA out-of-memory errors, running large models on a consumer GPU (e.g., 16 GB), or planning which model and settings fit the available VRAM.
+S: Read total and free VRAM and list processes using the GPU | Budget: weights + KV cache/activations + workspace + framework overhead + safety margin | Pick the biggest lever first: smaller quant, lower context, smaller batch, offload layers | For training: gradient checkpointing, 8-bit optimizers, accumulation | Set allocator options (PYTORCH_CUDA_ALLOC_CONF) to reduce fragmentation if needed | Run a bounded test and record peak VRAM | Keep one large model loaded at a time
+C: Peak VRAM measured below limit with margin | No CPU fallback causing unexpected slowdowns | Other GPU processes accounted for
+P: Ignoring display/desktop VRAM usage | Loading two large models at once | Offloading so much that speed becomes unusable
+O: Memory budget table, chosen settings and measured peak VRAM.
+
+@llm-benchmarking
+D: Benchmarks LLMs fairly for quality and speed: task suites (lm-eval-harness, custom evals), prompt and decoding control, contamination checks, statistical significance and hardware performance metrics. Use when comparing models, quants or prompts, measuring tokens/s, choosing a model for a task, or validating claims that one model is better.
+S: Define the decision the benchmark supports and the tasks that represent real use | Fix prompts, templates, decoding parameters, context length and hardware across candidates | Use established harnesses where they fit, plus a custom eval from real tasks | Check contamination for public benchmarks | Run enough samples for confidence intervals; use multiple seeds for sampling | Measure speed (prompt processing, generation tokens/s, TTFT) separately from quality | Report results with configuration and limitations
+C: All candidates ran under identical settings | Confidence intervals or significance reported | Configuration and versions published with results
+P: Comparing models with different chat templates or decoding | Declaring a winner on differences within noise | Mixing speed numbers from different hardware
+O: Benchmark report with setup, results tables with uncertainty and a recommendation.

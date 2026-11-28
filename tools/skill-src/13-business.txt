@@ -1,0 +1,104 @@
+@startup-strategy
+D: Develops startup strategy: problem and customer selection, value proposition, positioning, focus, milestones, resource allocation and strategic choices for early-stage companies. Use when shaping a startup's direction, choosing what to build first, prioritizing markets, or preparing a strategy memo.
+S: Clarify the problem, target customer and founders' advantages | Assess market size and urgency of the problem with sources | Define the value proposition and differentiation | Choose a beachhead market and focus | Set milestones tied to evidence (customers, revenue, retention) | Allocate resources against milestones | Identify key risks and experiments to reduce them
+C: Market claims sourced or labeled estimates | Milestones measurable | Key assumptions listed with tests
+P: Targeting everyone | Strategy without measurable milestones | Ignoring competition and alternatives
+O: Strategy memo with focus, value proposition, milestones, risks and experiments.
+
+@market-research
+D: Conducts market research: market sizing (TAM/SAM/SOM), segments, trends, customer needs, primary and secondary research and source-backed findings. Use when sizing a market, understanding customers and trends, or preparing research for a product or investment decision.
+S: Define the research questions and decisions they inform | Gather secondary data from reputable sources with dates | Size markets top-down and bottom-up and reconcile | Segment customers by needs and behavior | Plan primary research (interviews, surveys) with unbiased questions | Synthesize findings with confidence levels | Cite every number
+C: Every number has a source or labeled assumption | Top-down and bottom-up sizing compared | Sources dated
+P: Inflated TAM from irrelevant categories | Outdated data | Leading survey questions
+O: Market research report with sizing, segments, trends and sources.
+
+@competitor-analysis
+D: Analyzes competitors: direct and indirect alternatives, features, pricing, positioning, strengths and weaknesses, and differentiation opportunities. Use when evaluating the competitive landscape, positioning a product, or responding to a competitor.
+S: Identify direct, indirect and substitute competitors including doing nothing | Collect public information: websites, pricing, docs, reviews, funding | Compare on criteria customers care about | Map positioning | Identify strengths, weaknesses and gaps | Derive differentiation opportunities | Date the analysis and cite sources
+C: Information sourced and dated | Criteria tied to customer needs | Claims about competitors verifiable
+P: Feature checklists ignoring customer value | Outdated competitor data | Underestimating incumbents and substitutes
+O: Competitor matrix, positioning map and differentiation recommendations.
+
+@product-market-fit
+D: Assesses and pursues product-market fit: retention cohorts, engagement, Sean Ellis survey, qualitative signals, segment focus and iteration toward fit. Use when evaluating whether a product has PMF, deciding to pivot or persevere, or designing PMF experiments.
+S: Define the target segment and core use case | Measure retention cohorts and engagement | Run the 'very disappointed' survey with enough responses | Interview retained and churned users | Identify the segment with strongest signals | Iterate product and messaging for that segment | Track progress over time
+C: Retention curves flatten for target segment | Survey sample size reported | Qualitative findings linked to quotes
+P: Vanity metrics like signups | Averaging across segments | Small samples treated as conclusive
+O: PMF assessment with metrics, survey results, insights and next steps.
+
+@business-model-design
+D: Designs business models: value proposition, customer segments, channels, revenue streams, cost structure, unit economics and the Business Model Canvas. Use when designing or evaluating how a business creates and captures value, or comparing business model options.
+S: Define customer segments and value propositions | Map channels and customer relationships | Define revenue streams and pricing logic | Identify key resources, activities, partners and costs | Calculate unit economics (CAC, LTV, margins) with stated assumptions | Compare alternatives | Identify riskiest assumptions and tests
+C: Unit economics computed with assumptions explicit | Alternatives compared | Riskiest assumptions have tests
+P: Revenue models disconnected from customer value | Ignoring CAC | Unrealistic margins
+O: Business model canvas, unit economics and assumption tests.
+
+@monetization-strategy
+D: Designs monetization: revenue models (subscription, usage, transactional, ads, freemium), packaging, paywalls, conversion and expansion revenue. Use when deciding how a product should make money, designing free vs paid tiers, or improving conversion.
+S: Understand value delivered and how it scales per customer | Evaluate revenue models against customer behavior and costs | Design packaging and value metric | Define free tier limits that show value without giving away core value | Plan conversion triggers and expansion paths | Model revenue scenarios | Test with experiments where possible
+C: Value metric aligns with customer value | Scenarios modeled with assumptions | Costs per user considered
+P: Free tier cannibalizing paid | Value metrics customers cannot predict | Ignoring serving costs for AI features
+O: Monetization plan with model, packaging, scenarios and experiments.
+
+@saas-business-model
+D: Analyzes and builds SaaS businesses: MRR/ARR, churn, net revenue retention, CAC payback, LTV, cohorts, pricing tiers and SaaS financial metrics. Use when planning or evaluating a SaaS product, computing SaaS metrics, or improving retention and growth economics.
+S: Define the subscription structure and tiers | Compute MRR, ARR, churn (logo and revenue), NRR | Compute CAC, payback and LTV with assumptions | Analyze cohorts for retention | Identify levers: activation, expansion, pricing, churn reduction | Model scenarios | Benchmark carefully with sourced references
+C: Metrics computed with clear definitions | Cohort data used for retention | Benchmarks sourced
+P: Mixing definitions of churn | LTV assuming infinite lifetime | Benchmarks from different stages
+O: SaaS metrics model, analysis and improvement levers.
+
+@pricing-strategy
+D: Sets prices: value-based pricing, willingness to pay research (Van Westendorp, conjoint), competitor reference, tiering, anchoring, discounts and regional pricing including Saudi/GCC markets. Use when setting or changing prices, designing pricing pages, or analyzing price sensitivity.
+S: Identify customer segments and value drivers | Research willingness to pay with surveys or interviews | Consider costs as a floor and competitors as reference | Design tiers with clear differentiation | Plan discounts, annual plans and regional adjustments | Model revenue impact | Test and monitor conversion after changes
+C: WTP data sample described | Revenue impact modeled | Tiers clearly differentiated
+P: Cost-plus pricing ignoring value | Too many tiers | Changing prices without grandfathering plan
+O: Pricing recommendation with research, tiers, model and test plan.
+
+@investor-pitch
+D: Builds investor pitches: narrative, problem, solution, market, traction, business model, competition, team, financials and ask, with a pitch deck and Q&A preparation. Use when preparing a pitch deck, pitching to investors, or refining a fundraising story.
+S: Define the round, amount, use of funds and target investors | Craft the narrative: problem, insight, solution, why now | Present traction and metrics honestly | Show market, business model and competition | Present team and financial projections with assumptions | Prepare the ask and milestones | Prepare answers to likely tough questions
+C: Every metric accurate and sourced | Projections with stated assumptions | Q&A list prepared
+P: Inflated metrics | Too much text per slide | No clear ask
+O: Pitch deck outline or slides, narrative and Q&A prep.
+
+@financial-modeling
+D: Builds financial models: revenue builds, cost structure, P&L, cash flow, burn and runway, scenarios and sensitivities in spreadsheets with clear assumptions. Use when forecasting finances, planning a budget or fundraising, or analyzing scenarios for a business.
+S: Separate inputs/assumptions, calculations and outputs | Build revenue bottom-up from drivers | Model costs: COGS, operating expenses, hiring plan | Produce P&L, cash flow and runway | Add scenarios (base, upside, downside) and sensitivities | Check formulas and balance | Document assumptions and sources
+C: Assumptions isolated and labeled | Formulas checked for errors | Scenarios produce consistent outputs
+P: Hardcoded numbers in formulas | Hockey-stick growth without drivers | Ignoring cash timing
+O: Financial model spreadsheet with assumptions, outputs and scenarios.
+
+@product-roadmap
+D: Builds product roadmaps: strategy alignment, themes and outcomes, prioritization (RICE, value/effort), dependencies, timelines with confidence and communication to stakeholders. Use when planning what to build next, creating a roadmap, or prioritizing a backlog.
+S: Align on product strategy and goals | Collect opportunities from customers, data and strategy | Prioritize with an explicit framework | Group into themes and outcomes rather than feature lists | Map dependencies and capacity | Present near-term with high confidence, later with lower | Review and update regularly
+C: Priorities traceable to goals | Capacity considered | Confidence levels shown
+P: Feature-factory roadmaps | Fixed dates for uncertain work | Ignoring dependencies
+O: Roadmap with themes, priorities, timeline and rationale.
+
+@customer-discovery
+D: Runs customer discovery: hypotheses, interview recruiting, non-leading interview scripts (Mom Test), synthesis, and evidence for problem validation. Use when validating a problem or idea with potential customers, planning interviews, or synthesizing interview findings.
+S: Write hypotheses about customer, problem and current solutions | Recruit interviewees from the target segment | Ask about past behavior and specifics, not hypotheticals | Avoid pitching during interviews | Take notes with quotes | Synthesize patterns across interviews | Update hypotheses and decide next steps
+C: Interview count and segments reported | Findings supported by quotes | Hypotheses updated with evidence
+P: Leading questions | Interviewing friends only | Treating compliments as validation
+O: Interview guide, notes synthesis and validated/invalidated hypotheses.
+
+@growth-marketing
+D: Drives growth with experiments: funnel analysis (AARRR), acquisition channels, activation, retention, referral, A/B testing and metrics. Use when growing users or revenue, designing growth experiments, or analyzing funnel performance.
+S: Map the funnel and measure each stage | Identify the biggest drop-off or opportunity | Generate experiment ideas with hypotheses | Prioritize (ICE/RICE) | Run experiments with proper sample sizes | Analyze and decide | Document learnings
+C: Experiments have hypotheses and sample size | Results analyzed statistically | Learnings documented
+P: Stopping tests early | Optimizing acquisition while retention is broken | Vanity metrics
+O: Growth plan, experiment log and funnel metrics.
+
+@go-to-market-strategy
+D: Builds go-to-market strategy: target segments, ideal customer profile, positioning, messaging, channels, sales motion, pricing, launch plan and metrics. Use when launching a product or entering a new market, including Saudi and GCC markets, or planning sales and marketing approach.
+S: Define ICP and target segments | Develop positioning and messaging | Choose sales motion: self-serve, sales-led, partner-led | Select channels by where customers are | Plan launch activities and timeline | Define success metrics | Consider local regulations, language and payment preferences
+C: ICP specific | Channels justified | Metrics defined
+P: Too many channels at once | Messaging without differentiation | Ignoring local market requirements
+O: GTM plan with ICP, positioning, channels, launch plan and metrics.
+
+@intellectual-property-research
+D: Researches intellectual property: patent and prior-art searches (Google Patents, Espacenet), trademark searches, freedom-to-operate signals, open-source license compliance and IP strategy notes. Use when checking if an idea is patented, searching trademarks for a brand name, reviewing open-source licenses, or preparing IP questions for a lawyer.
+S: Define the invention or mark and key terms | Search patent databases with keywords and classifications | Search trademark databases in relevant jurisdictions (including SAIP for Saudi Arabia) | Review open-source licenses of dependencies | Summarize relevant findings with links | Note risks and questions for an IP attorney | State that this is research, not legal advice
+C: Search queries and databases documented | Findings linked | Legal-advice disclaimer included
+P: Concluding freedom to operate without counsel | Narrow keyword searches | Ignoring license obligations
+O: IP research report with searches, findings, risks and attorney questions.
