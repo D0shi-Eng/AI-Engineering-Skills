@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "libraryVersion": "2.1.0",
   "scope": "Library structure, YAML frontmatter, content shape, integrity and bounded installer behavior. Not Claude behavioral evaluation.",
-  "result": "PASS_STRUCTURAL; TRIGGER_EVAL_PASS; TASK_QUALITY_NOT_RUN",
+  "result": "PASS_STRUCTURAL; TRIGGER_EVAL_PASS; TASK_QUALITY_IMPROVED",
   "structuralChecks": {
     "expectedSkills": 300,
     "actualSkills": 300,
@@ -47,6 +47,30 @@
       "lexicalHeldoutTop1": 0.55,
       "details": "tools/eval/README.md"
     },
-    "taskQuality": "NOT_RUN"
+    "taskQuality": {
+      "tasks": 20,
+      "genModel": "haiku",
+      "judgeModel": "sonnet",
+      "rubricBaseline": "86/100 (86.0%)",
+      "rubricSkill": "99/100 (99.0%)",
+      "tasksImproved": 10,
+      "tasksEqual": 10,
+      "tasksWorse": 0,
+      "pairwise": {
+        "skill": 11,
+        "baseline": 8,
+        "tie": 1
+      },
+      "avgWords": {
+        "baseline": 511,
+        "skill": 660
+      },
+      "details": "tools/eval/README.md"
+    }
+  },
+  "secretScan": {
+    "date": "2026-11-29",
+    "scope": "working tree + full git history",
+    "result": "PASS (no findings)"
   }
 }

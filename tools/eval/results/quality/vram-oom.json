@@ -1,0 +1,26 @@
+{
+  "id": "vram-oom",
+  "skill": "vram-optimization",
+  "genModel": "haiku",
+  "judgeModel": "sonnet",
+  "baselineScores": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "skillScores": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "pairwiseWinner": "baseline",
+  "skillShownFirst": true,
+  "baselineWords": 364,
+  "skillWords": 474,
+  "baseline": "The problem is almost certainly memory. A 27B model at Q4_K_M is roughly 16 to 17 GB of weights, which is about all of your 16 GB card before any KV cache. A 32k-token KV cache at f16 can add another 8 to 16 GB, depending on the model's layer count and KV head count. Here are the fixes, roughly in order of effort:\n\n**1. Shrink the context** to find a value that fits, such as `-c 8192` or `-c 16384`. Raise it from there.\n\n**2. Quantize the KV cache.** This is usually the biggest win. q8_0 halves KV memory, and q4_0 cuts it to about a quarter, with a small quality cost. Quantized V cache requires flash attention.\n\n```powershell\nllama-server -m .\\model.gguf -c 32768 -fa on --cache-type-k q8_0 --cache-type-v q8_0\n```\n\n**3. Offload fewer layers to the GPU.** If the weights themselves don't fit, use `-ngl` to keep some layers on the CPU. Start high and lower it until the server loads:\n\n```powershell\nllama-server -m .\\model.gguf -c 32768 -ngl 45 -fa on -ctk q8_0 -ctv q8_0\n```\n\nNewer llama.cpp builds have an auto-fit option (check `llama-server --help` for `--fit`), which picks the layer split for you. If your build has it, try that before tuning by hand.\n\n**4. Reduce compute buffers.** Lowering the micro-batch size (`-ub 256` or `-ub 128`) and batch size (`-b`) reduces scratch VRAM.\n\n**5. Free VRAM.** On Windows, browsers, video players, and desktop compositing all use VRAM. Close them, or check usage with `nvidia-smi`.\n\n**6. Consider a different model or quant.** Q3_K_M or IQ4_XS of the 27B are around 12 to 14 GB, which leaves more room but still needs KV quantization for 32k. A 14B model at Q4_K_M (about 9 GB) runs 32k context comfortably on 16 GB.\n\n**Suggested order:** add `-fa on --cache-type-k q8_0 --cache-type-v q8_0` and keep `-c 32768`. If it still fails, lower `-ngl` until it loads. Then watch `nvidia-smi` while sending a long prompt to confirm you have headroom. If you still hit OOM, drop to `-c 16384`.\n\nIf you share the startup log (the lines showing model size, KV cache size, and compute buffer size), I can tell you which component is overflowing.",
+  "skilled": "The 32K context is almost certainly the problem. The 27B Q4_K_M weights alone are roughly 16 to 17 GB, so they may not fit in 16 GB by themselves. Long context then adds a KV cache on top of that, and the total goes over the limit.\n\n## Rough memory budget (estimates; exact numbers depend on the model's layer count and KV-head configuration)\n\n| Component | Estimate |\n|---|---|\n| Weights (27B Q4_K_M) | ~16–17 GB if fully on GPU |\n| KV cache at 32K, f16 | several GB (often 6–8 GB for a GQA 27B-class model) |\n| Compute buffers and CUDA context | ~0.5–1.5 GB |\n| Display/desktop and other apps | ~0.5–2 GB on Windows |\n| Safety margin | ~1 GB |\n\nEven at 8K context, the full model on GPU is tight on 16 GB. Your options are to reduce context, shrink the KV cache, or offload some layers to system RAM.\n\n## What to try, in order\n\n1. **Check the baseline before launching anything.** Run `nvidia-smi` and note free VRAM, temperature, and any other processes on the GPU, including browsers, the desktop, and other inference servers.\n\n2. **Lower the context.** Start with `-c 8192`, then increase it while watching peak usage.\n\n3. **Quantize the KV cache.** Enable flash attention and use q8_0 K and V caches:\n   ```\n   llama-server -m model.gguf -c 16384 -fa on --cache-type-k q8_0 --cache-type-v q8_0\n   ```\n   A quantized V cache requires flash attention to be on. This roughly halves KV memory with little quality loss.\n\n4. **Offload some layers if the weights don't fit.** Lower `-ngl` (for example, start around 50 to 55 of the model's layers and adjust up or down until it loads). Each layer left on the CPU slows generation, so use the highest value that still loads.\n\n5. **Limit parallel slots.** `-c` is shared across slots, and llama-server may allocate KV for several concurrent requests. Add `-np 1` if you only need one user, so the full context budget goes to a single sequence.\n\n6. **If speed becomes unusable, use a smaller quant.** Consider IQ4_XS or Q3_K_M so the whole model fits on the GPU with room for context.\n\n## Suggested test sequence\n\nOnce you confirm free VRAM and that no other inference server is running, I can help you run a short smoke test. I'd start with `-c 8192 -ngl 99 -np 1` and record peak VRAM from `nvidia-smi` during a short prompt. Then I'd step up context and check again. Tell me when you're ready to run it, since it uses the GPU.\n\nI haven't measured anything on your machine yet, so the figures above are estimates. If you share the output of `nvidia-smi` and the model's layer count and KV-head configuration (from the GGUF metadata or the model card), I can give you a more precise budget."
+}

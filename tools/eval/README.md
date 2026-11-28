@@ -1,49 +1,79 @@
-# تقييم تفعيل المهارات (Skill Trigger Evaluation)
+**English** · [العربية](README.ar.md)
 
-السؤال الذي يقيسه هذا التقييم: **عندما يكتب المستخدم طلباً عادياً، هل يُختار له Claude المهارة الصحيحة من بين 300 مهارة، أو "none" إذا لم تناسبه أي مهارة؟**
+# Skill Evaluation
 
-## الملفات
+Two questions are measured:
 
-| الملف | المحتوى |
+1. **Trigger accuracy:** when a user writes an ordinary request, does Claude pick the right skill out of 300, or `none` when no skill fits?
+2. **Task quality:** does loading the skill actually improve Claude's answer?
+
+## 1) Trigger accuracy
+
+### Files
+
+| File | Content |
 |---|---|
-| `trigger_cases.tsv` | **مجموعة التطوير (dev)**: طلب واقعي واحد لكل مهارة (300)، و10 طلبات لا يجب أن تفعّل أي مهارة |
-| `heldout_cases.tsv` | **مجموعة محجوزة**: 60 طلباً لمهارات مختارة عشوائياً بالبذرة 2026، كُتبت قبل أي تحسين بصياغة مختلفة، ولم تُستخدم للضبط. أُضيفت إليها الحالات السلبية العشر |
-| `run_trigger_eval.py` | المشغّل، بلا اعتماديات خارجية |
-| `baseline/` | نتائج v2.0 قبل تحسين الأوصاف |
-| `results/` | النتائج الحالية؛ كل ملف يحتوي الملخص والأخطاء وكل الصفوف |
+| `trigger_cases.tsv` | **Dev set:** one realistic request per skill (300) plus 10 requests that must trigger no skill |
+| `heldout_cases.tsv` | **Held-out set:** 60 requests for skills sampled at random (seed 2026), written before any tuning with different phrasing and never used for tuning; the 10 negatives were added |
+| `run_trigger_eval.py` | The runner, with no external dependencies |
+| `baseline/` | v2.0 results before description tuning |
+| `results/` | Current results; each file holds the summary, the misses and every row |
 
-## الواجهات الخلفية
+### Backends
 
 ```bash
-python tools/eval/run_trigger_eval.py --backend lexical --cases heldout_cases.tsv          # BM25، فوري، بلا شبكة
+python tools/eval/run_trigger_eval.py --backend lexical --cases heldout_cases.tsv          # BM25, instant, offline
 python tools/eval/run_trigger_eval.py --backend claude-cli --model haiku --cases heldout_cases.tsv
 python tools/eval/run_trigger_eval.py --backend anthropic --model claude-haiku-5-5 --limit 30  # ANTHROPIC_API_KEY
-python tools/eval/run_trigger_eval.py --backend openai --base-url http://127.0.0.1:8080         # llama-server محلي
+python tools/eval/run_trigger_eval.py --backend openai --base-url http://127.0.0.1:8080         # local llama-server
 ```
 
-- **lexical:** يقيس تمايز الأوصاف بالكلمات فقط. اختبار صارم ورخيص لكنه لا يفهم المعنى.
-- **claude-cli / anthropic:** يعرض على النموذج قائمة المهارات الـ300 (الاسم والوصف)، كما يراها Claude فعلاً، ويطلب اسم مهارة واحدة أو `none`.
+- **lexical:** measures how distinct the descriptions are using words only. A strict, cheap test that does not understand meaning.
+- **claude-cli / anthropic:** shows the model the list of 300 skills (name and description), as Claude actually sees them, and asks for exactly one skill name or `none`.
 
-## النتائج (2026-11-29)
+### Results (2026-11-29)
 
-| المقياس | الواجهة | المجموعة | v2.0 (قبل) | v2.1 (بعد) |
+| Metric | Backend | Set | v2.0 (before) | v2.1 (after) |
 |---|---|---|---|---|
 | Top-1 | lexical | dev (300) | 74.7% | **89.7%** |
 | Top-3 | lexical | dev (300) | 84.7% | **94.3%** |
 | Top-1 | lexical | held-out (60) | 33.3% | **55.0%** |
 | Top-3 | lexical | held-out (60) | 36.7% | **66.7%** |
-| Top-1 | Claude Haiku (`claude -p`) | held-out (60) | NOT_RUN | **100% (60/60)** |
-| رفض الطلبات غير المناسبة (`none`) | Claude Haiku | 10 سلبية | NOT_RUN | **9/10** ← **10/10 بعد الإصلاح*** |
+| Top-1 | Claude Haiku (`claude -p`) | held-out (60) | not run | **100% (60/60)** |
+| Rejecting off-topic requests (`none`) | Claude Haiku | 10 negatives | not run | **9/10** → **10/10 after the fix*** |
 
-\* الخطأ الوحيد: *"Translate 'good morning' to French"* فعّل `technical-translation`. ضيّقت كلماته المفتاحية وأضفت *"Not for translating a casual word or phrase"*، ثم أعدت الاختبار: صار `none`، وبقيت طلبات الترجمة التقنية الحقيقية تفعّل المهارة. هذا الإصلاح جاء بعد رؤية الحالة، فلا يُحسب نتيجة محجوزة.
+\* The only error: *"Translate 'good morning' to French"* triggered `technical-translation`. Its keywords were narrowed and *"Not for translating a casual word or phrase"* was added. Re-testing gave `none`, and real technical translation requests still trigger the skill. This fix was made after seeing the case, so it does not count as a held-out result.
 
-**التحسين المطبّق في v2.1:** أُضيف إلى كل وصف سطر `Keywords:` بالمفردات التي يكتبها المستخدمون فعلاً (مثل *slow*, *bug*, *VRAM*, *pitch deck*)، من الملف `tools/skill-src/keywords.txt`.
+**The v2.1 improvement:** every description gained a `Keywords:` line with the words users actually type (e.g. *slow*, *bug*, *VRAM*, *pitch deck*), sourced from `tools/skill-src/keywords.txt`.
 
-## الحدود (بصراحة)
+## 2) Task quality (with the skill vs without it)
 
-- كاتب المجموعتين واحد، وهو نفسه من كتب الأوصاف. المجموعة المحجوزة كُتبت قبل التحسين، لكنها ليست من مستخدمين حقيقيين.
-- اختبار Claude يقيس **اختيار المهارة من قائمتها**، وليس آلية الاكتشاف الداخلية في Claude Code بالضبط، ولا يقيس **جودة تنفيذ المهمة** بعد التفعيل.
-- النموذج المستخدم هو Haiku. النماذج الأكبر يُتوقع أن تكون مثله أو أفضل، لكن ذلك لم يُقَس.
-- 60 حالة محجوزة تعطي هامش خطأ واسعاً نسبياً (الحد الأدنى لفاصل ثقة 95% عند 60/60 ≈ 94%).
+**Files:** `quality_tasks.jsonl` (20 tasks, each with 5 criteria written independently of the skill text), `run_quality_eval.py`; results in `results/quality/` and `results/quality-summary.json`.
 
-**الخطوة التالية المقترحة:** تقييم جودة التنفيذ، أي مقارنة نتائج مهام حقيقية مع المهارة وبدونها.
+**Method:**
+
+1. Claude Haiku answers each task twice with a neutral system prompt: without the skill, and with the `SKILL.md` body.
+2. Isolation: `claude -p --system-prompt … --disable-slash-commands --tools "" --setting-sources "" --strict-mcp-config` from an empty folder. It was verified that the model sees none of the user's instructions or skills.
+3. Claude Sonnet grades each answer blind, 0/1 per criterion, with explicit instructions not to reward length.
+4. A blind pairwise comparison in randomized order (seed 42).
+
+| Metric | Without skill | With skill |
+|---|---|---|
+| Rubric score | 86/100 | **99/100** |
+| Improved / equal / worse | — | **10 / 10 / 0** (sign test p ≈ 0.002) |
+| Pairwise preference | 8 | **11** (1 tie), not significant (p ≈ 0.65) |
+| Average length | 511 words | 660 words |
+
+**Interpretation:** the skill consistently raises coverage of the essential steps, but in the holistic comparison the judge sometimes preferred the shorter answer without the skill. The sample size (20 tasks, one run) gives a direction, not a precise number.
+
+```bash
+python tools/eval/run_quality_eval.py --gen-model haiku --judge-model sonnet   # resumable
+python tools/eval/run_quality_eval.py --only debug-flaky                       # a single task
+```
+
+## Limits (honestly)
+
+- One author wrote the evaluation sets, the rubrics and the descriptions. The held-out set was written before tuning, but it does not come from real users.
+- The Claude trigger test measures **choosing a skill from its list**, not Claude Code's exact internal discovery mechanism.
+- Haiku was used for generation and Sonnet for judging. Larger models are expected to do as well or better, but that was not measured.
+- 60 held-out cases leave a fairly wide margin of error (the lower bound of a 95% confidence interval at 60/60 is about 94%).

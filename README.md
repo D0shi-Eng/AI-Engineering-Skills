@@ -1,76 +1,81 @@
 <div align="center">
 
+<a href="README.md"><img src="https://img.shields.io/badge/English-selected-0f2238?style=for-the-badge&labelColor=f59e0b" alt="English"/></a>
+<a href="README.ar.md"><img src="https://img.shields.io/badge/العربية-اقرأ_بالعربية-0f2238?style=for-the-badge&labelColor=22d3ee" alt="العربية"/></a>
+
 <img src="assets/architecture.svg" alt="AI Engineering Skills: 300 Claude Agent Skills across 15 engineering domains" width="100%"/>
 
 # AI Engineering Skills
 
-**مكتبة من 300 مهارة احترافية لـ Claude: هندسة برمجيات، ذكاء اصطناعي، وكلاء، أمن، عتاد، بحث علمي، وسائط، أعمال ومحتوى.**
+**A library of 300 professional Agent Skills for Claude: software engineering, AI, agents, security, hardware, scientific research, media, business and content.**
 
 ![Skills](https://img.shields.io/badge/skills-300-f59e0b?style=for-the-badge)
 ![Domains](https://img.shields.io/badge/domains-15-38bdf8?style=for-the-badge)
 ![Format](https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-a78bfa?style=for-the-badge)
 ![Validation](https://img.shields.io/badge/structural%20validation-PASS%20300%2F300-4ade80?style=for-the-badge)
-![Trigger eval](https://img.shields.io/badge/trigger%20accuracy%20(held--out%2C%20Haiku)-60%2F60-22d3ee?style=for-the-badge)
+![Trigger eval](https://img.shields.io/badge/trigger%20accuracy%20(held--out)-60%2F60-22d3ee?style=for-the-badge)
+![Quality eval](https://img.shields.io/badge/task%20quality-86%25%20%E2%86%92%2099%25-fb7185?style=for-the-badge)
 
-[العربية](#-نظرة-عامة) · [English](#-english) · [الفهرس العربي](CATALOG-AR.md)
+[Overview](#-overview) · [Categories](#️-the-15-categories) · [Installation](#️-installation) · [User guide](#-user-guide-installing-and-using-the-skills) · [Evaluation](#-evaluation-results) · [Catalog](CATALOG-AR.md)
 
 </div>
 
 ---
 
-## 🧭 نظرة عامة
+## 🧭 Overview
 
-هذه المكتبة مصممة على **صيغة Agent Skills** التي يستخدمها Claude (Claude Code وتطبيق Claude). كل مهارة مجلد مستقل يحتوي `SKILL.md` بواجهة YAML، ويُحمَّل بأسلوب **الإفصاح التدريجي (Progressive Disclosure)**:
+This library follows the **Agent Skills format** used by Claude (Claude Code and the Claude app). Each skill is a self-contained folder with a `SKILL.md` file and YAML frontmatter, loaded through **progressive disclosure**:
 
-1. **البيانات الوصفية** (`name` + `description`): هي فقط ما يبقى دائماً في سياق Claude، بنحو 100 رمز لكل مهارة. الوصف يحدد **ماذا تفعل المهارة** و**متى تُستخدم**، ليعرف Claude متى يفعّلها تلقائياً.
-2. **جسم المهارة**: لا يُحمَّل إلا عند تفعيل المهارة، ويحتوي خطوات متخصصة قابلة للتنفيذ.
+1. **Metadata** (`name` + `description`): the only part that stays in Claude's context all the time, roughly 100 tokens per skill. The description says **what the skill does** and **when to use it**, so Claude knows when to activate it on its own.
+2. **Skill body**: loaded only when the skill is activated, and contains specialized, actionable steps.
 
-### بنية كل مهارة
+### Anatomy of every skill
 
-| القسم | المحتوى |
+| Section | Content |
 |---|---|
-| **Workflow** | من 5 إلى 7 خطوات عملية مرتبة، خاصة بالمجال، وتذكر أدوات وأوامر حقيقية |
-| **Verification** | فحوصات قابلة للتنفيذ مع حالة PASS / FAIL / NOT_RUN ودليل لكل منها |
-| **Pitfalls** | الأخطاء الشائعة التي يقع فيها المهندسون والنماذج في هذا المجال |
-| **Ground rules** | قواعد أمان ونطاق خاصة بالفئة (البيانات، العتاد، الصلاحيات، المصادر) |
-| **Output** | المخرج الملموس المتوقع وما يجب الإفصاح عنه |
+| **Workflow** | 5–7 ordered, domain-specific practical steps that name real tools and commands |
+| **Verification** | Executable checks, each reported as PASS / FAIL / NOT_RUN with evidence |
+| **Pitfalls** | Common mistakes engineers and models make in this domain |
+| **Ground rules** | Category-specific safety and scope rules (data, hardware, permissions, sources) |
+| **Output** | The concrete deliverable expected and what must be disclosed |
 
-### ما الذي تغيّر في الإصدار 2.0
+### What changed in version 2
 
-راجعتُ النسخة الأولى وأعدت بناءها كاملة. كانت المهارات الـ300 مولّدة من قالب واحد، ونحو 70% من كل ملف نص مكرر حرفياً، وفي كل مهارة ثلاث خطوات عامة فقط، والأوصاف من نوع *"Use for X tasks involving…"* لا تخبر Claude متى يفعّل المهارة.
+The first version was reviewed and rebuilt from scratch. All 300 skills had been generated from a single template: about 70% of every file was identical boilerplate, each skill had only three generic steps, and descriptions such as *"Use for X tasks involving…"* did not tell Claude when to activate the skill.
 
-| المعيار | v1 | v2 |
+| Criterion | v1 | v2 |
 |---|---|---|
-| خطوات العمل لكل مهارة | 3 خطوات عامة | **5–7 خطوات متخصصة** |
-| الوصف (محفّز التفعيل) | عام بلا شروط تفعيل | **ماذا + متى** مع عبارات المستخدم الفعلية |
-| النص المكرر في كل ملف | ~70% (فقرة موارد طويلة في 300 ملف) | **قواعد قصيرة حسب الفئة فقط** |
-| الأخطاء الشائعة | غير موجودة | **3 لكل مهارة** |
-| فحوصات التحقق | سطر عام | **3 فحوصات محددة + قاعدة الدليل** |
-| مصدر البناء | ملفات منفصلة يدوية | **مولّد واحد من مصدر قابل للمراجعة** (`tools/`) |
+| Workflow steps per skill | 3 generic steps | **5–7 specialized steps** |
+| Description (activation trigger) | Generic, no trigger conditions | **What + when**, plus the words users actually type (`Keywords:`) |
+| Repeated text in every file | ~70% (a long resource paragraph in 300 files) | **Short category-specific rules only** |
+| Common pitfalls | None | **3 per skill** |
+| Verification checks | One generic line | **3 specific checks + the evidence rule** |
+| Build source | Separate hand-written files | **One generator over reviewable sources** (`tools/`) |
+| Evaluation | None | **Trigger accuracy + task quality** (`tools/eval/`) |
 
-## 🗂️ الفئات الـ15
+## 🗂️ The 15 categories
 
-| # | الفئة | العدد | أمثلة |
+| # | Category | Count | Examples |
 |---|---|---|---|
-| 1 | هندسة البرمجيات والأنظمة | 20 | `software-architecture`, `domain-driven-design`, `distributed-systems` |
-| 2 | لغات البرمجة | 20 | `rust-engineering`, `python-engineering`, `powershell-engineering`, `cuda-programming` |
-| 3 | نماذج الذكاء الاصطناعي | 25 | `llm-architecture`, `rag-engineering`, `mechanistic-interpretability` |
-| 4 | التدريب والاستدلال | 25 | `qlora-training`, `grpo-training`, `llama-cpp-engineering`, `vram-optimization` |
-| 5 | الوكلاء | 25 | `agent-harness-engineering`, `mcp-server-engineering`, `agent-sandboxing` |
-| 6 | التحقق والاختبار | 20 | `systematic-debugging`, `test-driven-development`, `mock-detection` |
-| 7 | الأمن السيبراني | 15 | `threat-modeling`, `prompt-injection-defense`, `ai-security-audit` |
-| 8 | العتاد وأنظمة التشغيل | 20 | `windows-internals`, `nvidia-hardware-optimization`, `thermal-management` |
-| 9 | البحث العلمي والرياضيات | 30 | `ablation-study`, `citation-verification`, `numerical-methods` |
-| 10 | الواجهات وتطبيقات سطح المكتب | 15 | `tauri-engineering`, `webview2-engineering`, `accessibility-engineering` |
-| 11 | الوسائط والفيديو والصوت | 20 | `ffmpeg-engineering`, `remotion-engineering`, `character-consistency` |
-| 12 | تنفيذ المشاريع والعمليات | 15 | `autonomous-task-execution`, `rollback-engineering`, `observability-engineering` |
-| 13 | ريادة الأعمال والاستراتيجية | 15 | `startup-strategy`, `pricing-strategy`, `go-to-market-strategy` |
-| 14 | المحتوى والكتابة | 15 | `arabic-professional-writing`, `technical-translation`, `pdf-engineering` |
-| 15 | جودة عمل الذكاء الاصطناعي | 20 | `anti-hallucination`, `evidence-first-execution`, `scope-control`, `skill-creator` |
+| 1 | Software engineering & systems | 20 | `software-architecture`, `domain-driven-design`, `distributed-systems` |
+| 2 | Programming languages | 20 | `rust-engineering`, `python-engineering`, `powershell-engineering`, `cuda-programming` |
+| 3 | AI models | 25 | `llm-architecture`, `rag-engineering`, `mechanistic-interpretability` |
+| 4 | Training & inference | 25 | `qlora-training`, `grpo-training`, `llama-cpp-engineering`, `vram-optimization` |
+| 5 | Agents | 25 | `agent-harness-engineering`, `mcp-server-engineering`, `agent-sandboxing` |
+| 6 | Verification & testing | 20 | `systematic-debugging`, `test-driven-development`, `mock-detection` |
+| 7 | Cybersecurity | 15 | `threat-modeling`, `prompt-injection-defense`, `ai-security-audit` |
+| 8 | Hardware & operating systems | 20 | `windows-internals`, `nvidia-hardware-optimization`, `thermal-management` |
+| 9 | Scientific research & mathematics | 30 | `ablation-study`, `citation-verification`, `numerical-methods` |
+| 10 | UI & desktop applications | 15 | `tauri-engineering`, `webview2-engineering`, `accessibility-engineering` |
+| 11 | Media, video & audio | 20 | `ffmpeg-engineering`, `remotion-engineering`, `character-consistency` |
+| 12 | Project execution & operations | 15 | `autonomous-task-execution`, `rollback-engineering`, `observability-engineering` |
+| 13 | Entrepreneurship & strategy | 15 | `startup-strategy`, `pricing-strategy`, `go-to-market-strategy` |
+| 14 | Content & writing | 15 | `arabic-professional-writing`, `technical-translation`, `pdf-engineering` |
+| 15 | AI work quality | 20 | `anti-hallucination`, `evidence-first-execution`, `scope-control`, `skill-creator` |
 
-القائمة الكاملة بالوصف العربي في [CATALOG-AR.md](CATALOG-AR.md)، والبيانات الآلية في [SKILLS-MANIFEST.json](SKILLS-MANIFEST.json).
+The full list with Arabic descriptions is in [CATALOG-AR.md](CATALOG-AR.md); machine-readable data is in [SKILLS-MANIFEST.json](SKILLS-MANIFEST.json).
 
-## 🔬 مثال: مهارة كاملة
+## 🔬 Example: a complete skill
 
 <details>
 <summary><code>skills/systematic-debugging/SKILL.md</code></summary>
@@ -78,7 +83,7 @@
 ```markdown
 ---
 name: systematic-debugging
-description: "Debugs systematically: reproduce, observe, form hypotheses, test them one at a time, bisect, find the root cause and verify the fix with a regression test. Use when encountering a bug, crash, failing test, flaky behavior or any unexpected result, before proposing a fix."
+description: "Debugs systematically: reproduce, observe, form hypotheses, test them one at a time, bisect, find the root cause and verify the fix with a regression test. Use when encountering a bug, crash, failing test, flaky behavior or any unexpected result, before proposing a fix. Keywords: bug, debug, error, crash, failing test, flaky, broken, not working, exception, investigate."
 ---
 
 # Systematic Debugging
@@ -98,9 +103,9 @@ description: "Debugs systematically: reproduce, observe, form hypotheses, test t
 ```
 </details>
 
-## ⚙️ التثبيت
+## ⚙️ Installation
 
-### Claude Code (موصى به)
+### Claude Code (recommended)
 
 ```powershell
 git clone https://github.com/D0shi-Eng/AI-Engineering-Skills.git
@@ -108,166 +113,163 @@ cd AI-Engineering-Skills
 .\Validate-Skills.ps1
 ```
 
-**تثبيت مهارات مختارة** (اعرض الخطة بـ `-WhatIf` أولاً):
+**Install selected skills** (preview the plan with `-WhatIf` first):
 
 ```powershell
 .\Install-Skills.ps1 -Name systematic-debugging,anti-hallucination,evidence-first-execution -WhatIf
 .\Install-Skills.ps1 -Name systematic-debugging,anti-hallucination,evidence-first-execution
 ```
 
-**تثبيت فئة كاملة:**
+**Install a whole category:**
 
 ```powershell
 $m = Get-Content .\SKILLS-MANIFEST.json -Raw -Encoding UTF8 | ConvertFrom-Json
 .\Install-Skills.ps1 -Name @($m.skills | Where-Object category -eq 'agents' | ForEach-Object name)
 ```
 
-**مهارات لمشروع واحد فقط:** أضف `-Destination 'D:\MyProject\.claude\skills'`.
+**Skills for a single project only:** add `-Destination 'D:\MyProject\.claude\skills'`.
 
-المسار الافتراضي هو `%USERPROFILE%\.claude\skills`. المثبّت يتحقق من البصمات، ويرفض استبدال مجلد موجود، ولا يحذف شيئاً. على macOS/Linux انسخ مجلدات المهارات المطلوبة إلى `~/.claude/skills/`.
+The default path is `%USERPROFILE%\.claude\skills`. The installer verifies fingerprints, refuses to replace an existing folder and never deletes anything. On macOS/Linux, copy the skill folders you need into `~/.claude/skills/`.
 
-> **نصيحة:** الأوصاف تُحمَّل دائماً، لذا لا تثبّت الـ300 دفعة واحدة إلا إذا احتجت إليها. ابدأ بفئة جودة عمل الذكاء الاصطناعي، ثم أضف فئات مجالك.
+> **Tip:** descriptions are always loaded, so do not install all 300 at once unless you need them. Start with the AI work quality category, then add the categories for your field.
 
-### تطبيق Claude (claude.ai / Desktop)
+### Claude app (claude.ai / Desktop)
 
-من **Settings → Capabilities → Skills** ارفع المهارة كملف ZIP يحتوي مجلدها:
+Under **Settings → Capabilities → Skills**, upload the skill as a ZIP file that contains its folder:
 
 ```powershell
 Compress-Archive -Path .\skills\rag-engineering -DestinationPath .\rag-engineering.zip
 ```
 
-## 📘 دليل المستخدم: كيف تحمّل المهارات وتستخدمها
+## 📘 User guide: installing and using the skills
 
-### 1) اختر المكان المناسب
+### 1) Choose the right location
 
-| أين تعمل؟ | أين تضع المهارة؟ | من يراها؟ |
+| Where do you work? | Where do you put the skill? | Who sees it? |
 |---|---|---|
-| Claude Code لكل مشاريعك | `~/.claude/skills/<skill-name>/SKILL.md` (Windows: `%USERPROFILE%\.claude\skills`) | أنت، في كل المشاريع |
-| Claude Code لمشروع واحد | `<project>/.claude/skills/<skill-name>/SKILL.md` | كل من يعمل على المستودع |
-| تطبيق Claude (الويب وسطح المكتب) | ارفع ZIP لمجلد المهارة من **Settings → Capabilities → Skills** | حسابك |
+| Claude Code, all your projects | `~/.claude/skills/<skill-name>/SKILL.md` (Windows: `%USERPROFILE%\.claude\skills`) | You, in every project |
+| Claude Code, one project | `<project>/.claude/skills/<skill-name>/SKILL.md` | Everyone working on the repository |
+| Claude app (web and desktop) | Upload a ZIP of the skill folder under **Settings → Capabilities → Skills** | Your account |
 
-> المهم أن يكون **مجلد المهارة نفسه** داخل `skills/`، وليس مجلد المكتبة كاملاً.
+> What matters is that **the skill folder itself** sits inside `skills/`, not the whole library folder.
 
-### 2) التحميل خطوة بخطوة
+### 2) Step-by-step installation
 
-**بدون أي سكربت (كل الأنظمة):**
+**Without any script (all systems):**
 
-1. نزّل المستودع: زر **Code → Download ZIP** أو `git clone`.
-2. افتح مجلد `skills/` واختر المهارات التي تحتاجها.
-3. انسخ مجلد كل مهارة كما هو إلى `~/.claude/skills/`.
-4. افتح جلسة Claude Code جديدة. تُكتشف المهارات عند بدء الجلسة.
+1. Download the repository: **Code → Download ZIP**, or `git clone`.
+2. Open the `skills/` folder and pick the skills you need.
+3. Copy each skill folder as-is into `~/.claude/skills/`.
+4. Start a new Claude Code session. Skills are discovered when the session starts.
 
-**على Windows بالمثبّت الآمن:** استخدم `Install-Skills.ps1` كما في قسم التثبيت أعلاه. يتحقق من البصمات، ولا يستبدل شيئاً موجوداً.
+**On Windows with the safe installer:** use `Install-Skills.ps1` as shown in the installation section above. It verifies fingerprints and never replaces anything that already exists.
 
-**على تطبيق Claude:** فعّل Code execution/Skills من الإعدادات إن طُلب منك ذلك، ثم ارفع ZIP لكل مهارة على حدة.
+**In the Claude app:** enable Code execution/Skills in settings if asked, then upload one ZIP per skill.
 
-### 3) كيف تتعامل معها
+### 3) How to work with them
 
-- **تلقائياً:** اكتب طلبك عادياً، مثل *"عندي اختبار يفشل بشكل متقطع"*. يقرأ Claude أوصاف المهارات ويفعّل المناسبة منها (`systematic-debugging` هنا) دون أن تذكرها.
-- **صراحةً في Claude Code:** اكتب اسم المهارة كأمر:
+- **Automatically:** write your request normally, e.g. *"I have a test that fails intermittently"*. Claude reads the skill descriptions and activates the right one (`systematic-debugging` here) without you naming it.
+- **Explicitly in Claude Code:** type the skill name as a command:
   ```text
-  /rag-engineering حلّل لماذا يجيب نظام البحث عندي بإجابات غير موجودة في المستندات
+  /rag-engineering analyze why my search system answers with things that are not in the documents
   ```
-- **بالاسم في أي واجهة:** *"استخدم مهارة threat-modeling وراجع تصميم تسجيل الدخول"*.
-- **دمج المهارات:** تعمل المهارات معاً، مثل `anti-hallucination` + `literature-review` لمراجعة أبحاث بمراجع موثقة.
+- **By name in any interface:** *"Use the threat-modeling skill and review the login design"*.
+- **Combining skills:** skills work together, e.g. `anti-hallucination` + `literature-review` for a research review with verified references.
 
-### 4) أمثلة جاهزة
+### 4) Ready-made examples
 
-| تريد أن… | اكتب لـ Claude | المهارة التي تتفعّل |
+| You want to… | Tell Claude | Skill that activates |
 |---|---|---|
-| تصلح خطأ | "هذا الاختبار يفشل، اعرف السبب قبل أي تعديل" | `systematic-debugging` |
-| تراجع كوداً | "راجع هذا الـ PR وركّز على الأخطاء المنطقية" | `code-review` |
-| تشغّل نموذجاً محلياً | "llama-server بطيء على كرت 16GB، حسّن الإعدادات" | `llama-cpp-engineering` |
-| تبني خادم MCP | "اعمل MCP server يعرض API المهام عندي" | `mcp-server-engineering` |
-| تكتب بالعربية | "اكتب خطاب عرض رسمي لعميل حكومي" | `arabic-professional-writing` |
-| تسعّر منتجاً | "كيف أسعّر اشتراك SaaS للسوق السعودي؟" | `pricing-strategy` |
+| Fix a bug | "This test fails, find the cause before changing anything" | `systematic-debugging` |
+| Review code | "Review this PR and focus on logic errors" | `code-review` |
+| Run a local model | "llama-server is slow on a 16GB card, tune the settings" | `llama-cpp-engineering` |
+| Build an MCP server | "Make an MCP server that exposes my tasks API" | `mcp-server-engineering` |
+| Write in Arabic | "Write a formal proposal letter to a government client" | `arabic-professional-writing` |
+| Price a product | "How should I price a SaaS subscription for the Saudi market?" | `pricing-strategy` |
 
-### 5) كيف تتأكد أن المهارة اشتغلت؟
+### 5) How do you know the skill was used?
 
-- في Claude Code تظهر في قائمة `/` بعد بدء جلسة جديدة، ويُذكر اسمها عند تفعيلها.
-- اسأل: *"ما المهارات المتاحة لديك؟"*.
-- علامة عملية: الرد يتبع بنية المهارة، فيه خطوات وفحوصات بحالة PASS/FAIL/NOT_RUN، ويوضح ما لم يُتحقق منه.
+- In Claude Code it appears in the `/` menu after a new session starts, and its name is shown when it is activated.
+- Ask: *"Which skills do you have available?"*
+- Practical sign: the answer follows the skill's structure, with steps, checks marked PASS/FAIL/NOT_RUN, and a statement of what was not verified.
 
-### 6) نصائح لأفضل نتيجة
+### 6) Tips for the best results
 
-- **ثبّت ما تحتاجه فقط.** كل وصف يأخذ مساحة دائمة من السياق، و20–60 مهارة لمجالك أفضل من 300 لا تستخدمها.
-- **ابدأ بحزمة الأساس:** `anti-hallucination`, `evidence-first-execution`, `scope-control`, `non-destructive-execution`, `systematic-debugging`.
-- **أعطِ سياقاً:** الإصدارات، والقيود، وما لا يجب لمسه. المهارة تحدد الطريقة، وأنت تحدد الهدف.
-- **للتحديث:** احذف مجلد المهارة القديم ثم انسخ الجديد. المثبّت لا يستبدل عمداً.
-- **للإزالة:** احذف مجلد المهارة من `skills/`.
+- **Install only what you need.** Every description takes permanent context space; 20–60 skills for your field beat 300 you do not use.
+- **Start with the core pack:** `anti-hallucination`, `evidence-first-execution`, `scope-control`, `non-destructive-execution`, `systematic-debugging`.
+- **Give context:** versions, constraints and what must not be touched. The skill sets the method; you set the goal.
+- **To update:** delete the old skill folder, then copy the new one. The installer deliberately does not overwrite.
+- **To remove:** delete the skill folder from `skills/`.
 
-### ❓ أسئلة شائعة
+### ❓ FAQ
 
-**هل تعمل مع نماذج أخرى غير Claude؟** صيغة `SKILL.md` معيار مفتوح تدعمه أدوات أخرى، لكن المكتبة مصممة لـ Claude ومختبرة بنيوياً فقط.
+**Do they work with models other than Claude?** `SKILL.md` is an open format supported by other tools, but this library is designed and evaluated for Claude.
 
-**هل تعطي Claude صلاحيات جديدة؟** لا. المهارة تعليمات فقط، والصلاحيات تبقى كما تضبطها أنت.
+**Do they give Claude new permissions?** No. A skill is instructions only; permissions stay exactly as you configure them.
 
-**المهارة لا تتفعّل تلقائياً؟** اذكر اسمها صراحةً أو استخدم `/name`، وتأكد أن المجلد في المسار الصحيح وأنك بدأت جلسة جديدة.
+**A skill does not activate automatically?** Name it explicitly or use `/name`, check that the folder is in the right path, and start a new session.
 
-## 🛠️ التطوير والصيانة
+## 📊 Evaluation results
 
-المحتوى مكتوب في ملفات مصدر قابلة للمراجعة، والملفات تُبنى منها آلياً:
+Two evaluations were run on 2026-11-29. Full methodology, data and per-case outputs are in [tools/eval](tools/eval/README.md).
+
+### Trigger accuracy: does Claude pick the right skill out of 300?
+
+| Metric | Backend | Set | v2.0 | v2.1 |
+|---|---|---|---|---|
+| Top-1 | Claude Haiku | held-out (60) | not run | **100% (60/60)** |
+| Rejecting off-topic prompts (`none`) | Claude Haiku | 10 negatives | not run | 9/10 → **10/10** after one fix |
+| Top-1 | lexical BM25 (hardest proxy) | dev (300) | 74.7% | **89.7%** |
+| Top-1 | lexical BM25 | held-out (60) | 33.3% | **55.0%** |
+
+### Task quality: with the skill vs without it
+
+20 real tasks across 20 skills. Claude Haiku answered each task twice, in an isolated session (no tools, no user settings): **without** and **with** the skill. Claude Sonnet graded every answer blind against 5 task-specific criteria written independently of the skill text, then compared the two answers side by side in randomized order.
+
+| Metric | Without skill | With skill |
+|---|---|---|
+| Rubric score (100 criteria) | 86/100 (86%) | **99/100 (99%)** |
+| Tasks improved / equal / worse | — | **10 / 10 / 0** (sign test p ≈ 0.002) |
+| Blind side-by-side preference | 8 | **11** (1 tie) — not statistically significant |
+| Average answer length | 511 words | 660 words |
+
+Largest gains: `debug-flaky` 2→5, `decision-db` 3→5, and +1 on `scope-fix`, `tdd-feature`, `refactor-safe`, `ffmpeg-compress`, `dpo-setup`, `anti-halluc`, `incident`, `pitch-deck`.
+
+**Reading the result honestly:** with a skill, answers reliably cover the steps that matter (reproducing first, deterministic fixes, rollback, verification). The holistic side-by-side judgment is mixed: in 8 tasks the judge preferred the answer without the skill, sometimes even when it scored lower on the rubric (e.g. `decision-db`, `anti-halluc`, `incident`). Skill answers are on average 29% longer. Skills make answers more complete, not always more concise.
+
+### Structural validation
+
+| Check | Result |
+|---|---|
+| Count, names and manifest match | **PASS** (300/300) |
+| Valid YAML (PyYAML), description ≤ 1024 characters | **PASS** (300/300) |
+| SHA256 and size match for every file | **PASS** |
+| Secret scan of all files and git history | **PASS** (no findings) |
+
+### Limits
+
+- Evaluation tasks, prompts and rubrics were written by the same author as the skills. The held-out set was written before tuning but does not come from real users.
+- One generation model (Haiku), one judge (Sonnet), one run per task: 20 tasks give a directional result, not a precise effect size.
+- Skills are procedural instructions. They add no tools, permissions or model capabilities. Security skills are only for systems you are authorized to assess. Business skills are analysis, not legal or financial advice.
+
+## 🛠️ Development and maintenance
+
+Content lives in reviewable source files, and the skill files are generated from them:
 
 ```text
 tools/
-├── build_skills.py     # المولّد: يتحقق من المصدر ويبني SKILL.md ويحدّث الفهرس والبصمات
-├── skill-src/          # 15 ملف مصدر لكل فئة (D / S / C / P / O) + keywords.txt
-└── eval/               # تقييم دقة التفعيل (lexical / Claude) مع مجموعة محجوزة
+├── build_skills.py     # generator: validates sources, builds SKILL.md, updates manifest and fingerprints
+├── skill-src/          # 15 per-category sources (D / S / C / P / O) + keywords.txt
+└── eval/               # trigger-accuracy and task-quality evaluations, with a held-out set
 ```
 
 ```powershell
-python tools/build_skills.py   # إعادة بناء الـ300 مهارة
-.\Validate-Skills.ps1          # فحص البنية والأسماء والبصمات
+python tools/build_skills.py                                   # rebuild all 300 skills
+.\Validate-Skills.ps1                                          # check structure, names and fingerprints
+python tools/eval/run_trigger_eval.py --backend lexical        # fast, offline trigger check
+python tools/eval/run_quality_eval.py --gen-model haiku        # with/without skill quality check
 ```
 
-المولّد يرفض: مهارة ناقصة أو زائدة عن الفهرس، وصفاً أطول من 1024 حرفاً أو بلا شرط تفعيل، وأقل من 5 خطوات.
-
-## ✅ التحقق والحدود (بصراحة)
-
-| الفحص | النتيجة |
-|---|---|
-| العدد والأسماء ومطابقة الفهرس | **PASS** (300/300) |
-| صحة YAML (PyYAML) والتزام الوصف بحد 1024 حرفاً | **PASS** (300/300) |
-| تطابق SHA256 والحجم لكل ملف | **PASS** |
-| دقة التفعيل مع Claude Haiku على 60 طلباً محجوزاً | **PASS (60/60)** |
-| رفض الطلبات غير المناسبة (none) | **10/10** بعد إصلاح حالة واحدة |
-| دقة التفعيل اللفظية (BM25، أصعب اختبار) | dev 89.7% · held-out 55.0% |
-| جودة تنفيذ المهام مع المهارة وبدونها | **NOT_RUN** |
-
-التفاصيل والمنهجية في [tools/eval/README.md](tools/eval/README.md).
-
-المهارات تعليمات إجرائية. لا تضيف أدوات أو صلاحيات أو قدرات للنموذج، ولا تغني عن الاختبار الفعلي. مهارات الأمن مخصصة للأنظمة المصرّح لك بفحصها فقط. مهارات الأعمال تحليل، وليست استشارة قانونية أو مالية.
-
----
-
-## 🌐 English
-
-**AI Engineering Skills** is a library of **300 Agent Skills for Claude** across 15 domains: software architecture, programming languages, AI models, training and inference, agents and MCP, verification, security, hardware and OS, research and math, desktop UI, media, project execution, business, content, and AI work quality.
-
-**Design principles**
-
-- **Trigger-ready descriptions.** Every `description` states *what* the skill does and *when* to use it, using the words users actually say, so Claude picks the right skill.
-- **Specialized procedures.** Each skill has 5–7 domain-specific workflow steps that name real tools and commands, plus concrete verification checks and known pitfalls.
-- **Evidence over claims.** Every check is reported as PASS / FAIL / NOT_RUN with evidence. No skill lets Claude claim an outcome it did not observe.
-- **Lean context.** Shared boilerplate is cut to short, category-specific ground rules, so tokens go to domain knowledge.
-- **Reproducible build.** All 300 files are generated from reviewable sources in `tools/skill-src/` by `tools/build_skills.py`, and every file is pinned by SHA256 in the manifest.
-
-**Quick start (Claude Code)**
-
-```bash
-git clone https://github.com/D0shi-Eng/AI-Engineering-Skills.git
-cp -r AI-Engineering-Skills/skills/systematic-debugging ~/.claude/skills/
-```
-
-On Windows, use `Install-Skills.ps1` (validated, non-overwriting, `-WhatIf` supported).
-
-**Using the skills**
-
-- *Where:* `~/.claude/skills/<name>/` (all projects), `<project>/.claude/skills/<name>/` (one repo), or upload a per-skill ZIP in the Claude app under **Settings → Capabilities → Skills**.
-- *Automatic:* describe your task normally; Claude matches it against the skill descriptions.
-- *Explicit:* `/systematic-debugging …` in Claude Code, or "use the threat-modeling skill …" anywhere.
-- *Tip:* install only the 20–60 skills you use. Descriptions are always in context; bodies load on demand.
-
-**Status:** structural validation passes for all 300 skills. Trigger evaluation: Claude Haiku picked the correct skill for **60/60** held-out prompts and rejected 10/10 off-topic prompts after one fix (see [tools/eval](tools/eval/README.md)). Task-quality uplift has not been measured yet.
+The generator rejects: a skill missing from or extra to the manifest, a description over 1024 characters or without a trigger clause, and fewer than 5 steps.
 
 <div align="center"><sub>Built for engineers who want Claude to work with evidence, scope discipline and domain depth.</sub></div>

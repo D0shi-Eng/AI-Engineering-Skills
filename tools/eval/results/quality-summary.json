@@ -1,0 +1,121 @@
+{
+  "tasks": 20,
+  "genModel": "haiku",
+  "judgeModel": "sonnet",
+  "rubricBaseline": "86/100 (86.0%)",
+  "rubricSkill": "99/100 (99.0%)",
+  "tasksImproved": 10,
+  "tasksEqual": 10,
+  "tasksWorse": 0,
+  "pairwise": {
+    "skill": 11,
+    "baseline": 8,
+    "tie": 1
+  },
+  "avgWords": {
+    "baseline": 511,
+    "skill": 660
+  },
+  "perTask": {
+    "anti-halluc": [
+      4,
+      5,
+      "baseline"
+    ],
+    "arabic-letter": [
+      5,
+      5,
+      "baseline"
+    ],
+    "debug-flaky": [
+      2,
+      5,
+      "skill"
+    ],
+    "decision-db": [
+      3,
+      5,
+      "baseline"
+    ],
+    "dpo-setup": [
+      4,
+      5,
+      "skill"
+    ],
+    "ffmpeg-compress": [
+      4,
+      5,
+      "skill"
+    ],
+    "incident": [
+      4,
+      5,
+      "baseline"
+    ],
+    "mcp-server": [
+      5,
+      5,
+      "skill"
+    ],
+    "migration-rollback": [
+      5,
+      5,
+      "baseline"
+    ],
+    "pitch-deck": [
+      4,
+      5,
+      "baseline"
+    ],
+    "pricing-saas": [
+      5,
+      5,
+      "tie"
+    ],
+    "ps-cleanup": [
+      4,
+      4,
+      "skill"
+    ],
+    "rag-halluc": [
+      5,
+      5,
+      "skill"
+    ],
+    "refactor-safe": [
+      4,
+      5,
+      "skill"
+    ],
+    "review-sql": [
+      5,
+      5,
+      "skill"
+    ],
+    "scope-fix": [
+      4,
+      5,
+      "skill"
+    ],
+    "stats-test": [
+      5,
+      5,
+      "skill"
+    ],
+    "tdd-feature": [
+      4,
+      5,
+      "skill"
+    ],
+    "threat-reset": [
+      5,
+      5,
+      "baseline"
+    ],
+    "vram-oom": [
+      5,
+      5,
+      "baseline"
+    ]
+  }
+}

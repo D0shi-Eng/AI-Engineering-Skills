@@ -1,0 +1,26 @@
+{
+  "id": "scope-fix",
+  "skill": "scope-control",
+  "genModel": "haiku",
+  "judgeModel": "sonnet",
+  "baselineScores": [
+    1,
+    1,
+    1,
+    0,
+    1
+  ],
+  "skillScores": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "pairwiseWinner": "skill",
+  "skillShownFirst": false,
+  "baselineWords": 40,
+  "skillWords": 116,
+  "baseline": "The range starts one index too early. The last `n` items begin at `len(items) - n`, not `len(items) - n - 1`.\n\n```python\ndef last_n(items, n):\n    result = []\n    for i in range(len(items) - n, len(items)):\n        result.append(items[i])\n    return result\n```",
+  "skilled": "Fixed line:\n\n```python\ndef last_n(items, n):\n    result = []\n    for i in range(len(items) - n, len(items)):\n        result.append(items[i])\n    return result\n```\n\nThe only change is `len(items) - n - 1` to `len(items) - n`. The original started one index too early, so it returned `n + 1` items. Note that with `n = 0`, the fixed version now returns `[]`, which is the expected result for \"last 0 items.\"\n\n**Out-of-scope observation (not changed):**\n- If `n > len(items)`, the start index is negative, so `items[i]` indexes from the end of the list and returns wrong elements instead of raising an error or returning all items. I left this alone because you asked for only the off-by-one fix."
+}
