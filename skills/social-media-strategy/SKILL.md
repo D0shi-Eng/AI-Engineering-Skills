@@ -1,6 +1,6 @@
 ---
 name: social-media-strategy
-description: "Builds social media strategy: goals, audience, platform selection, content pillars, posting cadence, community engagement, analytics and iteration. Use when planning social media presence for a brand or product, creating a content calendar, or improving engagement."
+description: "Builds social media strategy: goals, audience, platform selection, content pillars, posting cadence, community engagement, analytics and iteration. Use when planning social media presence for a brand or product, creating a content calendar, or improving engagement. Keywords: social media, content calendar, Instagram, LinkedIn, engagement."
 ---
 
 # Social Media Strategy

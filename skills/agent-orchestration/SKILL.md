@@ -1,6 +1,6 @@
 ---
 name: agent-orchestration
-description: "Orchestrates agent workflows: routing, sequential chains, parallel fan-out and aggregation, retries, timeouts, human-in-the-loop checkpoints and durable execution. Use when coordinating multiple LLM calls, tools or agents into a reliable workflow, adding retries or approvals, or making long agent jobs resumable."
+description: "Orchestrates agent workflows: routing, sequential chains, parallel fan-out and aggregation, retries, timeouts, human-in-the-loop checkpoints and durable execution. Use when coordinating multiple LLM calls, tools or agents into a reliable workflow, adding retries or approvals, or making long agent jobs resumable. Keywords: workflow, chain LLM calls, pipeline, retries, fan-out, human approval, durable execution."
 ---
 
 # Agent Orchestration

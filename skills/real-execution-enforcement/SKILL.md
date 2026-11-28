@@ -1,6 +1,6 @@
 ---
 name: real-execution-enforcement
-description: "Ensures work is really executed rather than simulated: running actual commands and tests, avoiding mocked results, placeholder implementations and pretended outputs, and reporting NOT_RUN honestly. Use when the user requires real results, when verifying claimed outputs, or in tasks where fabricated execution would be harmful."
+description: "Ensures work is really executed rather than simulated: running actual commands and tests, avoiding mocked results, placeholder implementations and pretended outputs, and reporting NOT_RUN honestly. Use when the user requires real results, when verifying claimed outputs, or in tasks where fabricated execution would be harmful. Keywords: actually run, don't simulate, real results, no fake output."
 ---
 
 # Real Execution Enforcement

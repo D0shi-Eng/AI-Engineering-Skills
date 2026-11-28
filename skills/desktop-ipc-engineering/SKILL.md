@@ -1,6 +1,6 @@
 ---
 name: desktop-ipc-engineering
-description: "Designs inter-process communication for desktop apps: named pipes, Unix sockets, local HTTP/WebSocket, gRPC, shared memory, message schemas, authentication of local clients and versioning. Use when connecting a UI to a background service or sidecar, designing local APIs between processes, or debugging IPC issues."
+description: "Designs inter-process communication for desktop apps: named pipes, Unix sockets, local HTTP/WebSocket, gRPC, shared memory, message schemas, authentication of local clients and versioning. Use when connecting a UI to a background service or sidecar, designing local APIs between processes, or debugging IPC issues. Keywords: IPC, named pipes, local socket, background service, sidecar communication."
 ---
 
 # Desktop IPC Engineering

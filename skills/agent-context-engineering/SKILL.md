@@ -1,6 +1,6 @@
 ---
 name: agent-context-engineering
-description: "Engineers what goes into an LLM's context window: system prompts, instructions, retrieved data, tool results, examples, ordering, compression, caching and context budgets. Use when agents lose track in long tasks, prompts grow too large, quality drops with context size, or designing prompt assembly for an agent."
+description: "Engineers what goes into an LLM's context window: system prompts, instructions, retrieved data, tool results, examples, ordering, compression, caching and context budgets. Use when agents lose track in long tasks, prompts grow too large, quality drops with context size, or designing prompt assembly for an agent. Keywords: context window, context fills, prompt assembly, compaction, loses track, too many tokens."
 ---
 
 # Agent Context Engineering

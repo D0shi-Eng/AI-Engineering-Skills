@@ -1,6 +1,6 @@
 ---
 name: fault-injection
-description: "Injects faults to test resilience: latency, errors, dropped connections, process kills, disk full and dependency outages, using toxiproxy, chaos tools or test doubles, with blast-radius control. Use when verifying timeouts, retries, fallbacks and recovery, or running controlled chaos experiments."
+description: "Injects faults to test resilience: latency, errors, dropped connections, process kills, disk full and dependency outages, using toxiproxy, chaos tools or test doubles, with blast-radius control. Use when verifying timeouts, retries, fallbacks and recovery, or running controlled chaos experiments. Keywords: chaos engineering, inject failures, latency injection, resilience test, kill nodes."
 ---
 
 # Fault Injection

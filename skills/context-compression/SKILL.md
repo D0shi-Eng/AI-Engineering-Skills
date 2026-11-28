@@ -1,6 +1,6 @@
 ---
 name: context-compression
-description: "Compresses context without losing critical information: structured summaries, preserving identifiers, paths, numbers, decisions and open questions, and external notes for long tasks. Use when context is long, summarizing conversations or documents for later use, or handing off work."
+description: "Compresses context without losing critical information: structured summaries, preserving identifiers, paths, numbers, decisions and open questions, and external notes for long tasks. Use when context is long, summarizing conversations or documents for later use, or handing off work. Keywords: summarize session, compress context, handoff notes, continue later."
 ---
 
 # Context Compression

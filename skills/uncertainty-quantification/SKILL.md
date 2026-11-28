@@ -1,6 +1,6 @@
 ---
 name: uncertainty-quantification
-description: "Quantifies and communicates uncertainty: confidence levels, intervals, error bars, sensitivity analysis, calibration and distinguishing known, estimated and unknown. Use when reporting estimates, predictions, measurements or conclusions where certainty varies."
+description: "Quantifies and communicates uncertainty: confidence levels, intervals, error bars, sensitivity analysis, calibration and distinguishing known, estimated and unknown. Use when reporting estimates, predictions, measurements or conclusions where certainty varies. Keywords: confidence, uncertainty, error bars, how sure, intervals."
 ---
 
 # Uncertainty Quantification

@@ -1,6 +1,6 @@
 ---
 name: long-horizon-planning
-description: "Plans and sustains long tasks: milestones, durable state files, checkpoints, re-planning, progress logs and recovery after context loss or interruption. Use for tasks spanning many steps, hours or sessions, or when work must survive context compaction."
+description: "Plans and sustains long tasks: milestones, durable state files, checkpoints, re-planning, progress logs and recovery after context loss or interruption. Use for tasks spanning many steps, hours or sessions, or when work must survive context compaction. Keywords: multi-session, long task, durable plan, progress log, many hours."
 ---
 
 # Long-Horizon Planning

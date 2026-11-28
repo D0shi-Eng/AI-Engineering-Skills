@@ -1,6 +1,6 @@
 ---
 name: design-patterns
-description: "Selects and applies GoF and modern design patterns (strategy, factory, adapter, observer, decorator, repository, unit of work, etc.) only where they solve a real design force. Use when the user asks which pattern fits a problem, wants to refactor conditionals or coupling into a pattern, or needs a pattern explained with idiomatic code in their language."
+description: "Selects and applies GoF and modern design patterns (strategy, factory, adapter, observer, decorator, repository, unit of work, etc.) only where they solve a real design force. Use when the user asks which pattern fits a problem, wants to refactor conditionals or coupling into a pattern, or needs a pattern explained with idiomatic code in their language. Keywords: pattern, strategy, factory, observer, adapter, decorator, singleton, switch statement, polymorphism, GoF."
 ---
 
 # Design Patterns

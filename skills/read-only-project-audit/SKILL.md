@@ -1,6 +1,6 @@
 ---
 name: read-only-project-audit
-description: "Audits a project without changing anything: structure, build and test status, dependencies, documentation, security hygiene and gaps, using only read operations. Use when the user asks to inspect, assess or audit a project or repository without modifications, or before starting work on an unfamiliar codebase."
+description: "Audits a project without changing anything: structure, build and test status, dependencies, documentation, security hygiene and gaps, using only read operations. Use when the user asks to inspect, assess or audit a project or repository without modifications, or before starting work on an unfamiliar codebase. Keywords: audit repo, inspect without changes, assess project, read-only, project state."
 ---
 
 # Read-Only Project Audit

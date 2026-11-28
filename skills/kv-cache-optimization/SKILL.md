@@ -1,6 +1,6 @@
 ---
 name: kv-cache-optimization
-description: "Reduces and manages KV-cache memory: GQA/MQA effects, KV quantization (q8/q4), paged attention, prefix caching and reuse, sliding windows, offloading and eviction. Use when long contexts or concurrent requests run out of VRAM, tuning context size vs concurrency, or enabling prompt/prefix caching."
+description: "Reduces and manages KV-cache memory: GQA/MQA effects, KV quantization (q8/q4), paged attention, prefix caching and reuse, sliding windows, offloading and eviction. Use when long contexts or concurrent requests run out of VRAM, tuning context size vs concurrency, or enabling prompt/prefix caching. Keywords: KV cache, long context memory, parallel slots, prefix caching, context VRAM."
 ---
 
 # KV Cache Optimization

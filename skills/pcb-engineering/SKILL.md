@@ -1,6 +1,6 @@
 ---
 name: pcb-engineering
-description: "Designs printed circuit boards: schematics, component selection, footprints, layout, stackups, power integrity, signal integrity, DRC/ERC, and manufacturing outputs using KiCad or similar tools. Use when designing or reviewing a PCB, preparing boards for fabrication, or troubleshooting board-level issues."
+description: "Designs printed circuit boards: schematics, component selection, footprints, layout, stackups, power integrity, signal integrity, DRC/ERC, and manufacturing outputs using KiCad or similar tools. Use when designing or reviewing a PCB, preparing boards for fabrication, or troubleshooting board-level issues. Keywords: PCB, KiCad, schematic, board layout, Gerber, footprint."
 ---
 
 # PCB Engineering

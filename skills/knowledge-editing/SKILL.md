@@ -1,6 +1,6 @@
 ---
 name: knowledge-editing
-description: "Edits factual knowledge in trained models: ROME, MEMIT, fine-tuning-based edits, adapter edits and retrieval alternatives, evaluated for efficacy, generalization, specificity and side effects. Use when correcting or updating specific facts in a model, comparing editing methods, or deciding between editing and retrieval."
+description: "Edits factual knowledge in trained models: ROME, MEMIT, fine-tuning-based edits, adapter edits and retrieval alternatives, evaluated for efficacy, generalization, specificity and side effects. Use when correcting or updating specific facts in a model, comparing editing methods, or deciding between editing and retrieval. Keywords: edit facts, update knowledge, ROME, MEMIT, wrong fact, change what the model believes."
 ---
 
 # Knowledge Editing

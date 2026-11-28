@@ -1,6 +1,6 @@
 ---
 name: technical-engineering-drawing
-description: "Produces and reads technical engineering drawings: orthographic projections, dimensions and tolerances (GD&T), sections, assemblies, standards (ISO, ASME), and CAD-generated drawings and diagrams. Use when creating or reviewing engineering drawings, specifying dimensions and tolerances, or producing technical diagrams for manufacturing or documentation."
+description: "Produces and reads technical engineering drawings: orthographic projections, dimensions and tolerances (GD&T), sections, assemblies, standards (ISO, ASME), and CAD-generated drawings and diagrams. Use when creating or reviewing engineering drawings, specifying dimensions and tolerances, or producing technical diagrams for manufacturing or documentation. Keywords: engineering drawing, CAD drawing, dimensions, tolerances, GD&T, blueprint."
 ---
 
 # Technical Engineering Drawing

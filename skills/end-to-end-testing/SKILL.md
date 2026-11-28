@@ -1,6 +1,6 @@
 ---
 name: end-to-end-testing
-description: "Builds end-to-end tests for web and desktop apps with Playwright, Cypress or WebDriver: user flows, stable selectors, test data, waiting strategies and flake control. Use when testing complete user journeys, setting up E2E automation, or fixing flaky UI tests."
+description: "Builds end-to-end tests for web and desktop apps with Playwright, Cypress or WebDriver: user flows, stable selectors, test data, waiting strategies and flake control. Use when testing complete user journeys, setting up E2E automation, or fixing flaky UI tests. Keywords: E2E, Playwright, Cypress, Selenium, user flows, UI tests, browser tests."
 ---
 
 # End-To-End Testing

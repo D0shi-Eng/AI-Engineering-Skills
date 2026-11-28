@@ -1,6 +1,6 @@
 ---
 name: microservices-architecture
-description: "Designs, splits and operates microservices: service boundaries, data ownership, inter-service communication, API gateways, resilience and deployment independence. Use when deciding whether and how to break up a monolith, defining service boundaries, designing service-to-service contracts, or fixing a distributed monolith."
+description: "Designs, splits and operates microservices: service boundaries, data ownership, inter-service communication, API gateways, resilience and deployment independence. Use when deciding whether and how to break up a monolith, defining service boundaries, designing service-to-service contracts, or fixing a distributed monolith. Keywords: microservices, split monolith, services, service boundaries, API gateway, service mesh, distributed monolith."
 ---
 
 # Microservices Architecture

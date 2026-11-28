@@ -1,6 +1,6 @@
 ---
 name: mechanistic-interpretability
-description: "Reverse-engineers how neural networks compute: activation patching, causal tracing, probing, attention analysis, sparse autoencoders, circuits and logit lens, using TransformerLens or nnsight. Use when investigating why a model produces a behavior, locating features or circuits, or validating interpretability hypotheses with causal interventions."
+description: "Reverse-engineers how neural networks compute: activation patching, causal tracing, probing, attention analysis, sparse autoencoders, circuits and logit lens, using TransformerLens or nnsight. Use when investigating why a model produces a behavior, locating features or circuits, or validating interpretability hypotheses with causal interventions. Keywords: interpretability, circuits, activation patching, TransformerLens, sparse autoencoder, how the model works inside."
 ---
 
 # Mechanistic Interpretability

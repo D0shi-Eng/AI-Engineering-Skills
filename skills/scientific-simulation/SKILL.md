@@ -1,6 +1,6 @@
 ---
 name: scientific-simulation
-description: "Builds and runs scientific simulations: model implementation, parameter sweeps, verification and validation, uncertainty quantification, performance and reproducibility. Use when simulating systems, running parameter studies, or ensuring simulation results are trustworthy."
+description: "Builds and runs scientific simulations: model implementation, parameter sweeps, verification and validation, uncertainty quantification, performance and reproducibility. Use when simulating systems, running parameter studies, or ensuring simulation results are trustworthy. Keywords: simulation, parameter sweep, sensitivity, simulate, model runs."
 ---
 
 # Scientific Simulation

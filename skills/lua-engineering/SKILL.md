@@ -1,6 +1,6 @@
 ---
 name: lua-engineering
-description: "Writes Lua for embedding and scripting: tables and metatables, modules, coroutines, LuaJIT FFI, and engines such as Neovim, Roblox (Luau), LÖVE and game modding. Use when writing or debugging Lua scripts, configuring Neovim in Lua, embedding Lua in a host application, or optimizing LuaJIT code."
+description: "Writes Lua for embedding and scripting: tables and metatables, modules, coroutines, LuaJIT FFI, and engines such as Neovim, Roblox (Luau), LÖVE and game modding. Use when writing or debugging Lua scripts, configuring Neovim in Lua, embedding Lua in a host application, or optimizing LuaJIT code. Keywords: Lua, Neovim config, LuaJIT, Roblox, Luau, LÖVE, game scripting, modding."
 ---
 
 # Lua Engineering

@@ -1,6 +1,6 @@
 ---
 name: pytorch-engineering
-description: "Writes efficient, correct PyTorch: tensors and autograd, nn.Module design, DataLoader, devices and dtypes, torch.compile, mixed precision, custom ops, profiling and reproducibility. Use when building or debugging PyTorch models and training loops, fixing shape/device/dtype errors or memory leaks, or optimizing PyTorch code."
+description: "Writes efficient, correct PyTorch: tensors and autograd, nn.Module design, DataLoader, devices and dtypes, torch.compile, mixed precision, custom ops, profiling and reproducibility. Use when building or debugging PyTorch models and training loops, fixing shape/device/dtype errors or memory leaks, or optimizing PyTorch code. Keywords: PyTorch, torch, nn.Module, DataLoader, autograd, CUDA tensors, training loop."
 ---
 
 # PyTorch Engineering

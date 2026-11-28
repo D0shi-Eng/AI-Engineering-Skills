@@ -1,6 +1,6 @@
 ---
 name: temporal-consistency
-description: "Achieves temporal consistency in generated or processed video: flicker reduction, consistent lighting and identity across frames, optical flow guidance, latent consistency and deflicker post-processing. Use when generated or stylized video flickers, objects change between frames, or ensuring smooth coherent motion."
+description: "Achieves temporal consistency in generated or processed video: flicker reduction, consistent lighting and identity across frames, optical flow guidance, latent consistency and deflicker post-processing. Use when generated or stylized video flickers, objects change between frames, or ensuring smooth coherent motion. Keywords: flicker, flickering, frame consistency, temporal coherence."
 ---
 
 # Temporal Consistency

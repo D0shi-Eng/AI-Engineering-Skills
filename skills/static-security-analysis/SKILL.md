@@ -1,6 +1,6 @@
 ---
 name: static-security-analysis
-description: "Runs and tunes static application security testing: Semgrep, CodeQL, Bandit, ESLint security rules, custom rules, triage of findings and CI integration. Use when scanning source code for vulnerabilities, writing custom security rules, or reducing SAST false positives."
+description: "Runs and tunes static application security testing: Semgrep, CodeQL, Bandit, ESLint security rules, custom rules, triage of findings and CI integration. Use when scanning source code for vulnerabilities, writing custom security rules, or reducing SAST false positives. Keywords: Semgrep, CodeQL, SAST, static analysis, security rules, Bandit."
 ---
 
 # Static Security Analysis

@@ -1,6 +1,6 @@
 ---
 name: tokenizer-engineering
-description: "Designs, trains and analyzes tokenizers: BPE, Unigram, WordPiece, byte-level fallback, vocabulary size, special tokens, chat templates, multilingual and Arabic coverage, and tokenizer extension. Use when training a tokenizer, adding tokens to an existing model, diagnosing tokenization issues, or measuring token efficiency for a language."
+description: "Designs, trains and analyzes tokenizers: BPE, Unigram, WordPiece, byte-level fallback, vocabulary size, special tokens, chat templates, multilingual and Arabic coverage, and tokenizer extension. Use when training a tokenizer, adding tokens to an existing model, diagnosing tokenization issues, or measuring token efficiency for a language. Keywords: tokenizer, tokens per word, BPE, SentencePiece, vocabulary, Arabic tokenization."
 ---
 
 # Tokenizer Engineering

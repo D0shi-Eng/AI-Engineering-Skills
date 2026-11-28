@@ -1,6 +1,6 @@
 ---
 name: system-design
-description: "Designs large-scale systems end to end: requirements and capacity estimates, APIs, data model, storage, caching, queues, scaling, consistency and failure handling. Use when the user asks how to design a scalable service, prepares for a system design interview, sizes infrastructure, or needs a high-level design for a product feature with real traffic."
+description: "Designs large-scale systems end to end: requirements and capacity estimates, APIs, data model, storage, caching, queues, scaling, consistency and failure handling. Use when the user asks how to design a scalable service, prepares for a system design interview, sizes infrastructure, or needs a high-level design for a product feature with real traffic. Keywords: scalable, scale, high traffic, requests per second, capacity, sharding, caching, load balancer, design a service, interview."
 ---
 
 # System Design

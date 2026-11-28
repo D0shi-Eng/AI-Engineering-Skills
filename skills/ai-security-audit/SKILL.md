@@ -1,6 +1,6 @@
 ---
 name: ai-security-audit
-description: "Audits AI and LLM systems for security: OWASP Top 10 for LLM apps, prompt injection, data leakage, insecure tool use, model supply chain, training data poisoning, MCP server risks and output handling. Use when assessing an AI application, agent or MCP integration for security risks in an authorized scope."
+description: "Audits AI and LLM systems for security: OWASP Top 10 for LLM apps, prompt injection, data leakage, insecure tool use, model supply chain, training data poisoning, MCP server risks and output handling. Use when assessing an AI application, agent or MCP integration for security risks in an authorized scope. Keywords: LLM security, AI app audit, OWASP LLM, model security, MCP security."
 ---
 
 # AI Security Audit

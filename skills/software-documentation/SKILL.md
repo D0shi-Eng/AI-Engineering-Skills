@@ -1,6 +1,6 @@
 ---
 name: software-documentation
-description: "Writes and maintains software documentation: READMEs, architecture docs, API references, ADRs, runbooks, tutorials and changelogs, organized by the Diátaxis model. Use when the user asks to document a project, write or improve a README, create developer guides or runbooks, or keep docs in sync with code."
+description: "Writes and maintains software documentation: READMEs, architecture docs, API references, ADRs, runbooks, tutorials and changelogs, organized by the Diátaxis model. Use when the user asks to document a project, write or improve a README, create developer guides or runbooks, or keep docs in sync with code. Keywords: README, docs, documentation, guide, runbook, developer guide, API reference, changelog, how-to docs."
 ---
 
 # Software Documentation

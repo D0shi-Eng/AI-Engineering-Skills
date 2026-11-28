@@ -1,6 +1,6 @@
 ---
 name: brand-identity-design
-description: "Develops brand identity: positioning, personality, name considerations, logo concepts, color palettes, typography (including Arabic type pairing), voice and tone, and brand guidelines. Use when creating or refreshing a brand, designing a logo direction, or writing brand guidelines."
+description: "Develops brand identity: positioning, personality, name considerations, logo concepts, color palettes, typography (including Arabic type pairing), voice and tone, and brand guidelines. Use when creating or refreshing a brand, designing a logo direction, or writing brand guidelines. Keywords: brand, logo, identity, color palette, typography, branding."
 ---
 
 # Brand Identity Design

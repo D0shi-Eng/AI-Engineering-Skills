@@ -1,6 +1,6 @@
 ---
 name: knowledge-graph-engineering
-description: "Designs and builds knowledge graphs: ontologies and schemas, entity extraction and resolution, graph databases (Neo4j, RDF stores), Cypher/SPARQL queries, and GraphRAG. Use when modeling connected data, extracting entities and relations from text, querying graph data, or combining graphs with LLM retrieval."
+description: "Designs and builds knowledge graphs: ontologies and schemas, entity extraction and resolution, graph databases (Neo4j, RDF stores), Cypher/SPARQL queries, and GraphRAG. Use when modeling connected data, extracting entities and relations from text, querying graph data, or combining graphs with LLM retrieval. Keywords: knowledge graph, Neo4j, Cypher, SPARQL, ontology, entities and relations, GraphRAG."
 ---
 
 # Knowledge Graph Engineering

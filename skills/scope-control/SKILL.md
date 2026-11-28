@@ -1,6 +1,6 @@
 ---
 name: scope-control
-description: "Keeps work within the requested scope: doing what was asked, avoiding unrequested changes, flagging out-of-scope findings separately and asking before expanding. Use on any change task, especially in shared codebases, when tempted to refactor or add extras, or when the user says to stay focused."
+description: "Keeps work within the requested scope: doing what was asked, avoiding unrequested changes, flagging out-of-scope findings separately and asking before expanding. Use on any change task, especially in shared codebases, when tempted to refactor or add extras, or when the user says to stay focused. Keywords: only do this, stay focused, don't touch anything else, minimal change, scope."
 ---
 
 # Scope Control

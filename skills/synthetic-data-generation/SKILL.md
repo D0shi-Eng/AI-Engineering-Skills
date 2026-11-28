@@ -1,6 +1,6 @@
 ---
 name: synthetic-data-generation
-description: "Generates synthetic data with LLMs or simulators: prompt design for diversity, seed data, persona and task variation, verification and filtering, dedup, and measuring real benefit. Use when creating training or evaluation data with models, augmenting scarce data, or generating test cases and instruction datasets."
+description: "Generates synthetic data with LLMs or simulators: prompt design for diversity, seed data, persona and task variation, verification and filtering, dedup, and measuring real benefit. Use when creating training or evaluation data with models, augmenting scarce data, or generating test cases and instruction datasets. Keywords: synthetic data, generate examples, augmentation, LLM-generated data, instruction data."
 ---
 
 # Synthetic Data Generation

@@ -1,6 +1,6 @@
 ---
 name: multimodal-ai
-description: "Builds multimodal AI systems combining text, images, audio and video: vision-language models, encoders, alignment, OCR/document understanding, and multimodal evaluation. Use when processing images, documents, audio or video with AI, choosing a multimodal model, or designing pipelines that fuse several modalities."
+description: "Builds multimodal AI systems combining text, images, audio and video: vision-language models, encoders, alignment, OCR/document understanding, and multimodal evaluation. Use when processing images, documents, audio or video with AI, choosing a multimodal model, or designing pipelines that fuse several modalities. Keywords: vision, images, OCR, documents, video understanding, VLM, audio and text, scanned."
 ---
 
 # Multimodal AI

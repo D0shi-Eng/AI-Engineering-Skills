@@ -1,6 +1,6 @@
 ---
 name: modular-architecture
-description: "Builds modular systems with strong module boundaries, explicit public APIs, plug-in points and enforced dependency rules (modular monolith, packages, plugins). Use when organizing a growing codebase into independent modules, designing a plugin system, preventing cross-module coupling, or preparing a monolith for possible later extraction."
+description: "Builds modular systems with strong module boundaries, explicit public APIs, plug-in points and enforced dependency rules (modular monolith, packages, plugins). Use when organizing a growing codebase into independent modules, designing a plugin system, preventing cross-module coupling, or preparing a monolith for possible later extraction. Keywords: modules, plugin, plugins, extensions, extensibility, modular monolith, package boundaries, add-ons."
 ---
 
 # Modular Architecture

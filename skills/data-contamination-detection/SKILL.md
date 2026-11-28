@@ -1,6 +1,6 @@
 ---
 name: data-contamination-detection
-description: "Detects overlap between training data and evaluation benchmarks: n-gram and embedding overlap, canary strings, membership inference, perturbed benchmarks and time-based splits. Use when benchmark scores look suspiciously high, before reporting evaluation results, or when decontaminating a training corpus."
+description: "Detects overlap between training data and evaluation benchmarks: n-gram and embedding overlap, canary strings, membership inference, perturbed benchmarks and time-based splits. Use when benchmark scores look suspiciously high, before reporting evaluation results, or when decontaminating a training corpus. Keywords: contamination, benchmark leak, test set in training, decontaminate, saw the questions."
 ---
 
 # Data Contamination Detection

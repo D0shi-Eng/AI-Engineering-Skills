@@ -1,6 +1,6 @@
 ---
 name: fpga-engineering
-description: "Designs FPGA systems: RTL in Verilog/SystemVerilog/VHDL, synthesis and timing closure, constraints, clock domains, simulation and testbenches, and vendor tools (Vivado, Quartus, open-source flows). Use when writing RTL for FPGAs, fixing timing violations, verifying designs in simulation, or planning FPGA architecture."
+description: "Designs FPGA systems: RTL in Verilog/SystemVerilog/VHDL, synthesis and timing closure, constraints, clock domains, simulation and testbenches, and vendor tools (Vivado, Quartus, open-source flows). Use when writing RTL for FPGAs, fixing timing violations, verifying designs in simulation, or planning FPGA architecture. Keywords: FPGA, Verilog, VHDL, Vivado, Quartus, timing closure, RTL."
 ---
 
 # FPGA Engineering

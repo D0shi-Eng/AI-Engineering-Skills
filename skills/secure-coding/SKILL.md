@@ -1,6 +1,6 @@
 ---
 name: secure-coding
-description: "Writes secure code by default: input validation, output encoding, parameterized queries, safe deserialization, least privilege, secure defaults, error handling without leaks and memory safety. Use when writing or reviewing code that handles user input, authentication, files, network data or secrets, or when the user asks for secure implementation."
+description: "Writes secure code by default: input validation, output encoding, parameterized queries, safe deserialization, least privilege, secure defaults, error handling without leaks and memory safety. Use when writing or reviewing code that handles user input, authentication, files, network data or secrets, or when the user asks for secure implementation. Keywords: secure code, input validation, injection, XSS, path traversal, upload security."
 ---
 
 # Secure Coding

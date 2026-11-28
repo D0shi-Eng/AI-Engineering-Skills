@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "caseSet": "heldout_cases.tsv",
+    "backend": "claude-cli",
+    "model": "haiku",
+    "cases": 70,
+    "positives": 60,
+    "top1": 1.0,
+    "top3": null,
+    "seconds": 561.9,
+    "perCategoryTop1": {
+      "agents": 1.0,
+      "ai-models": 1.0,
+      "ai-quality": 1.0,
+      "content": 1.0,
+      "hardware-os": 1.0,
+      "media": 1.0,
+      "programming-languages": 1.0,
+      "project-execution": 1.0,
+      "research-science": 1.0,
+      "security": 1.0,
+      "software-systems": 1.0,
+      "training-inference": 1.0,
+      "ui-desktop": 1.0,
+      "verification": 1.0
+    },
+    "noneCorrect": 9,
+    "invalidNames": 0
+  },
+  "misses": []
+}

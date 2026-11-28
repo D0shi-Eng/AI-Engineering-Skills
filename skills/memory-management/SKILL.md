@@ -1,6 +1,6 @@
 ---
 name: memory-management
-description: "Diagnoses and fixes memory problems: leaks, fragmentation, excessive allocation, ownership and lifetimes, garbage-collector tuning, and memory safety bugs in managed and native code. Use when an app's memory grows over time, crashes with OOM, has use-after-free or buffer overflows, or needs lower allocation and footprint."
+description: "Diagnoses and fixes memory problems: leaks, fragmentation, excessive allocation, ownership and lifetimes, garbage-collector tuning, and memory safety bugs in managed and native code. Use when an app's memory grows over time, crashes with OOM, has use-after-free or buffer overflows, or needs lower allocation and footprint. Keywords: memory leak, RAM grows, OOM, out of memory, heap, garbage collector, valgrind, use-after-free, allocation."
 ---
 
 # Memory Management

@@ -1,6 +1,6 @@
 ---
 name: mcp-client-engineering
-description: "Builds MCP clients and hosts: connecting to servers over stdio or HTTP, capability negotiation, tool discovery and invocation, consent UI, sampling, and handling server errors and untrusted outputs. Use when integrating MCP servers into an application or agent harness, building an MCP host, or debugging connection and tool-call issues."
+description: "Builds MCP clients and hosts: connecting to servers over stdio or HTTP, capability negotiation, tool discovery and invocation, consent UI, sampling, and handling server errors and untrusted outputs. Use when integrating MCP servers into an application or agent harness, building an MCP host, or debugging connection and tool-call issues. Keywords: MCP client, MCP host, connect MCP servers, tool discovery, integrate MCP."
 ---
 
 # MCP Client Engineering

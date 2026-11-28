@@ -1,6 +1,6 @@
 ---
 name: autonomous-task-execution
-description: "Executes multi-step tasks autonomously and reliably: following a plan, verifying each step, handling errors, staying in scope, keeping state and reporting honestly. Use when the user asks to complete a task end to end without stopping, or when running long tasks with minimal supervision."
+description: "Executes multi-step tasks autonomously and reliably: following a plan, verifying each step, handling errors, staying in scope, keeping state and reporting honestly. Use when the user asks to complete a task end to end without stopping, or when running long tasks with minimal supervision. Keywords: do it end to end, finish on your own, don't stop, complete the task fully."
 ---
 
 # Autonomous Task Execution

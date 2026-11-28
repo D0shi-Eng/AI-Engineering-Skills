@@ -1,6 +1,6 @@
 ---
 name: sparse-computation
-description: "Exploits sparsity for efficiency: structured and unstructured weight sparsity, activation sparsity, sparse attention, 2:4 sparsity, sparse kernels and formats. Use when reducing compute or memory through sparsity, evaluating whether sparsity yields real speedups on given hardware, or implementing sparse operations."
+description: "Exploits sparsity for efficiency: structured and unstructured weight sparsity, activation sparsity, sparse attention, 2:4 sparsity, sparse kernels and formats. Use when reducing compute or memory through sparsity, evaluating whether sparsity yields real speedups on given hardware, or implementing sparse operations. Keywords: sparsity, sparse weights, 2:4, pruning speedup, sparse kernels, zeros."
 ---
 
 # Sparse Computation

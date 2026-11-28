@@ -1,6 +1,6 @@
 ---
 name: scientific-visualization
-description: "Creates scientific figures and visualizations: plot type selection, accurate axes and units, uncertainty display, colormaps, multi-panel figures and publication-quality output with matplotlib, seaborn, plotly or ParaView. Use when visualizing data or simulation results, preparing figures for papers, or improving the clarity of plots."
+description: "Creates scientific figures and visualizations: plot type selection, accurate axes and units, uncertainty display, colormaps, multi-panel figures and publication-quality output with matplotlib, seaborn, plotly or ParaView. Use when visualizing data or simulation results, preparing figures for papers, or improving the clarity of plots. Keywords: plot, figure, chart, matplotlib, visualization, graph for paper."
 ---
 
 # Scientific Visualization

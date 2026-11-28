@@ -1,6 +1,6 @@
 ---
 name: continual-learning
-description: "Builds models that learn from new data over time: task-, domain- and class-incremental settings, replay, regularization (EWC), parameter isolation, adapters and evaluation of forward/backward transfer. Use when a model must keep learning new tasks or data without full retraining, or when designing a continual learning experiment."
+description: "Builds models that learn from new data over time: task-, domain- and class-incremental settings, replay, regularization (EWC), parameter isolation, adapters and evaluation of forward/backward transfer. Use when a model must keep learning new tasks or data without full retraining, or when designing a continual learning experiment. Keywords: continual learning, lifelong learning, incremental learning, new tasks over time, without retraining."
 ---
 
 # Continual Learning

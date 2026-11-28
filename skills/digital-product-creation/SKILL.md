@@ -1,6 +1,6 @@
 ---
 name: digital-product-creation
-description: "Creates digital products: ebooks, templates, courses, toolkits, prompt packs and downloadable resources, from concept to packaging, pricing and delivery. Use when creating a digital product to sell or share, planning its content, or packaging it professionally."
+description: "Creates digital products: ebooks, templates, courses, toolkits, prompt packs and downloadable resources, from concept to packaging, pricing and delivery. Use when creating a digital product to sell or share, planning its content, or packaging it professionally. Keywords: ebook, templates, course, digital download, sell online."
 ---
 
 # Digital Product Creation

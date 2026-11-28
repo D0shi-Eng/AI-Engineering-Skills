@@ -1,6 +1,6 @@
 ---
 name: hardware-software-codesign
-description: "Co-designs hardware and software: partitioning functions between hardware and software, accelerators, interfaces, performance/power trade-offs and co-simulation. Use when deciding what to implement in hardware vs software, designing accelerators with drivers, or optimizing a system across both layers."
+description: "Co-designs hardware and software: partitioning functions between hardware and software, accelerators, interfaces, performance/power trade-offs and co-simulation. Use when deciding what to implement in hardware vs software, designing accelerators with drivers, or optimizing a system across both layers. Keywords: hardware acceleration, offload to FPGA, HW/SW partitioning, accelerator."
 ---
 
 # Hardware-Software Codesign

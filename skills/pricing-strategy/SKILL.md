@@ -1,6 +1,6 @@
 ---
 name: pricing-strategy
-description: "Sets prices: value-based pricing, willingness to pay research (Van Westendorp, conjoint), competitor reference, tiering, anchoring, discounts and regional pricing including Saudi/GCC markets. Use when setting or changing prices, designing pricing pages, or analyzing price sensitivity."
+description: "Sets prices: value-based pricing, willingness to pay research (Van Westendorp, conjoint), competitor reference, tiering, anchoring, discounts and regional pricing including Saudi/GCC markets. Use when setting or changing prices, designing pricing pages, or analyzing price sensitivity. Keywords: pricing, price, how much to charge, tiers, plans, discount."
 ---
 
 # Pricing Strategy

@@ -1,6 +1,6 @@
 ---
 name: linux-internals
-description: "Investigates Linux internals: processes and scheduling, memory and OOM killer, cgroups and namespaces, file systems, syscalls, /proc and /sys, and tracing with strace, perf and eBPF. Use when diagnosing Linux performance or behavior, understanding kernel mechanisms, debugging containers, or tracing system calls."
+description: "Investigates Linux internals: processes and scheduling, memory and OOM killer, cgroups and namespaces, file systems, syscalls, /proc and /sys, and tracing with strace, perf and eBPF. Use when diagnosing Linux performance or behavior, understanding kernel mechanisms, debugging containers, or tracing system calls. Keywords: Linux, strace, perf, kernel, cgroups, /proc, systemd, dmesg."
 ---
 
 # Linux Internals

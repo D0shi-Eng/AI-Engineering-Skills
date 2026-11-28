@@ -1,6 +1,6 @@
 ---
 name: tiktok-marketing
-description: "Creates TikTok marketing: short-form video concepts, hooks, trends, captions, posting strategy, creator collaborations and analytics. Use when planning TikTok content for a brand or product, writing short video scripts, or improving TikTok performance."
+description: "Creates TikTok marketing: short-form video concepts, hooks, trends, captions, posting strategy, creator collaborations and analytics. Use when planning TikTok content for a brand or product, writing short video scripts, or improving TikTok performance. Keywords: TikTok, short videos, reels, vertical video."
 ---
 
 # TikTok Marketing

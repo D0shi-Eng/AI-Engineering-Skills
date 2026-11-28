@@ -1,6 +1,6 @@
 ---
 name: character-consistency
-description: "Maintains consistent characters across generated images and video: reference images, character sheets, LoRAs, IP-Adapter, face/identity control, prompts and style locks. Use when generating the same character across many images, scenes or shots, or creating a character LoRA."
+description: "Maintains consistent characters across generated images and video: reference images, character sheets, LoRAs, IP-Adapter, face/identity control, prompts and style locks. Use when generating the same character across many images, scenes or shots, or creating a character LoRA. Keywords: same character, consistent character, character sheet, identity."
 ---
 
 # Character Consistency

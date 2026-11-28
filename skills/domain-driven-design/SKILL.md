@@ -1,6 +1,6 @@
 ---
 name: domain-driven-design
-description: "Applies Domain-Driven Design: ubiquitous language, bounded contexts, context maps, aggregates, entities, value objects, domain events and invariants. Use when modeling a complex business domain, splitting a large system into contexts or services, designing aggregates and transactional boundaries, or aligning code with business terminology."
+description: "Applies Domain-Driven Design: ubiquitous language, bounded contexts, context maps, aggregates, entities, value objects, domain events and invariants. Use when modeling a complex business domain, splitting a large system into contexts or services, designing aggregates and transactional boundaries, or aligning code with business terminology. Keywords: DDD, bounded context, aggregate, ubiquitous language, domain model, entities, value objects, business domain."
 ---
 
 # Domain-Driven Design

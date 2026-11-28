@@ -1,6 +1,6 @@
 ---
 name: reinforcement-learning
-description: "Designs and trains reinforcement learning agents: MDP formulation, reward design, algorithm choice (PPO, SAC, DQN), environments with Gymnasium, hyperparameters, and evaluation over seeds. Use when solving control or sequential decision problems with RL, building environments, debugging agents that do not learn, or evaluating RL results rigorously."
+description: "Designs and trains reinforcement learning agents: MDP formulation, reward design, algorithm choice (PPO, SAC, DQN), environments with Gymnasium, hyperparameters, and evaluation over seeds. Use when solving control or sequential decision problems with RL, building environments, debugging agents that do not learn, or evaluating RL results rigorously. Keywords: reinforcement learning, RL, PPO, agent learns, reward, Gymnasium, policy, environment, robot."
 ---
 
 # Reinforcement Learning

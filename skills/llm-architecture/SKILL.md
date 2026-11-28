@@ -1,6 +1,6 @@
 ---
 name: llm-architecture
-description: "Explains and designs large language model architectures: decoder-only transformers, tokenization, positional encodings (RoPE, ALiBi), normalization, attention variants (MHA, GQA, MQA), MoE, context extension and scaling laws. Use when comparing LLM designs, choosing model hyperparameters, reading model configs or papers, or estimating parameters, FLOPs and memory."
+description: "Explains and designs large language model architectures: decoder-only transformers, tokenization, positional encodings (RoPE, ALiBi), normalization, attention variants (MHA, GQA, MQA), MoE, context extension and scaling laws. Use when comparing LLM designs, choosing model hyperparameters, reading model configs or papers, or estimating parameters, FLOPs and memory. Keywords: LLM internals, model config, parameters, RoPE, RMSNorm, GQA, layers, hidden size, scaling laws, model size."
 ---
 
 # LLM Architecture

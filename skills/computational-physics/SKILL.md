@@ -1,6 +1,6 @@
 ---
 name: computational-physics
-description: "Simulates physical systems computationally: classical mechanics, molecular dynamics, Monte Carlo, finite difference/element methods, conservation checks and validation against theory. Use when building physics simulations, numerically solving physical equations, or validating simulation results."
+description: "Simulates physical systems computationally: classical mechanics, molecular dynamics, Monte Carlo, finite difference/element methods, conservation checks and validation against theory. Use when building physics simulations, numerically solving physical equations, or validating simulation results. Keywords: physics simulation, N-body, molecular dynamics, Monte Carlo, finite element."
 ---
 
 # Computational Physics

@@ -1,6 +1,6 @@
 ---
 name: frame-interpolation
-description: "Increases frame rate or creates slow motion with frame interpolation: RIFE, FILM, optical-flow methods, FFmpeg minterpolate, artifact handling and scene-cut detection. Use when converting video to higher fps, creating smooth slow motion, or filling gaps between generated frames."
+description: "Increases frame rate or creates slow motion with frame interpolation: RIFE, FILM, optical-flow methods, FFmpeg minterpolate, artifact handling and scene-cut detection. Use when converting video to higher fps, creating smooth slow motion, or filling gaps between generated frames. Keywords: interpolation, fps, slow motion, RIFE, smoother video, 60fps."
 ---
 
 # Frame Interpolation

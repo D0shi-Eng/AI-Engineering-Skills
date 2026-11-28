@@ -1,6 +1,6 @@
 ---
 name: skill-evaluation
-description: "Evaluates Claude skills: trigger accuracy of descriptions, instruction quality, task success with and without the skill, token cost and regressions, using realistic test prompts. Use when testing whether a skill works, comparing skill versions, or auditing a skill library."
+description: "Evaluates Claude skills: trigger accuracy of descriptions, instruction quality, task success with and without the skill, token cost and regressions, using realistic test prompts. Use when testing whether a skill works, comparing skill versions, or auditing a skill library. Keywords: test skill, evaluate skill, skill triggers, skill quality."
 ---
 
 # Skill Evaluation

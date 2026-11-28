@@ -1,6 +1,6 @@
 ---
 name: clean-architecture
-description: "Applies Clean/Hexagonal/Onion architecture: dependency rule, domain core, use cases, ports and adapters. Use when structuring a new service or app around business logic, separating domain code from frameworks, databases and UI, or refactoring a codebase where business rules are tangled with infrastructure."
+description: "Applies Clean/Hexagonal/Onion architecture: dependency rule, domain core, use cases, ports and adapters. Use when structuring a new service or app around business logic, separating domain code from frameworks, databases and UI, or refactoring a codebase where business rules are tangled with infrastructure. Keywords: hexagonal, onion, ports and adapters, business logic, framework independence, layers, dependency rule, use cases."
 ---
 
 # Clean Architecture

@@ -1,6 +1,6 @@
 ---
 name: statistical-analysis
-description: "Performs statistical analysis: descriptive statistics, hypothesis tests, confidence intervals, regression, Bayesian methods, multiple comparisons, effect sizes and assumption checks, with Python or R. Use when analyzing data, choosing statistical tests, interpreting p-values or confidence intervals, or checking statistical claims."
+description: "Performs statistical analysis: descriptive statistics, hypothesis tests, confidence intervals, regression, Bayesian methods, multiple comparisons, effect sizes and assumption checks, with Python or R. Use when analyzing data, choosing statistical tests, interpreting p-values or confidence intervals, or checking statistical claims. Keywords: statistics, significance, p-value, regression, t-test, confidence interval, ANOVA."
 ---
 
 # Statistical Analysis

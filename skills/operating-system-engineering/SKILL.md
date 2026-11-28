@@ -1,6 +1,6 @@
 ---
 name: operating-system-engineering
-description: "Designs and builds operating system components: bootloaders, kernels, schedulers, memory management, file systems, drivers, system calls and OS-level abstractions, including hobby and research OSes. Use when writing kernel code, designing OS architecture, implementing low-level system components, or reasoning about OS design trade-offs."
+description: "Designs and builds operating system components: bootloaders, kernels, schedulers, memory management, file systems, drivers, system calls and OS-level abstractions, including hobby and research OSes. Use when writing kernel code, designing OS architecture, implementing low-level system components, or reasoning about OS design trade-offs. Keywords: kernel, OS development, bootloader, scheduler, hobby OS, syscalls."
 ---
 
 # Operating System Engineering

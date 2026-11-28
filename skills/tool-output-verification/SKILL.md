@@ -1,6 +1,6 @@
 ---
 name: tool-output-verification
-description: "Verifies tool and command outputs before relying on them: checking exit codes, errors, truncation, empty results, stale data and whether the output actually answers the question. Use whenever acting on tool results, command output, search results or API responses, especially before reporting success."
+description: "Verifies tool and command outputs before relying on them: checking exit codes, errors, truncation, empty results, stale data and whether the output actually answers the question. Use whenever acting on tool results, command output, search results or API responses, especially before reporting success. Keywords: check command output, verify tool results, did it succeed, exit code."
 ---
 
 # Tool Output Verification

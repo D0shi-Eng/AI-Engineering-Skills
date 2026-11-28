@@ -1,6 +1,6 @@
 ---
 name: design-system-engineering
-description: "Builds design systems: design tokens, component libraries, theming, documentation (Storybook), accessibility, versioning and adoption across products. Use when creating or maintaining a design system, standardizing UI components, or implementing theming and tokens."
+description: "Builds design systems: design tokens, component libraries, theming, documentation (Storybook), accessibility, versioning and adoption across products. Use when creating or maintaining a design system, standardizing UI components, or implementing theming and tokens. Keywords: design system, design tokens, component library, Storybook, theming."
 ---
 
 # Design System Engineering

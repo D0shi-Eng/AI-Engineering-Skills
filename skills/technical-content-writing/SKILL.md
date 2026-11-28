@@ -1,6 +1,6 @@
 ---
 name: technical-content-writing
-description: "Writes technical content: tutorials, blog posts, guides, explainers and documentation articles with accurate, tested examples and clear structure for the target reader. Use when writing technical articles, tutorials or explainers, or turning engineering work into publishable content."
+description: "Writes technical content: tutorials, blog posts, guides, explainers and documentation articles with accurate, tested examples and clear structure for the target reader. Use when writing technical articles, tutorials or explainers, or turning engineering work into publishable content. Keywords: blog post, article, tutorial, explainer, how-to, technical writing."
 ---
 
 # Technical Content Writing

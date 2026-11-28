@@ -1,6 +1,6 @@
 ---
 name: video-generation-engineering
-description: "Builds AI video generation pipelines: text-to-video and image-to-video models, prompting, conditioning, resolution and duration limits, consistency, upscaling and post-processing, locally (e.g., ComfyUI) or via APIs. Use when generating video with AI models, designing video generation workflows, or improving quality and consistency of generated clips."
+description: "Builds AI video generation pipelines: text-to-video and image-to-video models, prompting, conditioning, resolution and duration limits, consistency, upscaling and post-processing, locally (e.g., ComfyUI) or via APIs. Use when generating video with AI models, designing video generation workflows, or improving quality and consistency of generated clips. Keywords: AI video, text-to-video, generate video, image-to-video, video model."
 ---
 
 # Video Generation Engineering

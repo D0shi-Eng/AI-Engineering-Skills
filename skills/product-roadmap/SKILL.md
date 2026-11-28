@@ -1,6 +1,6 @@
 ---
 name: product-roadmap
-description: "Builds product roadmaps: strategy alignment, themes and outcomes, prioritization (RICE, value/effort), dependencies, timelines with confidence and communication to stakeholders. Use when planning what to build next, creating a roadmap, or prioritizing a backlog."
+description: "Builds product roadmaps: strategy alignment, themes and outcomes, prioritization (RICE, value/effort), dependencies, timelines with confidence and communication to stakeholders. Use when planning what to build next, creating a roadmap, or prioritizing a backlog. Keywords: roadmap, prioritize backlog, features plan, quarters."
 ---
 
 # Product Roadmap

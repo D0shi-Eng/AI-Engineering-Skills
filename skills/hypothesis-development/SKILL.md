@@ -1,6 +1,6 @@
 ---
 name: hypothesis-development
-description: "Develops testable scientific hypotheses: operational definitions, predictions, null and alternative hypotheses, variables, falsifiability and power considerations. Use when turning an idea into testable hypotheses or designing what an experiment should test."
+description: "Develops testable scientific hypotheses: operational definitions, predictions, null and alternative hypotheses, variables, falsifiability and power considerations. Use when turning an idea into testable hypotheses or designing what an experiment should test. Keywords: hypothesis, testable, prediction, null hypothesis, hunch."
 ---
 
 # Hypothesis Development

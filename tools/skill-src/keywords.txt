@@ -1,0 +1,301 @@
+# name: comma-separated user vocabulary appended to the description as "Keywords: ...".
+software-architecture: architecture, ADR, structure, monolith, services, layers, components, trade-offs, design decisions, tech stack
+clean-architecture: hexagonal, onion, ports and adapters, business logic, framework independence, layers, dependency rule, use cases
+clean-code: readable, messy code, naming, long function, simplify, tidy, maintainable, code smell, cleanup, style
+system-design: scalable, scale, high traffic, requests per second, capacity, sharding, caching, load balancer, design a service, interview
+design-patterns: pattern, strategy, factory, observer, adapter, decorator, singleton, switch statement, polymorphism, GoF
+domain-driven-design: DDD, bounded context, aggregate, ubiquitous language, domain model, entities, value objects, business domain
+distributed-systems: consensus, replication, partition, split brain, leader election, eventual consistency, CAP, idempotency, duplicates, nodes, cluster
+event-driven-architecture: Kafka, RabbitMQ, events, queue, pub/sub, outbox, saga, CQRS, event sourcing, messages lost, async
+microservices-architecture: microservices, split monolith, services, service boundaries, API gateway, service mesh, distributed monolith
+modular-architecture: modules, plugin, plugins, extensions, extensibility, modular monolith, package boundaries, add-ons
+api-engineering: REST, gRPC, GraphQL, endpoint, OpenAPI, Swagger, pagination, versioning, API design, HTTP status codes
+database-engineering: database, schema, index, slow query, Postgres, MySQL, migration, EXPLAIN, deadlock, normalization, tables
+dependency-management: packages, npm, pip, cargo, NuGet, version conflict, upgrade, lockfile, peer dependency, outdated libraries
+legacy-code-modernization: legacy, old codebase, inherited, migrate, rewrite, outdated framework, upgrade runtime, no tests, strangler
+code-refactoring: refactor, restructure, extract method, rename, reorganize, move code, split class, without changing behavior
+technical-debt-analysis: tech debt, cleanup priorities, hotspots, code health, what to fix first, churn, maintenance cost
+concurrent-programming: threads, deadlock, race condition, async, locks, mutex, thread safety, parallel tasks, lost updates, atomic
+parallel-computing: multicore, cores, threads, OpenMP, MPI, multiprocessing, speedup, scaling, SIMD, parallelize
+memory-management: memory leak, RAM grows, OOM, out of memory, heap, garbage collector, valgrind, use-after-free, allocation
+software-documentation: README, docs, documentation, guide, runbook, developer guide, API reference, changelog, how-to docs
+python-engineering: Python, pip, uv, venv, pytest, mypy, ruff, pyproject, typing, packaging, script
+rust-engineering: Rust, cargo, borrow checker, lifetimes, ownership, tokio, clippy, crate, unsafe, trait
+cpp-engineering: C++, CMake, smart pointers, RAII, templates, STL, sanitizers, undefined behavior, modern C++
+c-engineering: C language, segfault, buffer overflow, malloc, pointers, embedded C, POSIX, gcc, memory safety
+typescript-engineering: TypeScript, tsconfig, types, type errors, generics, strict mode, zod, any, interfaces
+javascript-engineering: JavaScript, Node.js, npm script, promises, async/await, ESM, CommonJS, event loop, browser JS
+go-engineering: Go, Golang, goroutine, channels, context, go vet, modules, race detector, interfaces
+csharp-dotnet-engineering: C#, .NET, ASP.NET Core, Entity Framework, async await, NuGet, dotnet, Blazor, WPF
+java-engineering: Java, Spring Boot, Maven, Gradle, JVM, JDK, virtual threads, JUnit, garbage collection
+kotlin-engineering: Kotlin, Android, coroutines, Flow, Jetpack, Ktor, Gradle Kotlin DSL, multiplatform
+swift-engineering: Swift, iOS, macOS, SwiftUI, Xcode, async/await, actors, Sendable, completion handlers, app
+sql-engineering: SQL, query, join, window function, GROUP BY, CTE, rank, running total, report query, aggregate
+powershell-engineering: PowerShell, ps1, cmdlet, Windows automation, script, Pester, Active Directory, registry, WhatIf
+bash-engineering: bash, shell script, sh, Linux script, ShellCheck, quoting, terminal automation, zsh
+cuda-programming: CUDA, GPU kernel, nvcc, shared memory, threads blocks, Triton, Nsight, kernel optimization
+assembly-programming: assembly, disassembly, x86, ARM, registers, calling convention, asm, machine code, compiler output
+webassembly-engineering: WebAssembly, wasm, WASI, wasm-bindgen, Emscripten, run in browser, wasmtime
+shader-programming: shader, HLSL, GLSL, WGSL, fragment shader, vertex shader, rendering effect, graphics, bloom
+zig-engineering: Zig, zig build, allocator, comptime, cross-compile, errdefer, C interop
+lua-engineering: Lua, Neovim config, LuaJIT, Roblox, Luau, LÖVE, game scripting, modding
+ai-system-architecture: AI product architecture, LLM app design, assistant architecture, guardrails, AI platform, local AI, AI stack
+llm-architecture: LLM internals, model config, parameters, RoPE, RMSNorm, GQA, layers, hidden size, scaling laws, model size
+transformer-engineering: transformer, implement from scratch, attention block, masking, NaN loss, KV caching, nanoGPT, PyTorch model code
+attention-mechanisms: attention, multi-head, grouped-query, FlashAttention, sliding window, long context, linear attention
+neural-network-engineering: neural network, deep learning, CNN, RNN, MLP, training won't converge, loss not decreasing, overfitting
+mixture-of-experts: MoE, experts, router, load balancing, sparse model, expert collapse, top-k gating
+state-space-models: Mamba, SSM, S4, RWKV, linear recurrent, long sequences, alternative to attention
+modular-neural-architecture: swappable modules, adapters, frozen backbone, composable network, specialists, add capabilities
+neural-routing: gating, early exit, conditional computation, skip layers, dynamic compute, route inputs
+sparse-computation: sparsity, sparse weights, 2:4, pruning speedup, sparse kernels, zeros
+continual-learning: continual learning, lifelong learning, incremental learning, new tasks over time, without retraining
+catastrophic-forgetting-prevention: forgetting, forgot, lost abilities after fine-tuning, regression after training, preserve capabilities
+neural-plasticity: plasticity, dormant neurons, stops learning, dead units, loss of plasticity
+neuro-symbolic-ai: solver, Z3, SMT, logic engine, Prolog, symbolic reasoning, formal verification with LLM, constraints
+mechanistic-interpretability: interpretability, circuits, activation patching, TransformerLens, sparse autoencoder, how the model works inside
+activation-analysis: activations, hidden states, hooks, outliers, layer outputs, representations, CKA, probes
+weight-analysis: weights, checkpoint inspection, tensor norms, NaN weights, compare checkpoints, SVD, model file
+knowledge-editing: edit facts, update knowledge, ROME, MEMIT, wrong fact, change what the model believes
+error-localization: which stage fails, pipeline errors, wrong answers source, failure analysis, attribution, find where it breaks
+self-correcting-ai: self-repair, retry with feedback, fix own mistakes, generate-test-fix loop, auto-correct, verifier loop
+reasoning-architecture: reasoning, chain of thought, step by step, math accuracy, self-consistency, extended thinking, verifier
+multimodal-ai: vision, images, OCR, documents, video understanding, VLM, audio and text, scanned
+embedding-engineering: embeddings, vector search, semantic search, vector database, similarity, HNSW, reranking
+rag-engineering: RAG, retrieval, chatbot over documents, knowledge base, citations, grounding, PDFs, chunking, hallucinated answers
+knowledge-graph-engineering: knowledge graph, Neo4j, Cypher, SPARQL, ontology, entities and relations, GraphRAG
+llm-pretraining: pretraining, train from scratch, continued pretraining, corpus, tokens, base model
+supervised-fine-tuning: fine-tune, fine-tuning, SFT, instruction tuning, train on my data, chat template, conversations dataset
+lora-training: LoRA, adapter, PEFT, rank, alpha, style LoRA, low-rank
+qlora-training: QLoRA, 4-bit fine-tuning, NF4, bitsandbytes, limited VRAM, consumer GPU training
+reinforcement-learning: reinforcement learning, RL, PPO, agent learns, reward, Gymnasium, policy, environment, robot
+rlhf-training: RLHF, reward model, human preferences, PPO alignment, KL penalty
+dpo-training: DPO, preference pairs, chosen rejected, ORPO, KTO, preference optimization
+grpo-training: GRPO, verifiable rewards, group RL, reasoning RL, math rewards, unit test rewards
+knowledge-distillation: distillation, teacher student, smaller model, compress model, imitate larger model
+model-quantization: quantize, quantization, 4-bit, 8-bit, GPTQ, AWQ, int8, FP8, smaller model file
+model-pruning: prune, pruning, remove heads, smaller faster model, sparsify, layer removal
+tokenizer-engineering: tokenizer, tokens per word, BPE, SentencePiece, vocabulary, Arabic tokenization
+dataset-curation: dataset, data cleaning, deduplicate, filtering, labeling, training data quality, datasheet
+synthetic-data-generation: synthetic data, generate examples, augmentation, LLM-generated data, instruction data
+data-contamination-detection: contamination, benchmark leak, test set in training, decontaminate, saw the questions
+training-optimization: slow training, GPU utilization, mixed precision, bf16, data loader, speed up training, OOM in training
+distributed-training: multi-GPU, DDP, FSDP, DeepSpeed, NCCL, multiple nodes, torchrun
+pytorch-engineering: PyTorch, torch, nn.Module, DataLoader, autograd, CUDA tensors, training loop
+huggingface-engineering: Hugging Face, transformers, datasets, Hub, model card, from_pretrained, PEFT, TRL
+llama-cpp-engineering: llama.cpp, llama-server, local model, -ngl, context size, tokens per second, local LLM
+gguf-engineering: GGUF, convert to GGUF, Q4_K_M, imatrix, quant types, gguf metadata
+llm-inference-optimization: serving, vLLM, throughput, latency, TTFT, batching, inference server, concurrent users
+kv-cache-optimization: KV cache, long context memory, parallel slots, prefix caching, context VRAM
+vram-optimization: VRAM, CUDA out of memory, fit model on GPU, 16GB, offload, memory budget
+llm-benchmarking: benchmark, compare models, evaluation, tokens per second, lm-eval-harness, which model is better
+agent-architecture: AI agent, agentic, autonomous assistant, agent loop, tools, agent design
+multi-agent-systems: multiple agents, planner and workers, agent team, debate, crew, collaborating agents
+swarm-intelligence: swarm, particle swarm, ant colony, collective behavior, decentralized agents
+agent-orchestration: workflow, chain LLM calls, pipeline, retries, fan-out, human approval, durable execution
+hierarchical-agents: manager agent, supervisor, sub-agents, delegate subtasks, hierarchy
+agent-delegation: delegate, subagent brief, hand off, parallel subagents, write a prompt for another agent
+agent-task-planning: agent planning, decompose goal, re-plan, plan steps, agent jumps in without plan
+agent-tool-calling: tool calling, function calling, tool schema, wrong tool, bad arguments, JSON schema tools
+agent-skill-discovery: skill selection, skill descriptions, too many skills, picks wrong skill, tool discovery
+agent-memory-engineering: agent memory, remember, forgets, long-term memory, preferences, recall, sessions
+agent-context-engineering: context window, context fills, prompt assembly, compaction, loses track, too many tokens
+agent-state-management: resume, crash recovery, checkpoint, state machine, persistence, idempotent steps
+agent-communication: handoff format, agent messages, protocol, A2A, status reports, inter-agent
+agent-verification: verify agent work, claims done, check before completion, acceptance criteria
+agent-recovery: stuck agent, loops, repeating failures, fallback, retry, recover from errors
+agent-feedback-loops: learn from failures, improve agent, feedback, regression suite, iterate prompts
+agent-reward-systems: reward, rubric, LLM judge, scoring, reward hacking, gamed metrics
+agent-evaluation: evaluate agents, agent benchmark, success rate, trajectories, eval suite, compare versions
+agent-sandboxing: sandbox, isolation, container, untrusted code, no network, restrict agent
+agent-permission-management: permissions, approvals, allow rules, deny rules, what agent may do, least privilege
+mcp-server-engineering: MCP server, Model Context Protocol, expose tools to Claude, FastMCP, connect API to Claude
+mcp-client-engineering: MCP client, MCP host, connect MCP servers, tool discovery, integrate MCP
+agent-harness-engineering: agent runtime, harness, coding agent, tool registry, hooks, agent framework
+model-router-engineering: route to model, model routing, cheaper model, local vs cloud, fallback provider, cut costs
+cross-model-orchestration: multiple models, different providers, model checks another, prompt portability
+systematic-debugging: bug, debug, error, crash, failing test, flaky, broken, not working, exception, investigate
+root-cause-analysis: postmortem, outage, incident analysis, 5 whys, RCA, why did it happen
+test-driven-development: TDD, test first, red green refactor, write tests before code
+unit-testing: unit tests, test cases, mocks, pytest, Jest, xUnit, coverage, edge cases
+integration-testing: integration tests, Testcontainers, real database tests, API tests, components together
+end-to-end-testing: E2E, Playwright, Cypress, Selenium, user flows, UI tests, browser tests
+regression-testing: regression, used to work, broke, compare versions, snapshot, git bisect, golden
+stress-testing: stress test, breaking point, overload, extreme load, limits
+load-testing: load test, k6, JMeter, Locust, requests per second, capacity, p95 latency
+fault-injection: chaos engineering, inject failures, latency injection, resilience test, kill nodes
+property-based-testing: property-based, Hypothesis, fast-check, random inputs, invariants, fuzz-like tests
+performance-profiling: slow, profile, profiler, flame graph, hotspot, performance, takes too long, latency
+code-review: review, PR, pull request, diff, feedback on code, look over, before merge
+architecture-review: architecture assessment, can it scale, design review, evaluate architecture
+read-only-project-audit: audit repo, inspect without changes, assess project, read-only, project state
+gap-analysis: gaps, missing, compare against spec, compliance, what's left, requirements coverage
+dead-code-detection: unused code, dead code, remove unused, unused dependencies, cleanup
+mock-detection: fake implementation, hardcoded, placeholder, stub, simulated, not real
+evidence-based-verification: prove, evidence, verify claim, confirm it works, show output
+production-readiness-audit: production ready, go-live, launch checklist, readiness review
+secure-coding: secure code, input validation, injection, XSS, path traversal, upload security
+application-security: AppSec, security program, SAST, DAST, SCA, secure SDLC
+threat-modeling: threat model, STRIDE, attack surface, risks, trust boundaries
+owasp-security-audit: OWASP Top 10, web app audit, pentest, vulnerabilities, ASVS
+dependency-security-audit: CVE, vulnerable packages, SBOM, supply chain, npm audit
+secrets-management: secret, API key, leaked key, password in code, vault, .env, rotate credentials
+authentication-engineering: login, sign in, auth, OAuth, OIDC, SSO, passkeys, MFA, passwords, sessions
+authorization-engineering: access control, permissions, roles, RBAC, IDOR, tenants, who can access
+cryptography-engineering: encryption, encrypt, decrypt, AES, keys, signing, hashing, TLS, crypto
+api-security: API abuse, rate limiting, BOLA, API protection, CORS, API keys
+network-security: firewall, ports, TLS, VPN, network hardening, home lab, exposed services
+static-security-analysis: Semgrep, CodeQL, SAST, static analysis, security rules, Bandit
+dynamic-security-analysis: DAST, ZAP, Burp, fuzzing, runtime scan, scan running app
+prompt-injection-defense: prompt injection, jailbreak, malicious instructions, untrusted content, injected text, exfiltration
+ai-security-audit: LLM security, AI app audit, OWASP LLM, model security, MCP security
+windows-internals: Windows, WinDbg, Process Monitor, Sysinternals, crash dump, BSOD, ETW, hang, registry
+linux-internals: Linux, strace, perf, kernel, cgroups, /proc, systemd, dmesg
+operating-system-engineering: kernel, OS development, bootloader, scheduler, hobby OS, syscalls
+windows-desktop-engineering: Windows app, WPF, WinUI, WinForms, desktop app, tray app, MSIX
+process-management: processes, child process, kill process, services, job objects, orphaned processes
+filesystem-engineering: files, file system, atomic write, paths, permissions, symlinks, junctions, NTFS
+gpu-computing: GPU, CuPy, Numba, GPU acceleration, OpenCL, compute on GPU
+nvidia-hardware-optimization: NVIDIA, RTX, driver, CUDA version, nvidia-smi, GPU settings, Blackwell
+cpu-optimization: CPU, cache misses, vectorization, SIMD, branch prediction, compiler flags, hot loop
+gpu-memory-management: GPU memory, fragmentation, pinned memory, memory pool, VRAM leak
+hardware-diagnostics: hardware problem, PC reboots, freezes, SMART, RAM test, diagnose computer
+thermal-management: temperature, overheating, thermal throttling, fan, cooling, hot GPU
+driver-diagnostics: driver, blue screen after update, device not working, rollback driver
+embedded-systems: microcontroller, firmware, ESP32, Arduino, STM32, RTOS, sensors, I2C, SPI
+fpga-engineering: FPGA, Verilog, VHDL, Vivado, Quartus, timing closure, RTL
+digital-logic-design: logic gates, state machine, Boolean, flip-flops, digital circuit
+pcb-engineering: PCB, KiCad, schematic, board layout, Gerber, footprint
+semiconductor-architecture: chip architecture, microarchitecture, CPU design, GPU architecture, process node
+hardware-software-codesign: hardware acceleration, offload to FPGA, HW/SW partitioning, accelerator
+safe-hardware-optimization: make PC faster, overclock, undervolt, XMP, tune PC, BIOS settings
+scientific-research: research project, research plan, study, investigation, scientific method
+literature-review: literature review, survey papers, related work, research overview, state of the art
+research-novelty-analysis: novelty, has this been done, prior work, is my idea new, prior art
+research-gap-analysis: research gaps, open problems, future work, unexplored
+hypothesis-development: hypothesis, testable, prediction, null hypothesis, hunch
+experimental-design: experiment, A/B test, control group, sample size, power, randomization
+scientific-validation: validate results, reproduce analysis, robustness, does it hold up
+scientific-peer-review: peer review, reviewer, manuscript, referee report, paper review
+scientific-writing: paper, manuscript, abstract, methods section, thesis, academic writing
+citation-verification: citations, references, sources, check references, fake citations
+mathematical-modeling: mathematical model, model a system, equations, ODE model, simulate system
+linear-algebra: matrix, vectors, eigenvalues, SVD, linear system, determinant
+advanced-calculus: integral, derivative, limits, series, multivariable, vector calculus
+probability-theory: probability, chance, odds, random variable, distribution, Bayes
+statistical-analysis: statistics, significance, p-value, regression, t-test, confidence interval, ANOVA
+optimization-theory: optimization, minimize, maximize, linear programming, convex, solver, constraints
+information-theory: entropy, mutual information, KL divergence, bits, compression, channel capacity
+graph-theory: graph, network, shortest path, nodes and edges, communities, NetworkX
+numerical-methods: numerical, ODE solver, root finding, convergence, stiff, integration, Newton
+computational-physics: physics simulation, N-body, molecular dynamics, Monte Carlo, finite element
+quantum-mechanics: quantum, Schrödinger, wavefunction, spin, qubit, potential well
+electromagnetism: electric field, magnetic field, Maxwell, circuits, waves, charge
+thermodynamics: thermodynamics, heat, entropy, engine cycle, efficiency, heat transfer
+control-theory: control system, PID, feedback, stability, controller tuning, transfer function
+scientific-simulation: simulation, parameter sweep, sensitivity, simulate, model runs
+scientific-visualization: plot, figure, chart, matplotlib, visualization, graph for paper
+technical-engineering-drawing: engineering drawing, CAD drawing, dimensions, tolerances, GD&T, blueprint
+scientific-reproducibility: reproducible, reproducibility, environment, replicate, share analysis
+ablation-study: ablation, which component helps, remove component, contribution of parts
+research-falsification-testing: falsify, prove wrong, counterexample, stress-test claim, challenge hypothesis
+ui-ux-engineering: UX, user flow, usability, screens, forms, user experience, wireframe
+frontend-design: UI design, beautiful page, landing page, styling, CSS, look professional, layout
+design-system-engineering: design system, design tokens, component library, Storybook, theming
+react-engineering: React, hooks, components, re-render, state, JSX, useEffect
+nextjs-engineering: Next.js, App Router, server components, SSR, hydration, Vercel
+tauri-engineering: Tauri, Rust desktop app, tauri commands, capabilities
+electron-engineering: Electron, desktop app with web, IPC, preload, electron-builder
+webview2-engineering: WebView2, embed browser, Edge WebView, web content in Windows app
+desktop-ipc-engineering: IPC, named pipes, local socket, background service, sidecar communication
+frontend-backend-integration: connect frontend to API, API client, fetch, CORS, typed client
+real-time-dashboard: dashboard, live data, WebSocket, streaming metrics, monitoring UI
+accessibility-engineering: accessibility, a11y, screen reader, WCAG, keyboard navigation, contrast
+animation-engineering: animation, transitions, motion, smooth, janky, Framer Motion, CSS animation
+desktop-installer-engineering: installer, MSI, setup.exe, NSIS, code signing, packaging app
+product-usability-audit: usability review, UX audit, confusing app, user testing
+video-generation-engineering: AI video, text-to-video, generate video, image-to-video, video model
+image-generation-engineering: AI images, Stable Diffusion, Flux, ComfyUI, generate images, inpainting
+diffusion-model-engineering: diffusion, sampler, scheduler, CFG, guidance scale, DreamBooth
+video-pipeline-engineering: video workflow, automate video, transcode pipeline, batch video
+frame-generation: keyframes, frame sequence, generate frames, poses
+frame-interpolation: interpolation, fps, slow motion, RIFE, smoother video, 60fps
+character-consistency: same character, consistent character, character sheet, identity
+temporal-consistency: flicker, flickering, frame consistency, temporal coherence
+remotion-engineering: Remotion, video with React, programmatic video
+ffmpeg-engineering: ffmpeg, convert video, compress video, extract audio, subtitles, ffprobe
+video-rendering-optimization: render speed, slow render, NVENC, proxies, encoding speed
+video-compositing: compositing, green screen, chroma key, overlay, layers, lower third
+motion-graphics: motion graphics, animated text, logo animation, intro, kinetic typography
+character-animation: rigging, character animation, mocap, lip sync, Blender animation
+audio-generation: sound effects, audio, SFX, loudness, audio cleanup
+music-generation: music, song, soundtrack, background music, compose, instrumental
+text-to-speech: TTS, voiceover, narration, speech synthesis, voice
+audio-video-synchronization: audio sync, out of sync, lip sync offset, drift
+cinematic-storyboarding: storyboard, shot list, scenes, camera angles, shots
+video-quality-assessment: video quality, VMAF, SSIM, PSNR, compare encodes, artifacts
+project-discovery: new repo, unfamiliar codebase, onboarding, how is this project structured, how to run it
+requirements-engineering: requirements, user stories, acceptance criteria, specification, vague request
+complex-task-decomposition: break down, decompose, subtasks, split work, too big
+execution-planning: plan, step-by-step plan, implementation plan, roadmap for task, checkpoints
+autonomous-task-execution: do it end to end, finish on your own, don't stop, complete the task fully
+task-progress-tracking: progress, status, todo list, track tasks, blocked items
+risk-management: risks, risk register, what could go wrong, mitigation
+change-impact-analysis: impact, what will break, affected, ripple effects, change consequences
+rollback-engineering: rollback, revert, undo deployment, restore, backout plan
+release-engineering: release, version, tag, changelog, release notes, publish
+ci-cd-engineering: CI, CD, GitHub Actions, pipeline, workflow, build automation, deploy automation
+devops-engineering: Docker, Terraform, Kubernetes, infrastructure as code, provisioning, containers
+observability-engineering: monitoring, logging, tracing, OpenTelemetry, metrics, alerts, Grafana
+incident-management: incident, outage, production down, on-call, war room
+project-completion-verification: is it done, finished, completion check, handover, sign-off
+startup-strategy: startup, founder, strategy, focus, early stage, what to build first
+market-research: market size, TAM, market research, industry, customers, trends
+competitor-analysis: competitors, competition, compare with rivals, alternatives
+product-market-fit: PMF, product-market fit, retention, do customers need it
+business-model-design: business model, how to make money, canvas, unit economics, marketplace
+monetization-strategy: monetize, revenue, freemium, paywall, ads, make money from app
+saas-business-model: SaaS, MRR, ARR, churn, subscription metrics, NRR
+pricing-strategy: pricing, price, how much to charge, tiers, plans, discount
+investor-pitch: pitch deck, investors, fundraising, VC, seed round
+financial-modeling: financial model, forecast, P&L, cash flow, runway, budget
+product-roadmap: roadmap, prioritize backlog, features plan, quarters
+customer-discovery: customer interviews, validate idea, talk to users, problem validation
+growth-marketing: growth, acquisition, funnel, conversion, experiments, signups
+go-to-market-strategy: GTM, launch, go to market, sales strategy, channels, ICP
+intellectual-property-research: patent, trademark, IP, prior art, license
+technical-content-writing: blog post, article, tutorial, explainer, how-to, technical writing
+arabic-professional-writing: Arabic, عربي, اكتب, خطاب, رسالة رسمية, تقرير, فصحى
+english-professional-writing: English writing, email, polish text, proofread, rewrite, business writing
+technical-translation: translate documentation, translate technical docs, localize app, localization, UI strings, glossary, Arabic to English docs, English to Arabic docs
+social-media-strategy: social media, content calendar, Instagram, LinkedIn, engagement
+x-content-writing: X, Twitter, tweet, thread
+youtube-strategy: YouTube channel, grow channel, subscribers, video ideas
+youtube-scriptwriting: video script, YouTube script, hook, voiceover script
+tiktok-marketing: TikTok, short videos, reels, vertical video
+children-content-design: kids, children, stories for children, educational content for kids
+digital-product-creation: ebook, templates, course, digital download, sell online
+pdf-engineering: PDF, generate PDF, extract from PDF, merge PDF, Arabic PDF
+presentation-design: slides, deck, presentation, PowerPoint, talk
+spreadsheet-engineering: Excel, spreadsheet, formulas, Google Sheets, pivot table, XLOOKUP
+brand-identity-design: brand, logo, identity, color palette, typography, branding
+anti-hallucination: accurate, don't make things up, no fabrication, hallucination, factual, verify facts
+evidence-first-execution: check first, evidence, look before acting, observe state, back with output
+instruction-compliance: follow instructions exactly, requirements, format rules, constraints
+scope-control: only do this, stay focused, don't touch anything else, minimal change, scope
+non-destructive-execution: don't lose data, safe delete, backup first, careful cleanup, irreversible
+self-critique: review your answer, double-check yourself, improve before sending
+adversarial-review: break it, find flaws, devil's advocate, attack the design, failure modes
+multi-agent-consensus: multiple opinions, consensus, vote, independent answers, disagreement
+tool-output-verification: check command output, verify tool results, did it succeed, exit code
+context-compression: summarize session, compress context, handoff notes, continue later
+token-efficiency: fewer tokens, efficient, save tokens, concise, cost
+long-horizon-planning: multi-session, long task, durable plan, progress log, many hours
+decision-analysis: decide, compare options, which should I choose, recommendation, trade-offs
+uncertainty-quantification: confidence, uncertainty, error bars, how sure, intervals
+capability-verification: can it do, does it support, check feature support, verify capability
+real-execution-enforcement: actually run, don't simulate, real results, no fake output
+architecture-integrity: respect architecture, layers, design rules, don't break structure
+continuous-improvement: retrospective, lessons learned, improve process, kaizen
+skill-evaluation: test skill, evaluate skill, skill triggers, skill quality
+skill-creator: create skill, new skill, SKILL.md, write a skill, package workflow as skill

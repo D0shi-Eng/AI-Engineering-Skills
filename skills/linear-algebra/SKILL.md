@@ -1,6 +1,6 @@
 ---
 name: linear-algebra
-description: "Solves and explains linear algebra: vectors, matrices, linear systems, eigenvalues, SVD, decompositions, projections, numerical stability and applications in ML and engineering. Use when solving linear algebra problems, proving properties, implementing matrix computations, or explaining concepts like SVD or eigenvectors."
+description: "Solves and explains linear algebra: vectors, matrices, linear systems, eigenvalues, SVD, decompositions, projections, numerical stability and applications in ML and engineering. Use when solving linear algebra problems, proving properties, implementing matrix computations, or explaining concepts like SVD or eigenvectors. Keywords: matrix, vectors, eigenvalues, SVD, linear system, determinant."
 ---
 
 # Linear Algebra

@@ -1,6 +1,6 @@
 ---
 name: concurrent-programming
-description: "Writes and debugs concurrent code: threads, async/await, locks, atomics, channels, actors, memory models, deadlocks, races and starvation. Use when implementing parallel or asynchronous logic, choosing a concurrency model, fixing race conditions, deadlocks or flaky timing-dependent tests, or reviewing thread safety."
+description: "Writes and debugs concurrent code: threads, async/await, locks, atomics, channels, actors, memory models, deadlocks, races and starvation. Use when implementing parallel or asynchronous logic, choosing a concurrency model, fixing race conditions, deadlocks or flaky timing-dependent tests, or reviewing thread safety. Keywords: threads, deadlock, race condition, async, locks, mutex, thread safety, parallel tasks, lost updates, atomic."
 ---
 
 # Concurrent Programming

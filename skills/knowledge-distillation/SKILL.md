@@ -1,6 +1,6 @@
 ---
 name: knowledge-distillation
-description: "Distills large teacher models into smaller students: logit/soft-label distillation, sequence-level distillation from generated data, feature distillation, temperature and loss weighting. Use when compressing a model, training a small model from a stronger one's outputs, or building synthetic training data from a teacher model."
+description: "Distills large teacher models into smaller students: logit/soft-label distillation, sequence-level distillation from generated data, feature distillation, temperature and loss weighting. Use when compressing a model, training a small model from a stronger one's outputs, or building synthetic training data from a teacher model. Keywords: distillation, teacher student, smaller model, compress model, imitate larger model."
 ---
 
 # Knowledge Distillation

@@ -1,6 +1,6 @@
 ---
 name: unit-testing
-description: "Writes effective unit tests: isolation, arrange-act-assert, test doubles, parametrization, edge cases, determinism and coverage that matters, in pytest, Jest/Vitest, xUnit, JUnit, cargo test and others. Use when adding unit tests, improving test quality, testing tricky logic, or fixing flaky or brittle tests."
+description: "Writes effective unit tests: isolation, arrange-act-assert, test doubles, parametrization, edge cases, determinism and coverage that matters, in pytest, Jest/Vitest, xUnit, JUnit, cargo test and others. Use when adding unit tests, improving test quality, testing tricky logic, or fixing flaky or brittle tests. Keywords: unit tests, test cases, mocks, pytest, Jest, xUnit, coverage, edge cases."
 ---
 
 # Unit Testing

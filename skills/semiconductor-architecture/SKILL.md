@@ -1,6 +1,6 @@
 ---
 name: semiconductor-architecture
-description: "Explains and analyzes semiconductor and processor architecture: CPU/GPU microarchitecture, pipelines, caches, memory hierarchy, interconnects, process nodes, accelerators and performance modeling. Use when comparing chip architectures, understanding how hardware features affect software performance, or analyzing accelerator designs."
+description: "Explains and analyzes semiconductor and processor architecture: CPU/GPU microarchitecture, pipelines, caches, memory hierarchy, interconnects, process nodes, accelerators and performance modeling. Use when comparing chip architectures, understanding how hardware features affect software performance, or analyzing accelerator designs. Keywords: chip architecture, microarchitecture, CPU design, GPU architecture, process node."
 ---
 
 # Semiconductor Architecture

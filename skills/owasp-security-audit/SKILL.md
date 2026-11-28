@@ -1,6 +1,6 @@
 ---
 name: owasp-security-audit
-description: "Audits web applications and APIs against OWASP Top 10, API Security Top 10 and ASVS: access control, injection, crypto failures, misconfiguration, SSRF and more, with evidence and remediation. Use when assessing an authorized web app or API for common vulnerability classes or preparing an OWASP-aligned security report."
+description: "Audits web applications and APIs against OWASP Top 10, API Security Top 10 and ASVS: access control, injection, crypto failures, misconfiguration, SSRF and more, with evidence and remediation. Use when assessing an authorized web app or API for common vulnerability classes or preparing an OWASP-aligned security report. Keywords: OWASP Top 10, web app audit, pentest, vulnerabilities, ASVS."
 ---
 
 # OWASP Security Audit

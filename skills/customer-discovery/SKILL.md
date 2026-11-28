@@ -1,6 +1,6 @@
 ---
 name: customer-discovery
-description: "Runs customer discovery: hypotheses, interview recruiting, non-leading interview scripts (Mom Test), synthesis, and evidence for problem validation. Use when validating a problem or idea with potential customers, planning interviews, or synthesizing interview findings."
+description: "Runs customer discovery: hypotheses, interview recruiting, non-leading interview scripts (Mom Test), synthesis, and evidence for problem validation. Use when validating a problem or idea with potential customers, planning interviews, or synthesizing interview findings. Keywords: customer interviews, validate idea, talk to users, problem validation."
 ---
 
 # Customer Discovery

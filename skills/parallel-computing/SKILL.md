@@ -1,6 +1,6 @@
 ---
 name: parallel-computing
-description: "Accelerates computation with parallelism: data and task parallelism, SIMD, multiprocessing, thread pools, OpenMP, MPI, GPU offload, and scaling analysis (Amdahl/Gustafson). Use when speeding up CPU-bound workloads, parallelizing loops or pipelines, distributing work across cores or nodes, or diagnosing poor parallel scaling."
+description: "Accelerates computation with parallelism: data and task parallelism, SIMD, multiprocessing, thread pools, OpenMP, MPI, GPU offload, and scaling analysis (Amdahl/Gustafson). Use when speeding up CPU-bound workloads, parallelizing loops or pipelines, distributing work across cores or nodes, or diagnosing poor parallel scaling. Keywords: multicore, cores, threads, OpenMP, MPI, multiprocessing, speedup, scaling, SIMD, parallelize."
 ---
 
 # Parallel Computing

@@ -1,6 +1,6 @@
 ---
 name: production-readiness-audit
-description: "Audits whether a system is ready for production: reliability, observability, security, performance, data protection, deployment, rollback, documentation and on-call readiness. Use when preparing a launch, reviewing a service before go-live, or creating a production readiness checklist."
+description: "Audits whether a system is ready for production: reliability, observability, security, performance, data protection, deployment, rollback, documentation and on-call readiness. Use when preparing a launch, reviewing a service before go-live, or creating a production readiness checklist. Keywords: production ready, go-live, launch checklist, readiness review."
 ---
 
 # Production Readiness Audit

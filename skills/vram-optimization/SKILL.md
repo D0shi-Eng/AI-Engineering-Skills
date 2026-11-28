@@ -1,6 +1,6 @@
 ---
 name: vram-optimization
-description: "Fits models and workloads into limited GPU memory: memory budgeting, quantization, offloading, gradient checkpointing, batch/context tuning, fragmentation control and monitoring with nvidia-smi. Use when hitting CUDA out-of-memory errors, running large models on a consumer GPU (e.g., 16 GB), or planning which model and settings fit the available VRAM."
+description: "Fits models and workloads into limited GPU memory: memory budgeting, quantization, offloading, gradient checkpointing, batch/context tuning, fragmentation control and monitoring with nvidia-smi. Use when hitting CUDA out-of-memory errors, running large models on a consumer GPU (e.g., 16 GB), or planning which model and settings fit the available VRAM. Keywords: VRAM, CUDA out of memory, fit model on GPU, 16GB, offload, memory budget."
 ---
 
 # VRAM Optimization

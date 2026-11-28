@@ -1,6 +1,6 @@
 ---
 name: control-theory
-description: "Designs and analyzes control systems: modeling, transfer functions and state space, stability, PID tuning, frequency response, observers, optimal and robust control, and simulation. Use when designing controllers, tuning PID loops, analyzing stability, or simulating dynamic systems."
+description: "Designs and analyzes control systems: modeling, transfer functions and state space, stability, PID tuning, frequency response, observers, optimal and robust control, and simulation. Use when designing controllers, tuning PID loops, analyzing stability, or simulating dynamic systems. Keywords: control system, PID, feedback, stability, controller tuning, transfer function."
 ---
 
 # Control Theory

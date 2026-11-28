@@ -1,6 +1,6 @@
 ---
 name: dpo-training
-description: "Aligns LLMs with Direct Preference Optimization and variants (IPO, KTO, ORPO, SimPO): preference pair preparation, beta selection, reference models and evaluation with TRL. Use when training on chosen/rejected preference data without a reward model, choosing between DPO variants, or diagnosing DPO runs that degrade quality."
+description: "Aligns LLMs with Direct Preference Optimization and variants (IPO, KTO, ORPO, SimPO): preference pair preparation, beta selection, reference models and evaluation with TRL. Use when training on chosen/rejected preference data without a reward model, choosing between DPO variants, or diagnosing DPO runs that degrade quality. Keywords: DPO, preference pairs, chosen rejected, ORPO, KTO, preference optimization."
 ---
 
 # DPO Training

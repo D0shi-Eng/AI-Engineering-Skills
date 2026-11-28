@@ -1,6 +1,6 @@
 ---
 name: model-pruning
-description: "Prunes neural networks to reduce size and compute: magnitude, structured (heads, channels, layers), SparseGPT/Wanda for LLMs, and fine-tuning to recover accuracy. Use when reducing model size or latency by removing weights or components, or evaluating whether pruning is worthwhile on target hardware."
+description: "Prunes neural networks to reduce size and compute: magnitude, structured (heads, channels, layers), SparseGPT/Wanda for LLMs, and fine-tuning to recover accuracy. Use when reducing model size or latency by removing weights or components, or evaluating whether pruning is worthwhile on target hardware. Keywords: prune, pruning, remove heads, smaller faster model, sparsify, layer removal."
 ---
 
 # Model Pruning

@@ -1,6 +1,6 @@
 ---
 name: agent-reward-systems
-description: "Designs rewards and scoring for agents: task success signals, process vs outcome rewards, rubric-based LLM judges, verifiable rewards and protection against reward hacking. Use when training or evaluating agents with rewards, building judges or rubrics, or diagnosing agents that game metrics."
+description: "Designs rewards and scoring for agents: task success signals, process vs outcome rewards, rubric-based LLM judges, verifiable rewards and protection against reward hacking. Use when training or evaluating agents with rewards, building judges or rubrics, or diagnosing agents that game metrics. Keywords: reward, rubric, LLM judge, scoring, reward hacking, gamed metrics."
 ---
 
 # Agent Reward Systems

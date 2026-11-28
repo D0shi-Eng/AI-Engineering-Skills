@@ -1,6 +1,6 @@
 ---
 name: youtube-strategy
-description: "Builds YouTube channel strategy: niche, audience, content formats, titles and thumbnails, SEO, retention analytics, publishing cadence and growth. Use when starting or growing a YouTube channel, planning video topics, or analyzing channel performance."
+description: "Builds YouTube channel strategy: niche, audience, content formats, titles and thumbnails, SEO, retention analytics, publishing cadence and growth. Use when starting or growing a YouTube channel, planning video topics, or analyzing channel performance. Keywords: YouTube channel, grow channel, subscribers, video ideas."
 ---
 
 # YouTube Strategy

@@ -1,6 +1,6 @@
 ---
 name: reasoning-architecture
-description: "Designs reasoning approaches for LLM systems: chain-of-thought, extended thinking, decomposition, tool-augmented reasoning, search (tree/beam), self-consistency, verifiers and process reward models. Use when a task needs multi-step reasoning, choosing between reasoning strategies, or improving accuracy on math, logic, planning or code tasks."
+description: "Designs reasoning approaches for LLM systems: chain-of-thought, extended thinking, decomposition, tool-augmented reasoning, search (tree/beam), self-consistency, verifiers and process reward models. Use when a task needs multi-step reasoning, choosing between reasoning strategies, or improving accuracy on math, logic, planning or code tasks. Keywords: reasoning, chain of thought, step by step, math accuracy, self-consistency, extended thinking, verifier."
 ---
 
 # Reasoning Architecture

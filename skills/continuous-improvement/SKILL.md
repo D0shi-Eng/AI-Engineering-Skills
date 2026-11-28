@@ -1,6 +1,6 @@
 ---
 name: continuous-improvement
-description: "Improves processes and work quality continuously: retrospectives, metrics, root causes of recurring problems, small experiments, standardizing what works and capturing lessons. Use after completing tasks or incidents, when recurring issues appear, or when improving workflows."
+description: "Improves processes and work quality continuously: retrospectives, metrics, root causes of recurring problems, small experiments, standardizing what works and capturing lessons. Use after completing tasks or incidents, when recurring issues appear, or when improving workflows. Keywords: retrospective, lessons learned, improve process, kaizen."
 ---
 
 # Continuous Improvement

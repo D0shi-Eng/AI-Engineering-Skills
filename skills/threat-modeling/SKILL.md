@@ -1,6 +1,6 @@
 ---
 name: threat-modeling
-description: "Performs threat modeling with STRIDE, attack trees, data flow diagrams, trust boundaries and risk rating, producing prioritized mitigations. Use when designing a new system or feature, assessing security risks of an architecture, or before a security review."
+description: "Performs threat modeling with STRIDE, attack trees, data flow diagrams, trust boundaries and risk rating, producing prioritized mitigations. Use when designing a new system or feature, assessing security risks of an architecture, or before a security review. Keywords: threat model, STRIDE, attack surface, risks, trust boundaries."
 ---
 
 # Threat Modeling

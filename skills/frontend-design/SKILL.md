@@ -1,6 +1,6 @@
 ---
 name: frontend-design
-description: "Creates distinctive, polished frontend visual design: layout, typography, color systems, spacing, visual hierarchy, responsive design, dark mode and avoiding generic templated looks. Use when building web pages or app UIs that must look professional, restyling an interface, or creating landing pages and dashboards."
+description: "Creates distinctive, polished frontend visual design: layout, typography, color systems, spacing, visual hierarchy, responsive design, dark mode and avoiding generic templated looks. Use when building web pages or app UIs that must look professional, restyling an interface, or creating landing pages and dashboards. Keywords: UI design, beautiful page, landing page, styling, CSS, look professional, layout."
 ---
 
 # Frontend Design

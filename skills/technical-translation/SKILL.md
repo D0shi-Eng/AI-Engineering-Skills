@@ -1,6 +1,6 @@
 ---
 name: technical-translation
-description: "Translates technical content between Arabic and English (and other languages): terminology management, glossaries, preserving meaning, code and formatting, localization and review. Use when translating documentation, UI strings, technical articles or specifications, or localizing software."
+description: "Translates technical content between Arabic and English (and other languages): terminology management, glossaries, preserving meaning, code and formatting, localization and review. Use when translating documentation, UI strings, technical articles or specifications, or localizing software. Not for translating a casual word or phrase. Keywords: translate documentation, translate technical docs, localize app, localization, UI strings, glossary, Arabic to English docs, English to Arabic docs."
 ---
 
 # Technical Translation

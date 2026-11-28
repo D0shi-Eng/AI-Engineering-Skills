@@ -1,6 +1,6 @@
 ---
 name: architecture-review
-description: "Reviews system architecture against quality attributes: structure, dependencies, coupling, scalability, reliability, security, operability and alignment with documented decisions. Use when assessing an existing system's design, preparing for scaling or a major change, or auditing architectural drift."
+description: "Reviews system architecture against quality attributes: structure, dependencies, coupling, scalability, reliability, security, operability and alignment with documented decisions. Use when assessing an existing system's design, preparing for scaling or a major change, or auditing architectural drift. Keywords: architecture assessment, can it scale, design review, evaluate architecture."
 ---
 
 # Architecture Review

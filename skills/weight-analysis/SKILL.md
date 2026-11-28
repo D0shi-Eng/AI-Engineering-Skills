@@ -1,6 +1,6 @@
 ---
 name: weight-analysis
-description: "Analyzes model weights: distributions, norms, spectral properties (singular values, effective rank), outliers, differences between checkpoints, and merge/fine-tune deltas. Use when inspecting checkpoints, comparing a fine-tuned model to its base, diagnosing training issues, preparing quantization, or auditing model files."
+description: "Analyzes model weights: distributions, norms, spectral properties (singular values, effective rank), outliers, differences between checkpoints, and merge/fine-tune deltas. Use when inspecting checkpoints, comparing a fine-tuned model to its base, diagnosing training issues, preparing quantization, or auditing model files. Keywords: weights, checkpoint inspection, tensor norms, NaN weights, compare checkpoints, SVD, model file."
 ---
 
 # Weight Analysis

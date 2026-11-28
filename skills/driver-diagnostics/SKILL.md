@@ -1,6 +1,6 @@
 ---
 name: driver-diagnostics
-description: "Diagnoses driver problems on Windows and Linux: driver versions, device manager and dmesg errors, crash dumps from drivers, rollback, clean installs and compatibility checks. Use when devices malfunction, a driver update causes crashes or blue screens, or checking driver compatibility for GPUs and peripherals."
+description: "Diagnoses driver problems on Windows and Linux: driver versions, device manager and dmesg errors, crash dumps from drivers, rollback, clean installs and compatibility checks. Use when devices malfunction, a driver update causes crashes or blue screens, or checking driver compatibility for GPUs and peripherals. Keywords: driver, blue screen after update, device not working, rollback driver."
 ---
 
 # Driver Diagnostics

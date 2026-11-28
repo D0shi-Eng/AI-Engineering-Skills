@@ -1,6 +1,6 @@
 ---
 name: ffmpeg-engineering
-description: "Uses FFmpeg and ffprobe expertly: probing, transcoding, filters (scale, crop, overlay, fps), codecs and rates (CRF, bitrate), hardware encoding (NVENC), audio, subtitles, concatenation and streaming. Use when converting, editing, compressing or analyzing media files with FFmpeg, or writing FFmpeg commands and scripts."
+description: "Uses FFmpeg and ffprobe expertly: probing, transcoding, filters (scale, crop, overlay, fps), codecs and rates (CRF, bitrate), hardware encoding (NVENC), audio, subtitles, concatenation and streaming. Use when converting, editing, compressing or analyzing media files with FFmpeg, or writing FFmpeg commands and scripts. Keywords: ffmpeg, convert video, compress video, extract audio, subtitles, ffprobe."
 ---
 
 # FFmpeg Engineering

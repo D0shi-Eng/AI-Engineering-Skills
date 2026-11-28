@@ -1,6 +1,6 @@
 ---
 name: legacy-code-modernization
-description: "Modernizes legacy systems safely: characterization tests, seams, incremental refactoring, strangler fig migration, framework and language upgrades. Use when working with old, untested or poorly understood code, upgrading an outdated framework or runtime, migrating a legacy system to a new stack, or reducing risk before changing fragile code."
+description: "Modernizes legacy systems safely: characterization tests, seams, incremental refactoring, strangler fig migration, framework and language upgrades. Use when working with old, untested or poorly understood code, upgrading an outdated framework or runtime, migrating a legacy system to a new stack, or reducing risk before changing fragile code. Keywords: legacy, old codebase, inherited, migrate, rewrite, outdated framework, upgrade runtime, no tests, strangler."
 ---
 
 # Legacy Code Modernization

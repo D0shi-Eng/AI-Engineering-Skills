@@ -1,6 +1,6 @@
 ---
 name: sql-engineering
-description: "Writes correct, fast SQL: joins, window functions, CTEs, aggregation, set logic, NULL semantics, query plans, indexing and dialect differences (PostgreSQL, MySQL, SQL Server, SQLite, BigQuery, Snowflake). Use when writing or optimizing queries, translating between SQL dialects, debugging wrong results, or building reports and analytics queries."
+description: "Writes correct, fast SQL: joins, window functions, CTEs, aggregation, set logic, NULL semantics, query plans, indexing and dialect differences (PostgreSQL, MySQL, SQL Server, SQLite, BigQuery, Snowflake). Use when writing or optimizing queries, translating between SQL dialects, debugging wrong results, or building reports and analytics queries. Keywords: SQL, query, join, window function, GROUP BY, CTE, rank, running total, report query, aggregate."
 ---
 
 # SQL Engineering

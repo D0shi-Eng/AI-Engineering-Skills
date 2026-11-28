@@ -1,6 +1,6 @@
 ---
 name: agent-recovery
-description: "Makes agents recover from failures: error classification, retries, fallback tools or models, rollback of partial work, loop detection and graceful degradation. Use when agents get stuck, loop, fail on tool errors, or leave partial changes, or when designing robust error handling for agents."
+description: "Makes agents recover from failures: error classification, retries, fallback tools or models, rollback of partial work, loop detection and graceful degradation. Use when agents get stuck, loop, fail on tool errors, or leave partial changes, or when designing robust error handling for agents. Keywords: stuck agent, loops, repeating failures, fallback, retry, recover from errors."
 ---
 
 # Agent Recovery

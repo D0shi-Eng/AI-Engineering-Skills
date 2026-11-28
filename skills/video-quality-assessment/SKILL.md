@@ -1,6 +1,6 @@
 ---
 name: video-quality-assessment
-description: "Assesses video quality objectively and subjectively: VMAF, PSNR, SSIM, artifact detection, encoding comparisons, temporal checks and viewing reviews. Use when comparing encodes, evaluating generated video quality, or setting quality thresholds for pipelines."
+description: "Assesses video quality objectively and subjectively: VMAF, PSNR, SSIM, artifact detection, encoding comparisons, temporal checks and viewing reviews. Use when comparing encodes, evaluating generated video quality, or setting quality thresholds for pipelines. Keywords: video quality, VMAF, SSIM, PSNR, compare encodes, artifacts."
 ---
 
 # Video Quality Assessment

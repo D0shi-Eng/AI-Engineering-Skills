@@ -1,6 +1,6 @@
 ---
 name: optimization-theory
-description: "Formulates and solves optimization problems: linear, convex, integer, nonlinear and stochastic optimization, duality, gradient methods, solvers (CVXPY, OR-Tools, Gurobi, SciPy) and convergence analysis. Use when formulating decisions as optimization, choosing solvers or algorithms, or analyzing optimization methods."
+description: "Formulates and solves optimization problems: linear, convex, integer, nonlinear and stochastic optimization, duality, gradient methods, solvers (CVXPY, OR-Tools, Gurobi, SciPy) and convergence analysis. Use when formulating decisions as optimization, choosing solvers or algorithms, or analyzing optimization methods. Keywords: optimization, minimize, maximize, linear programming, convex, solver, constraints."
 ---
 
 # Optimization Theory

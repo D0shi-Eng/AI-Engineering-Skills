@@ -1,6 +1,6 @@
 ---
 name: character-animation
-description: "Animates characters: rigging, keyframe animation, motion capture cleanup, animation principles, lip sync, and AI-assisted animation in Blender, Maya, Spine or game engines. Use when animating characters, rigging models, cleaning mocap data, or creating lip sync."
+description: "Animates characters: rigging, keyframe animation, motion capture cleanup, animation principles, lip sync, and AI-assisted animation in Blender, Maya, Spine or game engines. Use when animating characters, rigging models, cleaning mocap data, or creating lip sync. Keywords: rigging, character animation, mocap, lip sync, Blender animation."
 ---
 
 # Character Animation

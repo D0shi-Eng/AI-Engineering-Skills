@@ -1,6 +1,6 @@
 ---
 name: kotlin-engineering
-description: "Writes idiomatic Kotlin for JVM, Android and multiplatform: null safety, data and sealed classes, coroutines and Flow, extension functions, Gradle Kotlin DSL. Use when writing or reviewing Kotlin, building Android or Ktor apps, using coroutines, or sharing code with Kotlin Multiplatform."
+description: "Writes idiomatic Kotlin for JVM, Android and multiplatform: null safety, data and sealed classes, coroutines and Flow, extension functions, Gradle Kotlin DSL. Use when writing or reviewing Kotlin, building Android or Ktor apps, using coroutines, or sharing code with Kotlin Multiplatform. Keywords: Kotlin, Android, coroutines, Flow, Jetpack, Ktor, Gradle Kotlin DSL, multiplatform."
 ---
 
 # Kotlin Engineering

@@ -1,6 +1,6 @@
 ---
 name: authorization-engineering
-description: "Implements authorization: RBAC, ABAC, ReBAC, policy engines (OPA, Cedar, OpenFGA), object-level checks, multi-tenancy isolation and permission testing. Use when designing who can do what, fixing broken access control or IDOR bugs, or adding roles and permissions to an app."
+description: "Implements authorization: RBAC, ABAC, ReBAC, policy engines (OPA, Cedar, OpenFGA), object-level checks, multi-tenancy isolation and permission testing. Use when designing who can do what, fixing broken access control or IDOR bugs, or adding roles and permissions to an app. Keywords: access control, permissions, roles, RBAC, IDOR, tenants, who can access."
 ---
 
 # Authorization Engineering

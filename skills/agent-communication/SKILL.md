@@ -1,6 +1,6 @@
 ---
 name: agent-communication
-description: "Designs communication between agents and with humans: message schemas, protocols (A2A, MCP), handoffs, status updates, escalation and concise reporting. Use when agents exchange messages, defining handoff formats, or improving how agents report progress and results to users."
+description: "Designs communication between agents and with humans: message schemas, protocols (A2A, MCP), handoffs, status updates, escalation and concise reporting. Use when agents exchange messages, defining handoff formats, or improving how agents report progress and results to users. Keywords: handoff format, agent messages, protocol, A2A, status reports, inter-agent."
 ---
 
 # Agent Communication

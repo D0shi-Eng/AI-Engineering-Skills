@@ -1,6 +1,6 @@
 ---
 name: catastrophic-forgetting-prevention
-description: "Prevents and measures catastrophic forgetting when fine-tuning or updating models: replay/data mixing, regularization, low-rank adapters, learning-rate control and capability regression suites. Use when fine-tuning degrades general abilities, planning updates to a deployed model, or protecting existing skills while adding new ones."
+description: "Prevents and measures catastrophic forgetting when fine-tuning or updating models: replay/data mixing, regularization, low-rank adapters, learning-rate control and capability regression suites. Use when fine-tuning degrades general abilities, planning updates to a deployed model, or protecting existing skills while adding new ones. Keywords: forgetting, forgot, lost abilities after fine-tuning, regression after training, preserve capabilities."
 ---
 
 # Catastrophic Forgetting Prevention

@@ -1,6 +1,6 @@
 ---
 name: risk-management
-description: "Identifies, assesses and mitigates project and technical risks: risk registers, likelihood and impact, mitigations, contingencies, owners and monitoring. Use when planning projects, before risky changes, or when assessing what could go wrong."
+description: "Identifies, assesses and mitigates project and technical risks: risk registers, likelihood and impact, mitigations, contingencies, owners and monitoring. Use when planning projects, before risky changes, or when assessing what could go wrong. Keywords: risks, risk register, what could go wrong, mitigation."
 ---
 
 # Risk Management

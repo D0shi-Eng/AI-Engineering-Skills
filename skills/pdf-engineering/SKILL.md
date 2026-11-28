@@ -1,6 +1,6 @@
 ---
 name: pdf-engineering
-description: "Creates and processes PDFs: generation from HTML/Markdown/LaTeX, Arabic and RTL text with correct font shaping, forms, merging and splitting, extraction, OCR, accessibility tags and compression. Use when generating PDFs, extracting text or tables from PDFs, fixing Arabic rendering in PDFs, or manipulating PDF files."
+description: "Creates and processes PDFs: generation from HTML/Markdown/LaTeX, Arabic and RTL text with correct font shaping, forms, merging and splitting, extraction, OCR, accessibility tags and compression. Use when generating PDFs, extracting text or tables from PDFs, fixing Arabic rendering in PDFs, or manipulating PDF files. Keywords: PDF, generate PDF, extract from PDF, merge PDF, Arabic PDF."
 ---
 
 # PDF Engineering

@@ -1,6 +1,6 @@
 ---
 name: real-time-dashboard
-description: "Builds real-time dashboards: streaming data via WebSocket/SSE, efficient rendering of charts and tables, aggregation, throttling, alerts and resilience to disconnections. Use when building live monitoring or analytics dashboards, displaying streaming metrics, or optimizing dashboard performance."
+description: "Builds real-time dashboards: streaming data via WebSocket/SSE, efficient rendering of charts and tables, aggregation, throttling, alerts and resilience to disconnections. Use when building live monitoring or analytics dashboards, displaying streaming metrics, or optimizing dashboard performance. Keywords: dashboard, live data, WebSocket, streaming metrics, monitoring UI."
 ---
 
 # Real-Time Dashboard

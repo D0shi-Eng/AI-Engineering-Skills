@@ -1,6 +1,6 @@
 ---
 name: intellectual-property-research
-description: "Researches intellectual property: patent and prior-art searches (Google Patents, Espacenet), trademark searches, freedom-to-operate signals, open-source license compliance and IP strategy notes. Use when checking if an idea is patented, searching trademarks for a brand name, reviewing open-source licenses, or preparing IP questions for a lawyer."
+description: "Researches intellectual property: patent and prior-art searches (Google Patents, Espacenet), trademark searches, freedom-to-operate signals, open-source license compliance and IP strategy notes. Use when checking if an idea is patented, searching trademarks for a brand name, reviewing open-source licenses, or preparing IP questions for a lawyer. Keywords: patent, trademark, IP, prior art, license."
 ---
 
 # Intellectual Property Research

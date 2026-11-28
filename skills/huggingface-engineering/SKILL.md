@@ -1,6 +1,6 @@
 ---
 name: huggingface-engineering
-description: "Works with the Hugging Face ecosystem: transformers, datasets, tokenizers, PEFT, TRL, accelerate, Hub model cards, safetensors and version-pinned pipelines. Use when loading, fine-tuning, evaluating or publishing models and datasets with Hugging Face libraries, or fixing version and loading errors."
+description: "Works with the Hugging Face ecosystem: transformers, datasets, tokenizers, PEFT, TRL, accelerate, Hub model cards, safetensors and version-pinned pipelines. Use when loading, fine-tuning, evaluating or publishing models and datasets with Hugging Face libraries, or fixing version and loading errors. Keywords: Hugging Face, transformers, datasets, Hub, model card, from_pretrained, PEFT, TRL."
 ---
 
 # Hugging Face Engineering

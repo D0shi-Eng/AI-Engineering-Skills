@@ -1,6 +1,6 @@
 ---
 name: video-rendering-optimization
-description: "Speeds up video rendering and encoding: hardware encoders, proxy workflows, caching, parallel rendering, codec and preset choices, and bottleneck analysis within resource limits. Use when renders are slow, choosing encoding settings for speed vs quality, or optimizing render pipelines."
+description: "Speeds up video rendering and encoding: hardware encoders, proxy workflows, caching, parallel rendering, codec and preset choices, and bottleneck analysis within resource limits. Use when renders are slow, choosing encoding settings for speed vs quality, or optimizing render pipelines. Keywords: render speed, slow render, NVENC, proxies, encoding speed."
 ---
 
 # Video Rendering Optimization

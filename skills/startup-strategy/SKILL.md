@@ -1,6 +1,6 @@
 ---
 name: startup-strategy
-description: "Develops startup strategy: problem and customer selection, value proposition, positioning, focus, milestones, resource allocation and strategic choices for early-stage companies. Use when shaping a startup's direction, choosing what to build first, prioritizing markets, or preparing a strategy memo."
+description: "Develops startup strategy: problem and customer selection, value proposition, positioning, focus, milestones, resource allocation and strategic choices for early-stage companies. Use when shaping a startup's direction, choosing what to build first, prioritizing markets, or preparing a strategy memo. Keywords: startup, founder, strategy, focus, early stage, what to build first."
 ---
 
 # Startup Strategy

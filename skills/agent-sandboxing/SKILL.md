@@ -1,6 +1,6 @@
 ---
 name: agent-sandboxing
-description: "Isolates agent execution: containers, VMs, restricted filesystems, network egress control, credential isolation, resource limits and safe artifact export. Use when agents run code or commands, executing untrusted tool outputs, or designing a secure environment for autonomous agents."
+description: "Isolates agent execution: containers, VMs, restricted filesystems, network egress control, credential isolation, resource limits and safe artifact export. Use when agents run code or commands, executing untrusted tool outputs, or designing a secure environment for autonomous agents. Keywords: sandbox, isolation, container, untrusted code, no network, restrict agent."
 ---
 
 # Agent Sandboxing

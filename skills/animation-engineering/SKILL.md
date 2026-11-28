@@ -1,6 +1,6 @@
 ---
 name: animation-engineering
-description: "Implements UI and motion animations: CSS transitions and keyframes, Web Animations API, Framer Motion, GSAP, Lottie, performance (compositor-only properties) and reduced-motion support. Use when adding animations or transitions to interfaces, fixing janky animations, or designing motion systems."
+description: "Implements UI and motion animations: CSS transitions and keyframes, Web Animations API, Framer Motion, GSAP, Lottie, performance (compositor-only properties) and reduced-motion support. Use when adding animations or transitions to interfaces, fixing janky animations, or designing motion systems. Keywords: animation, transitions, motion, smooth, janky, Framer Motion, CSS animation."
 ---
 
 # Animation Engineering

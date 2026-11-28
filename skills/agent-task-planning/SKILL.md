@@ -1,6 +1,6 @@
 ---
 name: agent-task-planning
-description: "Plans agent tasks: goal decomposition into verifiable steps, dependency ordering, plan representation, re-planning on new information and progress tracking. Use when an agent must tackle a multi-step task, building planning into an agent, or making plans that adapt when steps fail."
+description: "Plans agent tasks: goal decomposition into verifiable steps, dependency ordering, plan representation, re-planning on new information and progress tracking. Use when an agent must tackle a multi-step task, building planning into an agent, or making plans that adapt when steps fail. Keywords: agent planning, decompose goal, re-plan, plan steps, agent jumps in without plan."
 ---
 
 # Agent Task Planning

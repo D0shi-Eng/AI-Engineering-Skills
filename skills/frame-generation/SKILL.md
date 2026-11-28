@@ -1,6 +1,6 @@
 ---
 name: frame-generation
-description: "Generates video frames with AI or procedural methods: keyframe generation, image-to-image sequences, controlled motion, conditioning on poses or depth, and frame-level consistency. Use when creating frame sequences for animation or video, generating keyframes, or producing frames from structured inputs."
+description: "Generates video frames with AI or procedural methods: keyframe generation, image-to-image sequences, controlled motion, conditioning on poses or depth, and frame-level consistency. Use when creating frame sequences for animation or video, generating keyframes, or producing frames from structured inputs. Keywords: keyframes, frame sequence, generate frames, poses."
 ---
 
 # Frame Generation

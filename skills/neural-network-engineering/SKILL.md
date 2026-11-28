@@ -1,6 +1,6 @@
 ---
 name: neural-network-engineering
-description: "Designs, trains and debugs neural networks: architectures (MLP, CNN, RNN, transformer), initialization, normalization, optimizers, regularization, loss design and training diagnostics. Use when building a neural model, a network fails to train or overfits, or choosing layers, losses and hyperparameters."
+description: "Designs, trains and debugs neural networks: architectures (MLP, CNN, RNN, transformer), initialization, normalization, optimizers, regularization, loss design and training diagnostics. Use when building a neural model, a network fails to train or overfits, or choosing layers, losses and hyperparameters. Keywords: neural network, deep learning, CNN, RNN, MLP, training won't converge, loss not decreasing, overfitting."
 ---
 
 # Neural Network Engineering

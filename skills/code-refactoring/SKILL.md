@@ -1,6 +1,6 @@
 ---
 name: code-refactoring
-description: "Performs behavior-preserving refactorings: extract/inline function, rename, move, replace conditional with polymorphism, introduce parameter object, split module. Use when the user asks to refactor, restructure, simplify or reorganize code without changing what it does, or to prepare code for a new feature."
+description: "Performs behavior-preserving refactorings: extract/inline function, rename, move, replace conditional with polymorphism, introduce parameter object, split module. Use when the user asks to refactor, restructure, simplify or reorganize code without changing what it does, or to prepare code for a new feature. Keywords: refactor, restructure, extract method, rename, reorganize, move code, split class, without changing behavior."
 ---
 
 # Code Refactoring

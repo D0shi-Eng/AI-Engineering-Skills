@@ -1,6 +1,6 @@
 ---
 name: neural-routing
-description: "Designs learned routing in neural networks and model systems: token routing, gating networks, early exit, conditional computation and query-to-model routing. Use when deciding which component processes which input, building gating or early-exit mechanisms, or balancing quality versus compute dynamically."
+description: "Designs learned routing in neural networks and model systems: token routing, gating networks, early exit, conditional computation and query-to-model routing. Use when deciding which component processes which input, building gating or early-exit mechanisms, or balancing quality versus compute dynamically. Keywords: gating, early exit, conditional computation, skip layers, dynamic compute, route inputs."
 ---
 
 # Neural Routing

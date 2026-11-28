@@ -1,6 +1,6 @@
 ---
 name: video-compositing
-description: "Composites video: layering, alpha and keying (chroma key), masks, blending modes, color matching, tracking, and compositing in FFmpeg, After Effects, DaVinci Resolve/Fusion or Nuke. Use when combining video layers, keying green screen, adding overlays, or matching elements into a scene."
+description: "Composites video: layering, alpha and keying (chroma key), masks, blending modes, color matching, tracking, and compositing in FFmpeg, After Effects, DaVinci Resolve/Fusion or Nuke. Use when combining video layers, keying green screen, adding overlays, or matching elements into a scene. Keywords: compositing, green screen, chroma key, overlay, layers, lower third."
 ---
 
 # Video Compositing

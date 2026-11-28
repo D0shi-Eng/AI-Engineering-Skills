@@ -1,6 +1,6 @@
 ---
 name: distributed-systems
-description: "Designs and debugs distributed systems: consistency models, replication, consensus, partitioning, clocks, idempotency, retries and partial failure. Use when building systems spanning multiple nodes or services, choosing a consistency model, debugging race conditions, duplicates or split-brain, or reasoning about CAP/PACELC trade-offs."
+description: "Designs and debugs distributed systems: consistency models, replication, consensus, partitioning, clocks, idempotency, retries and partial failure. Use when building systems spanning multiple nodes or services, choosing a consistency model, debugging race conditions, duplicates or split-brain, or reasoning about CAP/PACELC trade-offs. Keywords: consensus, replication, partition, split brain, leader election, eventual consistency, CAP, idempotency, duplicates, nodes, cluster."
 ---
 
 # Distributed Systems

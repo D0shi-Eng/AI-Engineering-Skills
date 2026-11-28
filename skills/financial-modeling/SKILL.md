@@ -1,6 +1,6 @@
 ---
 name: financial-modeling
-description: "Builds financial models: revenue builds, cost structure, P&L, cash flow, burn and runway, scenarios and sensitivities in spreadsheets with clear assumptions. Use when forecasting finances, planning a budget or fundraising, or analyzing scenarios for a business."
+description: "Builds financial models: revenue builds, cost structure, P&L, cash flow, burn and runway, scenarios and sensitivities in spreadsheets with clear assumptions. Use when forecasting finances, planning a budget or fundraising, or analyzing scenarios for a business. Keywords: financial model, forecast, P&L, cash flow, runway, budget."
 ---
 
 # Financial Modeling

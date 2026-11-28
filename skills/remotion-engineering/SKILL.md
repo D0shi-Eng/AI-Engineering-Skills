@@ -1,6 +1,6 @@
 ---
 name: remotion-engineering
-description: "Builds programmatic videos with Remotion: React compositions, sequences, timing with frames, audio, assets, rendering (local and Lambda) and performance. Use when creating videos with code in Remotion, automating templated video production, or debugging Remotion renders."
+description: "Builds programmatic videos with Remotion: React compositions, sequences, timing with frames, audio, assets, rendering (local and Lambda) and performance. Use when creating videos with code in Remotion, automating templated video production, or debugging Remotion renders. Keywords: Remotion, video with React, programmatic video."
 ---
 
 # Remotion Engineering

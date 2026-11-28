@@ -1,6 +1,6 @@
 ---
 name: event-driven-architecture
-description: "Designs event-driven systems: event types, brokers (Kafka, RabbitMQ, NATS, cloud queues), pub/sub, event sourcing, CQRS, sagas, outbox and schema evolution. Use when decoupling services through events, building asynchronous workflows, choosing a message broker, or fixing lost, duplicated or out-of-order messages."
+description: "Designs event-driven systems: event types, brokers (Kafka, RabbitMQ, NATS, cloud queues), pub/sub, event sourcing, CQRS, sagas, outbox and schema evolution. Use when decoupling services through events, building asynchronous workflows, choosing a message broker, or fixing lost, duplicated or out-of-order messages. Keywords: Kafka, RabbitMQ, events, queue, pub/sub, outbox, saga, CQRS, event sourcing, messages lost, async."
 ---
 
 # Event-Driven Architecture

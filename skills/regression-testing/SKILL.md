@@ -1,6 +1,6 @@
 ---
 name: regression-testing
-description: "Prevents regressions: regression suites, golden/snapshot tests, test selection by impact, baselines for performance and quality, and bisecting regressions. Use when changes might break existing behavior, building a regression suite, investigating something that used to work, or comparing behavior before and after a change."
+description: "Prevents regressions: regression suites, golden/snapshot tests, test selection by impact, baselines for performance and quality, and bisecting regressions. Use when changes might break existing behavior, building a regression suite, investigating something that used to work, or comparing behavior before and after a change. Keywords: regression, used to work, broke, compare versions, snapshot, git bisect, golden."
 ---
 
 # Regression Testing

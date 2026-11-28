@@ -1,6 +1,6 @@
 ---
 name: product-usability-audit
-description: "Audits product usability: heuristic evaluation, task walkthroughs, consistency, clarity, error handling, accessibility and onboarding, with prioritized, evidence-backed findings. Use when assessing an app's user experience, before launch, or when users report confusion."
+description: "Audits product usability: heuristic evaluation, task walkthroughs, consistency, clarity, error handling, accessibility and onboarding, with prioritized, evidence-backed findings. Use when assessing an app's user experience, before launch, or when users report confusion. Keywords: usability review, UX audit, confusing app, user testing."
 ---
 
 # Product Usability Audit

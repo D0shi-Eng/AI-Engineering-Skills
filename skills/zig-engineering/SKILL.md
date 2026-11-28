@@ -1,6 +1,6 @@
 ---
 name: zig-engineering
-description: "Writes Zig code: explicit allocators, error unions, comptime, slices and optionals, C interop and the build system (build.zig). Use when writing or reviewing Zig, using Zig as a C/C++ cross-compiler, interfacing Zig with C libraries, or managing memory explicitly in Zig."
+description: "Writes Zig code: explicit allocators, error unions, comptime, slices and optionals, C interop and the build system (build.zig). Use when writing or reviewing Zig, using Zig as a C/C++ cross-compiler, interfacing Zig with C libraries, or managing memory explicitly in Zig. Keywords: Zig, zig build, allocator, comptime, cross-compile, errdefer, C interop."
 ---
 
 # Zig Engineering

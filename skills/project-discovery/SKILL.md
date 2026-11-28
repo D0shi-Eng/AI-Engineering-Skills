@@ -1,6 +1,6 @@
 ---
 name: project-discovery
-description: "Discovers an unfamiliar project quickly and safely: reads docs, structure, build and run commands, key modules, conventions, current state and open issues before any change. Use when starting work on a new or unfamiliar codebase, resuming an old project, or onboarding to a repository."
+description: "Discovers an unfamiliar project quickly and safely: reads docs, structure, build and run commands, key modules, conventions, current state and open issues before any change. Use when starting work on a new or unfamiliar codebase, resuming an old project, or onboarding to a repository. Keywords: new repo, unfamiliar codebase, onboarding, how is this project structured, how to run it."
 ---
 
 # Project Discovery

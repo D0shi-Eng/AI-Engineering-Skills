@@ -1,6 +1,6 @@
 ---
 name: java-engineering
-description: "Writes modern Java (17/21+): records, sealed types, streams, virtual threads, Maven/Gradle builds, Spring Boot, JUnit 5, and JVM tuning and profiling. Use when writing or reviewing Java code, building Spring services, upgrading Java versions, or diagnosing JVM memory and performance issues."
+description: "Writes modern Java (17/21+): records, sealed types, streams, virtual threads, Maven/Gradle builds, Spring Boot, JUnit 5, and JVM tuning and profiling. Use when writing or reviewing Java code, building Spring services, upgrading Java versions, or diagnosing JVM memory and performance issues. Keywords: Java, Spring Boot, Maven, Gradle, JVM, JDK, virtual threads, JUnit, garbage collection."
 ---
 
 # Java Engineering

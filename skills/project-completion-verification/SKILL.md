@@ -1,6 +1,6 @@
 ---
 name: project-completion-verification
-description: "Verifies that a project or task is genuinely complete: requirements traceability, tests, builds, documentation, deployment and evidence-backed sign-off. Use when declaring a project or feature done, before handoff, or when auditing claimed completion."
+description: "Verifies that a project or task is genuinely complete: requirements traceability, tests, builds, documentation, deployment and evidence-backed sign-off. Use when declaring a project or feature done, before handoff, or when auditing claimed completion. Keywords: is it done, finished, completion check, handover, sign-off."
 ---
 
 # Project Completion Verification

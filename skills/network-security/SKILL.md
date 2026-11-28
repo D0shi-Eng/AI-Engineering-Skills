@@ -1,6 +1,6 @@
 ---
 name: network-security
-description: "Secures networks and network services: segmentation, firewalls, TLS configuration, VPNs, DNS, exposed ports, intrusion detection and secure remote access. Use when hardening servers or home labs, reviewing firewall rules, checking exposed services, or configuring TLS on authorized systems."
+description: "Secures networks and network services: segmentation, firewalls, TLS configuration, VPNs, DNS, exposed ports, intrusion detection and secure remote access. Use when hardening servers or home labs, reviewing firewall rules, checking exposed services, or configuring TLS on authorized systems. Keywords: firewall, ports, TLS, VPN, network hardening, home lab, exposed services."
 ---
 
 # Network Security

@@ -1,6 +1,6 @@
 ---
 name: model-router-engineering
-description: "Builds routers that send requests to the right model: task classification, difficulty estimation, cost/latency/quality trade-offs, fallbacks and local-vs-cloud routing. Use when serving multiple models, cutting cost by routing easy queries to smaller or local models, or adding failover between providers."
+description: "Builds routers that send requests to the right model: task classification, difficulty estimation, cost/latency/quality trade-offs, fallbacks and local-vs-cloud routing. Use when serving multiple models, cutting cost by routing easy queries to smaller or local models, or adding failover between providers. Keywords: route to model, model routing, cheaper model, local vs cloud, fallback provider, cut costs."
 ---
 
 # Model Router Engineering

@@ -1,6 +1,6 @@
 ---
 name: systematic-debugging
-description: "Debugs systematically: reproduce, observe, form hypotheses, test them one at a time, bisect, find the root cause and verify the fix with a regression test. Use when encountering a bug, crash, failing test, flaky behavior or any unexpected result, before proposing a fix."
+description: "Debugs systematically: reproduce, observe, form hypotheses, test them one at a time, bisect, find the root cause and verify the fix with a regression test. Use when encountering a bug, crash, failing test, flaky behavior or any unexpected result, before proposing a fix. Keywords: bug, debug, error, crash, failing test, flaky, broken, not working, exception, investigate."
 ---
 
 # Systematic Debugging

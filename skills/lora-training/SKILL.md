@@ -1,6 +1,6 @@
 ---
 name: lora-training
-description: "Trains LoRA adapters for LLMs and diffusion models: rank and alpha, target modules, learning rates, merging, multiple adapters and evaluation, with PEFT, Unsloth or kohya-style trainers. Use when fine-tuning with low-rank adapters on limited VRAM, choosing LoRA hyperparameters, merging or stacking adapters, or training style/character LoRAs for image models."
+description: "Trains LoRA adapters for LLMs and diffusion models: rank and alpha, target modules, learning rates, merging, multiple adapters and evaluation, with PEFT, Unsloth or kohya-style trainers. Use when fine-tuning with low-rank adapters on limited VRAM, choosing LoRA hyperparameters, merging or stacking adapters, or training style/character LoRAs for image models. Keywords: LoRA, adapter, PEFT, rank, alpha, style LoRA, low-rank."
 ---
 
 # LoRA Training

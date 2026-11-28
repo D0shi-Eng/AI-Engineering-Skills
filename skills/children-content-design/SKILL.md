@@ -1,6 +1,6 @@
 ---
 name: children-content-design
-description: "Designs content for children: age-appropriate language and visuals, educational goals, safety, cultural and religious sensitivity, engagement and parental guidance, including Arabic children's content. Use when creating stories, educational materials, videos or apps for children."
+description: "Designs content for children: age-appropriate language and visuals, educational goals, safety, cultural and religious sensitivity, engagement and parental guidance, including Arabic children's content. Use when creating stories, educational materials, videos or apps for children. Keywords: kids, children, stories for children, educational content for kids."
 ---
 
 # Children Content Design

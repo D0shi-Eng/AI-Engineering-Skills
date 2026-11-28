@@ -1,6 +1,6 @@
 ---
 name: attention-mechanisms
-description: "Analyzes and implements attention variants: scaled dot-product, multi-head, grouped-query, multi-query, sliding-window, sparse, linear attention, FlashAttention and cross-attention. Use when choosing or implementing an attention variant, optimizing attention memory or speed, extending context length, or explaining how attention works."
+description: "Analyzes and implements attention variants: scaled dot-product, multi-head, grouped-query, multi-query, sliding-window, sparse, linear attention, FlashAttention and cross-attention. Use when choosing or implementing an attention variant, optimizing attention memory or speed, extending context length, or explaining how attention works. Keywords: attention, multi-head, grouped-query, FlashAttention, sliding window, long context, linear attention."
 ---
 
 # Attention Mechanisms

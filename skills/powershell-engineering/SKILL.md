@@ -1,6 +1,6 @@
 ---
 name: powershell-engineering
-description: "Writes robust PowerShell 7 and Windows PowerShell 5.1 scripts and modules: advanced functions, pipeline input, error handling, parameter validation, Pester tests and Windows administration. Use when automating Windows tasks, writing or fixing .ps1 scripts or modules, managing services, registry, files or processes with PowerShell, or porting scripts between PS editions."
+description: "Writes robust PowerShell 7 and Windows PowerShell 5.1 scripts and modules: advanced functions, pipeline input, error handling, parameter validation, Pester tests and Windows administration. Use when automating Windows tasks, writing or fixing .ps1 scripts or modules, managing services, registry, files or processes with PowerShell, or porting scripts between PS editions. Keywords: PowerShell, ps1, cmdlet, Windows automation, script, Pester, Active Directory, registry, WhatIf."
 ---
 
 # PowerShell Engineering

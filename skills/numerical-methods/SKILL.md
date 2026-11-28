@@ -1,6 +1,6 @@
 ---
 name: numerical-methods
-description: "Implements numerical methods: root finding, interpolation, numerical integration and differentiation, ODE/PDE solvers, linear solvers, floating-point error analysis and convergence testing. Use when solving equations numerically, choosing solvers, or debugging numerical instability and inaccuracy."
+description: "Implements numerical methods: root finding, interpolation, numerical integration and differentiation, ODE/PDE solvers, linear solvers, floating-point error analysis and convergence testing. Use when solving equations numerically, choosing solvers, or debugging numerical instability and inaccuracy. Keywords: numerical, ODE solver, root finding, convergence, stiff, integration, Newton."
 ---
 
 # Numerical Methods

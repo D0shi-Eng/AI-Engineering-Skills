@@ -1,6 +1,6 @@
 ---
 name: incident-management
-description: "Manages incidents: detection, triage, severity, roles (incident commander), communication, mitigation, resolution and postmortems. Use when handling an outage or production issue, setting up incident processes, or coordinating response."
+description: "Manages incidents: detection, triage, severity, roles (incident commander), communication, mitigation, resolution and postmortems. Use when handling an outage or production issue, setting up incident processes, or coordinating response. Keywords: incident, outage, production down, on-call, war room."
 ---
 
 # Incident Management

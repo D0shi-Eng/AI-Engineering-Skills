@@ -1,6 +1,6 @@
 ---
 name: dependency-management
-description: "Manages third-party dependencies: version selection, lockfiles, semantic versioning, upgrades, conflict resolution, license review and supply-chain hygiene across npm, pip/uv, cargo, NuGet, Maven/Gradle and Go modules. Use when adding or upgrading packages, resolving version conflicts, auditing dependencies, or reducing dependency bloat."
+description: "Manages third-party dependencies: version selection, lockfiles, semantic versioning, upgrades, conflict resolution, license review and supply-chain hygiene across npm, pip/uv, cargo, NuGet, Maven/Gradle and Go modules. Use when adding or upgrading packages, resolving version conflicts, auditing dependencies, or reducing dependency bloat. Keywords: packages, npm, pip, cargo, NuGet, version conflict, upgrade, lockfile, peer dependency, outdated libraries."
 ---
 
 # Dependency Management

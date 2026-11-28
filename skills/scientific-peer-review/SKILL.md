@@ -1,6 +1,6 @@
 ---
 name: scientific-peer-review
-description: "Reviews scientific manuscripts and technical papers: contribution, soundness, methods, statistics, reproducibility, clarity and ethics, producing constructive, evidence-based reviews. Use when reviewing a paper, preprint or technical report, or self-reviewing before submission."
+description: "Reviews scientific manuscripts and technical papers: contribution, soundness, methods, statistics, reproducibility, clarity and ethics, producing constructive, evidence-based reviews. Use when reviewing a paper, preprint or technical report, or self-reviewing before submission. Keywords: peer review, reviewer, manuscript, referee report, paper review."
 ---
 
 # Scientific Peer Review

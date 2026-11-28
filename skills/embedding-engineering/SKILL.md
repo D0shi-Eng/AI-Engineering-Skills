@@ -1,6 +1,6 @@
 ---
 name: embedding-engineering
-description: "Builds and evaluates embeddings for search, clustering and classification: model selection, chunking, normalization, dimensionality, fine-tuning embeddings, vector indexes (HNSW, IVF) and retrieval metrics. Use when choosing an embedding model, building semantic search, tuning vector databases, or improving retrieval quality."
+description: "Builds and evaluates embeddings for search, clustering and classification: model selection, chunking, normalization, dimensionality, fine-tuning embeddings, vector indexes (HNSW, IVF) and retrieval metrics. Use when choosing an embedding model, building semantic search, tuning vector databases, or improving retrieval quality. Keywords: embeddings, vector search, semantic search, vector database, similarity, HNSW, reranking."
 ---
 
 # Embedding Engineering

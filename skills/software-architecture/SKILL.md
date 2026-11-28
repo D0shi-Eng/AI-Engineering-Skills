@@ -1,6 +1,6 @@
 ---
 name: software-architecture
-description: "Designs and evaluates software architectures: quality attributes, component boundaries, deployment topology, and Architecture Decision Records. Use when the user asks to design a new system's structure, choose between architectural styles (monolith, modular monolith, services, event-driven), review an existing architecture, or document architecture decisions and trade-offs."
+description: "Designs and evaluates software architectures: quality attributes, component boundaries, deployment topology, and Architecture Decision Records. Use when the user asks to design a new system's structure, choose between architectural styles (monolith, modular monolith, services, event-driven), review an existing architecture, or document architecture decisions and trade-offs. Keywords: architecture, ADR, structure, monolith, services, layers, components, trade-offs, design decisions, tech stack."
 ---
 
 # Software Architecture

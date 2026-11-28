@@ -1,6 +1,6 @@
 ---
 name: process-management
-description: "Manages processes and services: spawning, monitoring, signals, job objects and cgroups, resource limits, service managers (systemd, Windows services), process trees and safe termination. Use when launching or supervising processes, limiting resources of child processes, managing services, or cleaning up runaway processes safely."
+description: "Manages processes and services: spawning, monitoring, signals, job objects and cgroups, resource limits, service managers (systemd, Windows services), process trees and safe termination. Use when launching or supervising processes, limiting resources of child processes, managing services, or cleaning up runaway processes safely. Keywords: processes, child process, kill process, services, job objects, orphaned processes."
 ---
 
 # Process Management

@@ -1,0 +1,311 @@
+# expected_skill<TAB>user prompt. "none" = no skill should trigger.
+software-architecture	We're starting a new booking platform; help me pick between a modular monolith and services and write the ADRs.
+clean-architecture	Our business rules are tangled with Django ORM calls everywhere; restructure it with ports and adapters.
+clean-code	This function is 300 lines with cryptic variable names, make it readable without changing behavior.
+system-design	How would you design a URL shortener handling 50k requests per second with analytics?
+design-patterns	I have a giant switch on payment provider type; which pattern should replace it?
+domain-driven-design	Help me find the bounded contexts and aggregates for our insurance claims domain.
+distributed-systems	Two nodes both think they're leader after a network partition and we get duplicate writes.
+event-driven-architecture	Orders get saved but the Kafka event sometimes never gets published; how do we make it reliable?
+microservices-architecture	Should we break our monolith into services, and where should the service boundaries be?
+modular-architecture	I want a plugin system so third parties can add features without touching core modules.
+api-engineering	Write an OpenAPI spec for our invoices endpoints with pagination and proper error responses.
+database-engineering	This Postgres query takes 9 seconds; here's the EXPLAIN ANALYZE output, what index do I need?
+dependency-management	npm install fails with peer dependency conflicts after upgrading React; sort out the versions.
+legacy-code-modernization	We inherited a 15-year-old VB6-era codebase with zero tests and need to migrate it safely.
+code-refactoring	Extract the validation logic from this controller into separate functions, behavior must stay identical.
+technical-debt-analysis	Which parts of our repo cost us the most time? Give me a prioritized cleanup list with evidence.
+concurrent-programming	Our test randomly deadlocks when two threads update the cache; find the lock ordering issue.
+parallel-computing	Speed up this CPU-bound loop over 10 million rows across all cores.
+memory-management	The service's RAM grows by 200MB per hour until it's OOM-killed; find the leak.
+software-documentation	Write a proper README and developer guide for this repo with setup commands that actually work.
+python-engineering	Set up a pyproject.toml with uv, ruff, mypy and pytest for this package.
+rust-engineering	I keep getting 'borrowed value does not live long enough' in this struct; fix it idiomatically.
+cpp-engineering	Modernize this C++ class that uses raw new/delete and add a CMake build with sanitizers.
+c-engineering	This C parser segfaults on some inputs; harden it against buffer overflows.
+typescript-engineering	Enable strict mode in tsconfig and fix the type errors without using any.
+javascript-engineering	My Node script has unhandled promise rejections and mixes require with import.
+go-engineering	Goroutines leak after the HTTP request is cancelled; fix the context handling.
+csharp-dotnet-engineering	Our ASP.NET Core API deadlocks because of .Result calls; convert it to proper async.
+java-engineering	Upgrade this Spring Boot service from Java 11 to 21 and use virtual threads.
+kotlin-engineering	Convert these Android callbacks to coroutines and Flow without leaking scopes.
+swift-engineering	Fix the Sendable warnings in my SwiftUI app after enabling strict concurrency.
+sql-engineering	Write a query that returns each customer's latest order and running total per month.
+powershell-engineering	Write a .ps1 script that cleans old log folders with WhatIf support and Pester tests.
+bash-engineering	My shell script breaks on filenames with spaces; make it ShellCheck clean.
+cuda-programming	Write a CUDA kernel for tiled matrix multiplication using shared memory.
+assembly-programming	Explain this x86-64 disassembly of my function and the calling convention it uses.
+webassembly-engineering	Compile my Rust image filter to wasm and call it from JavaScript efficiently.
+shader-programming	Write an HLSL post-processing bloom shader and explain the passes.
+zig-engineering	Port this C library wrapper to Zig with proper allocators and errdefer cleanup.
+lua-engineering	Help me write my Neovim config in Lua with lazy-loaded plugins.
+ai-system-architecture	Design the architecture for a local-first AI assistant: models, retrieval, tools, guardrails and evals.
+llm-architecture	Compute the parameter count and KV cache size from this model's config.json.
+transformer-engineering	Implement a decoder-only transformer block from scratch in PyTorch with KV caching.
+attention-mechanisms	Compare grouped-query attention with multi-head attention for long context memory.
+neural-network-engineering	My CNN's training loss won't go down at all; help me debug the network.
+mixture-of-experts	Most tokens are routed to two experts in my MoE model; how do I fix the load imbalance?
+state-space-models	Is Mamba a good replacement for attention for 100k-token sequences?
+modular-neural-architecture	Design a network where capability modules can be swapped in and out on a frozen backbone.
+neural-routing	Build a gating mechanism that sends easy inputs through a cheaper path with early exit.
+sparse-computation	Will 2:4 structured sparsity actually speed up inference on my RTX GPU?
+continual-learning	Our model must learn new product categories every month without retraining from scratch.
+catastrophic-forgetting-prevention	After fine-tuning on legal data, the model forgot how to do general chat. How do I prevent that?
+neural-plasticity	My RL agent stops learning new tasks after long training; lots of dormant neurons.
+neuro-symbolic-ai	Have the LLM translate scheduling constraints into Z3 so the solver guarantees correctness.
+mechanistic-interpretability	Find the circuit in GPT-2 responsible for indirect object identification using activation patching.
+activation-analysis	Capture layer activations and find the outlier channels that break int8 quantization.
+weight-analysis	Compare the fine-tuned checkpoint with the base model weights layer by layer.
+knowledge-editing	Update the model's belief about who the current CEO is without retraining, using ROME or MEMIT.
+error-localization	Our document QA pipeline gives wrong answers; find which stage causes the errors.
+self-correcting-ai	Build a loop where generated code is run against tests and the model fixes its own failures.
+reasoning-architecture	Which approach improves accuracy on multi-step math problems: CoT, self-consistency or a verifier?
+multimodal-ai	Extract structured data from scanned invoices using a vision-language model.
+embedding-engineering	Which embedding model should I use for Arabic semantic search, and how do I evaluate it?
+rag-engineering	Our chatbot over company PDFs hallucinates answers not in the documents; improve retrieval and citations.
+knowledge-graph-engineering	Extract entities and relations from these articles into Neo4j and query them with Cypher.
+llm-pretraining	Plan continued pretraining of a 1B model on 20B tokens of Arabic text.
+supervised-fine-tuning	Fine-tune Qwen on my instruction dataset with the right chat template and loss masking.
+lora-training	Train a LoRA adapter on my dataset; what rank, alpha and target modules should I use?
+qlora-training	I only have 16GB VRAM; how do I fine-tune a 14B model with 4-bit NF4?
+reinforcement-learning	Train a PPO agent for my custom Gymnasium environment; it doesn't learn anything.
+rlhf-training	Set up a reward model from human preference data and optimize the policy with PPO and a KL penalty.
+dpo-training	I have chosen and rejected response pairs; train with DPO and pick beta.
+grpo-training	Use GRPO with verifiable math rewards to improve reasoning in my small model.
+knowledge-distillation	Train a small student model to imitate a large teacher's outputs.
+model-quantization	Quantize this model to 4-bit with AWQ or GPTQ and measure quality loss.
+model-pruning	Prune attention heads and channels to make the model 30% smaller.
+tokenizer-engineering	Our tokenizer splits Arabic words into too many tokens; train a better one.
+dataset-curation	Clean and deduplicate this scraped dataset and write a datasheet for it.
+synthetic-data-generation	Generate 10k diverse instruction examples with an LLM and filter the bad ones.
+data-contamination-detection	Our benchmark score jumped suspiciously; check if the test set leaked into training data.
+training-optimization	Training runs at 30% GPU utilization; speed it up with mixed precision and better data loading.
+distributed-training	Training hangs with NCCL timeout when using 4 GPUs with FSDP.
+pytorch-engineering	GPU memory keeps growing every iteration in my PyTorch training loop.
+huggingface-engineering	Load a model from the Hub with a pinned revision and push my fine-tuned model with a model card.
+llama-cpp-engineering	Tune llama-server flags: -ngl, context size, flash attention for my 27B GGUF on a 16GB card.
+gguf-engineering	Convert this Hugging Face checkpoint to GGUF and make Q4_K_M with an imatrix.
+llm-inference-optimization	Our vLLM endpoint has high time-to-first-token under load; tune the serving setup.
+kv-cache-optimization	Long contexts with 8 parallel slots run out of VRAM; reduce the KV cache memory.
+vram-optimization	I get CUDA out of memory; what settings let this model fit on my GPU?
+llm-benchmarking	Fairly compare three local models on our tasks and measure tokens per second.
+agent-architecture	Design an AI agent that triages GitHub issues: tools, loop, stop conditions and guardrails.
+multi-agent-systems	Should we use a planner agent with several worker agents for this research task?
+swarm-intelligence	Solve this routing optimization with ant colony or particle swarm optimization.
+agent-orchestration	Chain these LLM steps with retries, parallel fan-out and a human approval step before sending emails.
+hierarchical-agents	Build a manager agent that splits a big coding task among sub-agents and integrates results.
+agent-delegation	Write a self-contained brief I can hand to a subagent to research this library migration.
+agent-task-planning	My agent jumps into coding without a plan; make it decompose and re-plan when steps fail.
+agent-tool-calling	The model keeps calling the wrong tool with bad arguments; improve my tool schemas.
+agent-skill-discovery	With 200 skills installed, Claude picks the wrong one; how should skill descriptions be written?
+agent-memory-engineering	My assistant forgets user preferences between sessions; design long-term memory.
+agent-context-engineering	The agent loses track after 100 steps because the context fills with logs; fix context assembly.
+agent-state-management	Make my agent resume exactly where it stopped after a crash without redoing side effects.
+agent-communication	Define the message format agents use to hand off tasks and report results.
+agent-verification	The agent says 'done' but the feature doesn't work; add verification before it reports completion.
+agent-recovery	My agent gets stuck repeating the same failing command; add loop detection and fallbacks.
+agent-feedback-loops	Turn the agent's past failures into improvements with a regression suite.
+agent-reward-systems	Design a rubric and judge to score agent trajectories without being gamed.
+agent-evaluation	Build a benchmark to measure our coding agent's success rate across versions.
+agent-sandboxing	Agents run shell commands from untrusted repos; isolate them in containers with no network.
+agent-permission-management	Which agent actions should require my approval, and how do I configure allow and deny rules?
+mcp-server-engineering	Build an MCP server in TypeScript that exposes our ticketing API as tools.
+mcp-client-engineering	Integrate MCP servers into my own agent app with tool discovery and user consent.
+agent-harness-engineering	Build a custom coding agent runtime with a tool registry, hooks and context compaction.
+model-router-engineering	Route simple questions to a local model and hard ones to Claude to cut costs.
+cross-model-orchestration	Use one model to draft and a different provider's model to check the output; prompts behave differently.
+systematic-debugging	This test fails only sometimes and I can't figure out why; find the cause before changing code.
+root-cause-analysis	Write the postmortem for yesterday's 2-hour outage with timeline and corrective actions.
+test-driven-development	Implement this discount feature test-first: red, green, refactor.
+unit-testing	Add unit tests for this date parsing function including edge cases.
+integration-testing	Test our repository layer against a real Postgres using Testcontainers.
+end-to-end-testing	Write Playwright tests for the signup and checkout flows that aren't flaky.
+regression-testing	Something that worked last release is broken now; find which change caused it and protect against it.
+stress-testing	I authorize you to push our staging server past its limits to find the breaking point.
+load-testing	Write a k6 script to verify the API meets p95 under 300ms at 2000 requests per second.
+fault-injection	Inject latency and dropped connections into the payment service to test retries and fallbacks.
+property-based-testing	Use Hypothesis to test that encode then decode always returns the original input.
+performance-profiling	The page export takes 40 seconds; profile it and find the hotspot.
+code-review	Review this pull request for bugs and security issues before I merge it.
+architecture-review	Assess whether our current system architecture can scale to 10x users.
+read-only-project-audit	Inspect this repository and tell me its state, but don't modify or run anything.
+gap-analysis	Compare our implementation against this spec and list what's missing or partial.
+dead-code-detection	Find unused functions, files and dependencies we can safely delete.
+mock-detection	Check whether this AI-generated feature actually calls the real API or just returns fake data.
+evidence-based-verification	Prove that the backup job actually works; show me evidence, not assumptions.
+production-readiness-audit	We launch next week; is this service ready for production?
+secure-coding	Write the file upload handler securely: validation, path traversal, size limits.
+application-security	Set up a security program for our web app with SAST, dependency scanning and triage.
+threat-modeling	Threat model our new login and password reset flow with STRIDE.
+owasp-security-audit	Audit our web app against the OWASP Top 10; we own it and it's in staging.
+dependency-security-audit	Scan our dependencies for CVEs and generate an SBOM.
+secrets-management	I accidentally committed an AWS key to git; what do I do and how do I prevent it?
+authentication-engineering	Implement login with passkeys and OIDC, and store passwords properly.
+authorization-engineering	Users can see other tenants' invoices by changing the ID in the URL; fix access control.
+cryptography-engineering	Encrypt user files at rest with AES-GCM and manage the keys properly.
+api-security	Protect our public API from abuse, mass assignment and broken object level authorization.
+network-security	Harden my home lab server: firewall rules, exposed ports and TLS.
+static-security-analysis	Set up Semgrep with custom rules and reduce the false positives.
+dynamic-security-analysis	Run an authenticated ZAP scan against our staging app and verify the findings.
+prompt-injection-defense	Our email assistant reads incoming emails; how do we stop injected instructions from triggering actions?
+ai-security-audit	Audit our LLM app and its MCP integrations for security risks.
+windows-internals	Use Process Monitor and WinDbg to find why this Windows process hangs.
+linux-internals	Use strace and perf to see why this Linux process is slow.
+operating-system-engineering	I'm writing a hobby kernel; help me implement the page allocator and scheduler.
+windows-desktop-engineering	Build a WinUI 3 app with MVVM, dark mode and MSIX packaging.
+process-management	Launch child processes with memory limits and make sure none are orphaned on shutdown.
+filesystem-engineering	Write files atomically so a crash never leaves a half-written config.
+gpu-computing	Should I move this NumPy computation to the GPU with CuPy?
+nvidia-hardware-optimization	PyTorch doesn't recognize my RTX 5060 Ti; check driver and CUDA compatibility.
+cpu-optimization	Make this hot loop cache-friendly and vectorized.
+gpu-memory-management	GPU memory fragmentation causes OOM even though enough memory seems free.
+hardware-diagnostics	My PC randomly reboots under load; is it hardware?
+thermal-management	My GPU hits 85 degrees during long training runs; keep it within safe temperatures.
+driver-diagnostics	After the latest GPU driver update I get blue screens; diagnose and roll back safely.
+embedded-systems	Write ESP32 firmware that reads an I2C sensor and sleeps to save power.
+fpga-engineering	My Vivado design fails timing at 200MHz; fix the critical path.
+digital-logic-design	Design a finite state machine for a traffic light controller in Verilog.
+pcb-engineering	Review my KiCad board layout for decoupling and prepare Gerbers for fabrication.
+semiconductor-architecture	Compare the memory hierarchy of Apple M-series and NVIDIA Blackwell for ML workloads.
+hardware-software-codesign	Which parts of this signal processing pipeline should move to the FPGA?
+safe-hardware-optimization	Make my PC faster; should I enable XMP or undervolt? Keep it safe.
+scientific-research	Turn my idea about sleep and memory into a proper research project plan.
+literature-review	Survey the research on retrieval-augmented generation from the last three years.
+research-novelty-analysis	Has anyone already published this idea for adaptive LoRA routing?
+research-gap-analysis	What open problems remain in Arabic speech recognition research?
+hypothesis-development	Turn my hunch that code review reduces bugs into testable hypotheses.
+experimental-design	Design an A/B test for the new onboarding flow with enough statistical power.
+scientific-validation	Check whether this paper's result actually holds by reproducing the analysis.
+scientific-peer-review	Review this manuscript as a reviewer for a machine learning conference.
+scientific-writing	Help me write the methods and results sections of my paper.
+citation-verification	Check that these 40 references exist and actually support the claims.
+mathematical-modeling	Build a mathematical model of how an epidemic spreads in a city.
+linear-algebra	Explain SVD and use it to solve this least squares problem.
+advanced-calculus	Evaluate this triple integral using a change of variables to spherical coordinates.
+probability-theory	What's the probability that at least two of 30 people share a birthday? Show the derivation.
+statistical-analysis	Is the difference between these two groups statistically significant? Which test should I use?
+optimization-theory	Formulate our delivery scheduling as a mixed integer program and solve it.
+information-theory	Compute the mutual information between these two variables and explain KL divergence.
+graph-theory	Find the shortest path and detect communities in this social network graph.
+numerical-methods	My ODE solver blows up; is the system stiff and which method should I use?
+computational-physics	Simulate an N-body gravitational system and check energy conservation.
+quantum-mechanics	Solve the particle in a finite potential well and find the bound states.
+electromagnetism	Compute the electric field of a charged ring along its axis.
+thermodynamics	Calculate the efficiency of this Rankine cycle with the given temperatures.
+control-theory	Tune a PID controller for this motor and check the stability margins.
+scientific-simulation	Run a parameter sweep of my simulation and quantify the uncertainty.
+scientific-visualization	Make publication-quality figures with error bars and a colorblind-safe colormap.
+technical-engineering-drawing	Create an engineering drawing of this bracket with dimensions and GD&T tolerances.
+scientific-reproducibility	Package my analysis so another lab can reproduce the results exactly.
+ablation-study	Which components of my model actually help? Design the ablations.
+research-falsification-testing	Try your hardest to prove my claim wrong before I publish it.
+ui-ux-engineering	Design the user flow for onboarding with loading, empty and error states.
+frontend-design	Make this landing page look professional and modern, not like a generic template.
+design-system-engineering	Create design tokens and a component library in Storybook for our products.
+react-engineering	My React component re-renders constantly; fix the hooks and state.
+nextjs-engineering	Hydration errors and stale cache in our Next.js App Router project.
+tauri-engineering	Expose a Rust function to the frontend in Tauri 2 and set the capabilities.
+electron-engineering	Secure our Electron app's IPC with contextIsolation and a preload script.
+webview2-engineering	Embed WebView2 in our WPF app and pass messages between C# and JavaScript.
+desktop-ipc-engineering	Connect the desktop UI to a background service over named pipes securely.
+frontend-backend-integration	Wire the React app to our API with typed clients and proper error handling.
+real-time-dashboard	Build a live dashboard that streams metrics over WebSocket without freezing.
+accessibility-engineering	Make our app accessible: keyboard navigation, screen readers and WCAG AA.
+animation-engineering	Add smooth page transition animations that respect reduced motion.
+desktop-installer-engineering	Create a signed MSI installer for our app that upgrades without losing user data.
+product-usability-audit	Walk through our app as a new user and report the usability problems.
+video-generation-engineering	Generate a 10-second product video from text with an AI model on my GPU.
+image-generation-engineering	Set up a ComfyUI workflow with Flux and ControlNet to make product images.
+diffusion-model-engineering	Which sampler and guidance scale give the best quality versus speed for my diffusion model?
+video-pipeline-engineering	Automate our video production: ingest, transcode, add subtitles and export for each platform.
+frame-generation	Generate keyframes for an animated sequence conditioned on poses.
+frame-interpolation	Convert this 24fps clip to 60fps smoothly with RIFE.
+character-consistency	Keep the same character looking identical across 20 generated scenes.
+temporal-consistency	My stylized AI video flickers between frames; make it coherent.
+remotion-engineering	Create templated videos in Remotion with React and render them.
+ffmpeg-engineering	Use ffmpeg to compress this video, burn in subtitles and keep the audio.
+video-rendering-optimization	Our renders take hours; speed them up with NVENC and proxies.
+video-compositing	Key out the green screen and composite the person over a new background.
+motion-graphics	Create an animated logo intro and kinetic typography for our video.
+character-animation	Rig this 3D character and clean up the motion capture data.
+audio-generation	Generate sound effects and normalize the loudness for our game.
+music-generation	Create royalty-free background music for my YouTube video with AI.
+text-to-speech	Generate an Arabic narration voiceover with correct pronunciation.
+audio-video-synchronization	The audio drifts out of sync toward the end of this recording.
+cinematic-storyboarding	Create a storyboard and shot list for this 60-second commercial script.
+video-quality-assessment	Compare these encodes with VMAF and tell me which is better.
+project-discovery	I just cloned this unfamiliar repo; figure out how it's structured and how to run it.
+requirements-engineering	Turn this vague feature request into clear requirements with acceptance criteria.
+complex-task-decomposition	Break this huge migration project into smaller verifiable tasks.
+execution-planning	Give me a step-by-step plan with checkpoints and rollback points before we start.
+autonomous-task-execution	Complete this whole task end to end without stopping, and report honestly.
+task-progress-tracking	Keep track of what's done, in progress and blocked across these 30 tasks.
+risk-management	What could go wrong with this project? Build a risk register.
+change-impact-analysis	If I rename this database column, what will break?
+rollback-engineering	How do we roll back if the deployment and database migration go wrong?
+release-engineering	Prepare release v2.1: version bump, changelog, tag and signed artifacts.
+ci-cd-engineering	Set up GitHub Actions to build, test and deploy with approvals for production.
+devops-engineering	Write Terraform and Dockerfiles to provision our environments.
+observability-engineering	Add OpenTelemetry tracing, dashboards and SLO alerts to our services.
+incident-management	Production is down right now; coordinate the response.
+project-completion-verification	Is this project really finished? Verify every requirement before we hand it over.
+startup-strategy	I'm founding a startup; what should we focus on first?
+market-research	How big is the market for AI tutoring in Saudi Arabia?
+competitor-analysis	Compare us with our three main competitors on features and pricing.
+product-market-fit	Do we have product-market fit? Here are our retention numbers.
+business-model-design	Design the business model for a marketplace connecting tutors and students.
+monetization-strategy	How should our free app make money without hurting growth?
+saas-business-model	Calculate our MRR, churn, NRR and CAC payback from this data.
+pricing-strategy	How much should we charge for each tier of our subscription?
+investor-pitch	Build our seed round pitch deck story and prepare for investor questions.
+financial-modeling	Build a three-year financial model with runway and scenarios.
+product-roadmap	Prioritize our backlog and build a roadmap for the next two quarters.
+customer-discovery	Write interview questions to validate the problem with potential customers.
+growth-marketing	Our signups are flat; design growth experiments across the funnel.
+go-to-market-strategy	Plan the launch of our product in the Saudi market: ICP, channels and messaging.
+intellectual-property-research	Is my invention already patented, and is our brand name trademarked?
+technical-content-writing	Write a tutorial blog post explaining how to deploy with Docker.
+arabic-professional-writing	اكتب خطاباً رسمياً بالعربية الفصحى لعميل حكومي نعرض فيه خدماتنا.
+english-professional-writing	Polish this email to a client so it's concise and professional.
+technical-translation	Translate our API documentation from English to Arabic with consistent terminology.
+social-media-strategy	Build a social media strategy and content calendar for our brand.
+x-content-writing	Write a viral X thread about our new open-source tool.
+youtube-strategy	How do I grow my YouTube channel about programming?
+youtube-scriptwriting	Write a script for a 10-minute YouTube video with a strong hook.
+tiktok-marketing	Plan TikTok videos to market our app to young users.
+children-content-design	Create an educational story for 6-year-olds about honesty.
+digital-product-creation	Create an ebook and templates pack I can sell online.
+pdf-engineering	Generate a PDF report from HTML with correct Arabic text rendering.
+presentation-design	Design a slide deck for my conference talk.
+spreadsheet-engineering	Build an Excel tracker with XLOOKUP, validation and a pivot summary.
+brand-identity-design	Create a brand identity with logo direction, colors and Arabic and Latin fonts.
+anti-hallucination	Answer accurately and don't make up any references, APIs or numbers.
+evidence-first-execution	Before changing anything, check the actual state and back every result with output.
+instruction-compliance	Follow every one of these 12 formatting and content requirements exactly.
+scope-control	Only fix this one bug; don't refactor or touch anything else.
+non-destructive-execution	Clean up old files on this drive but make sure nothing important is lost.
+self-critique	Review your own answer carefully and fix weaknesses before giving it to me.
+adversarial-review	Try to break my design; find every way it can fail.
+multi-agent-consensus	Get several independent opinions on this decision and tell me where they disagree.
+tool-output-verification	Double-check the command output before claiming the deployment succeeded.
+context-compression	Summarize this long session so we can continue later without losing details.
+token-efficiency	Do this with as few tokens as possible; avoid reading whole files.
+long-horizon-planning	This task will take many sessions; keep a durable plan and progress log.
+decision-analysis	Should we use PostgreSQL or MongoDB? Compare options and recommend.
+uncertainty-quantification	Give me the estimate with confidence intervals and say how sure you are.
+capability-verification	Can this library actually do streaming? Verify before we depend on it.
+real-execution-enforcement	Actually run the tests; don't simulate or pretend the output.
+architecture-integrity	Add this feature without breaking our layered architecture rules.
+continuous-improvement	Let's run a retrospective and improve our process based on the last incidents.
+skill-evaluation	Test whether my Claude skill triggers correctly and actually improves results.
+skill-creator	Create a new Claude skill from my deployment workflow.
+none	What's the capital of Japan?
+none	Tell me a joke about cats.
+none	What time is it in Riyadh right now?
+none	Translate 'good morning' to French.
+none	Who won the football match yesterday?
+none	Recommend a good movie for tonight.
+none	What's 15% of 240?
+none	Say hello to my friend Ahmed.
+none	How do I boil an egg?
+none	What day of the week is March 3rd?

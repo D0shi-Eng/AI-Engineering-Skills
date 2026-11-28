@@ -20,7 +20,7 @@ P: Burying the ask | Overly formal or vague language | Long unbroken paragraphs
 O: Polished English text ready for use.
 
 @technical-translation
-D: Translates technical content between Arabic and English (and other languages): terminology management, glossaries, preserving meaning, code and formatting, localization and review. Use when translating documentation, UI strings, technical articles or specifications, or localizing software.
+D: Translates technical content between Arabic and English (and other languages): terminology management, glossaries, preserving meaning, code and formatting, localization and review. Use when translating documentation, UI strings, technical articles or specifications, or localizing software. Not for translating a casual word or phrase.
 S: Identify domain, audience and target dialect/register | Build or use a glossary of key terms | Translate meaning, not word by word | Preserve code, identifiers, placeholders and formatting | Adapt units, dates and cultural references when localizing | Check RTL layout issues for Arabic | Review with a second pass against the source
 C: Glossary applied consistently | Placeholders and code intact | Meaning verified against source
 P: Translating code identifiers | Inconsistent terminology | Broken placeholders in UI strings

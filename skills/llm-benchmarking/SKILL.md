@@ -1,6 +1,6 @@
 ---
 name: llm-benchmarking
-description: "Benchmarks LLMs fairly for quality and speed: task suites (lm-eval-harness, custom evals), prompt and decoding control, contamination checks, statistical significance and hardware performance metrics. Use when comparing models, quants or prompts, measuring tokens/s, choosing a model for a task, or validating claims that one model is better."
+description: "Benchmarks LLMs fairly for quality and speed: task suites (lm-eval-harness, custom evals), prompt and decoding control, contamination checks, statistical significance and hardware performance metrics. Use when comparing models, quants or prompts, measuring tokens/s, choosing a model for a task, or validating claims that one model is better. Keywords: benchmark, compare models, evaluation, tokens per second, lm-eval-harness, which model is better."
 ---
 
 # LLM Benchmarking

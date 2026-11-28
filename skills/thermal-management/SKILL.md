@@ -1,6 +1,6 @@
 ---
 name: thermal-management
-description: "Monitors and manages thermals for CPUs and GPUs: temperature sensors, throttling detection, cooling, fan curves, power limits and workload scheduling to stay within safe temperatures. Use when hardware runs hot, performance throttles, or long AI/compute jobs need thermal safety limits."
+description: "Monitors and manages thermals for CPUs and GPUs: temperature sensors, throttling detection, cooling, fan curves, power limits and workload scheduling to stay within safe temperatures. Use when hardware runs hot, performance throttles, or long AI/compute jobs need thermal safety limits. Keywords: temperature, overheating, thermal throttling, fan, cooling, hot GPU."
 ---
 
 # Thermal Management

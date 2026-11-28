@@ -1,6 +1,6 @@
 ---
 name: agent-feedback-loops
-description: "Builds feedback loops that improve agents: execution feedback (tests, linters), critique, user feedback capture, error logs, prompt and tool refinement, and regression tracking. Use when improving an agent's quality over time, adding self-checking via tools, or turning failures into fixes."
+description: "Builds feedback loops that improve agents: execution feedback (tests, linters), critique, user feedback capture, error logs, prompt and tool refinement, and regression tracking. Use when improving an agent's quality over time, adding self-checking via tools, or turning failures into fixes. Keywords: learn from failures, improve agent, feedback, regression suite, iterate prompts."
 ---
 
 # Agent Feedback Loops

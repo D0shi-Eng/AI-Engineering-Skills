@@ -1,6 +1,6 @@
 ---
 name: agent-evaluation
-description: "Evaluates AI agents: task suites, success criteria, trajectory analysis, cost and latency, reliability over repeats (pass^k), sandboxed environments and regression tracking. Use when measuring agent quality, comparing agent versions or models, or building an agent benchmark."
+description: "Evaluates AI agents: task suites, success criteria, trajectory analysis, cost and latency, reliability over repeats (pass^k), sandboxed environments and regression tracking. Use when measuring agent quality, comparing agent versions or models, or building an agent benchmark. Keywords: evaluate agents, agent benchmark, success rate, trajectories, eval suite, compare versions."
 ---
 
 # Agent Evaluation

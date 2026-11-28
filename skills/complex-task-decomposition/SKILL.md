@@ -1,6 +1,6 @@
 ---
 name: complex-task-decomposition
-description: "Breaks complex tasks into manageable, verifiable subtasks: dependency mapping, sizing, critical path, parallelizable work and clear done-criteria. Use when facing a large or ambiguous task, planning multi-step work, or splitting work for parallel execution."
+description: "Breaks complex tasks into manageable, verifiable subtasks: dependency mapping, sizing, critical path, parallelizable work and clear done-criteria. Use when facing a large or ambiguous task, planning multi-step work, or splitting work for parallel execution. Keywords: break down, decompose, subtasks, split work, too big."
 ---
 
 # Complex Task Decomposition

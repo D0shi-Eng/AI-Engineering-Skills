@@ -1,6 +1,6 @@
 ---
 name: llm-inference-optimization
-description: "Optimizes LLM serving: batching and continuous batching, paged attention (vLLM), speculative decoding, quantization, prefix caching, parallelism, and latency/throughput trade-offs (TTFT, TPOT). Use when LLM inference is slow or expensive, choosing a serving engine, tuning throughput vs latency, or capacity-planning LLM endpoints."
+description: "Optimizes LLM serving: batching and continuous batching, paged attention (vLLM), speculative decoding, quantization, prefix caching, parallelism, and latency/throughput trade-offs (TTFT, TPOT). Use when LLM inference is slow or expensive, choosing a serving engine, tuning throughput vs latency, or capacity-planning LLM endpoints. Keywords: serving, vLLM, throughput, latency, TTFT, batching, inference server, concurrent users."
 ---
 
 # LLM Inference Optimization

@@ -1,6 +1,6 @@
 ---
 name: property-based-testing
-description: "Writes property-based tests with Hypothesis, fast-check, proptest, QuickCheck or FsCheck: invariants, generators, shrinking, round-trip and oracle properties. Use when testing functions with large input spaces, parsers and serializers, algorithms with invariants, or when example-based tests miss edge cases."
+description: "Writes property-based tests with Hypothesis, fast-check, proptest, QuickCheck or FsCheck: invariants, generators, shrinking, round-trip and oracle properties. Use when testing functions with large input spaces, parsers and serializers, algorithms with invariants, or when example-based tests miss edge cases. Keywords: property-based, Hypothesis, fast-check, random inputs, invariants, fuzz-like tests."
 ---
 
 # Property-Based Testing

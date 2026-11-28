@@ -1,6 +1,6 @@
 ---
 name: thermodynamics
-description: "Solves thermodynamics and heat transfer problems: laws of thermodynamics, cycles, entropy, phase changes, conduction, convection, radiation and thermal system analysis. Use when analyzing energy systems, heat transfer, thermal design or explaining thermodynamic concepts."
+description: "Solves thermodynamics and heat transfer problems: laws of thermodynamics, cycles, entropy, phase changes, conduction, convection, radiation and thermal system analysis. Use when analyzing energy systems, heat transfer, thermal design or explaining thermodynamic concepts. Keywords: thermodynamics, heat, entropy, engine cycle, efficiency, heat transfer."
 ---
 
 # Thermodynamics

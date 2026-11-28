@@ -1,6 +1,6 @@
 ---
 name: go-engineering
-description: "Writes idiomatic Go: packages and modules, interfaces, error wrapping, goroutines, channels and context, testing with table tests, profiling with pprof. Use when writing or reviewing Go code, designing Go services or CLIs, fixing goroutine leaks or races, or optimizing Go performance."
+description: "Writes idiomatic Go: packages and modules, interfaces, error wrapping, goroutines, channels and context, testing with table tests, profiling with pprof. Use when writing or reviewing Go code, designing Go services or CLIs, fixing goroutine leaks or races, or optimizing Go performance. Keywords: Go, Golang, goroutine, channels, context, go vet, modules, race detector, interfaces."
 ---
 
 # Go Engineering

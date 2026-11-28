@@ -1,6 +1,6 @@
 ---
 name: go-to-market-strategy
-description: "Builds go-to-market strategy: target segments, ideal customer profile, positioning, messaging, channels, sales motion, pricing, launch plan and metrics. Use when launching a product or entering a new market, including Saudi and GCC markets, or planning sales and marketing approach."
+description: "Builds go-to-market strategy: target segments, ideal customer profile, positioning, messaging, channels, sales motion, pricing, launch plan and metrics. Use when launching a product or entering a new market, including Saudi and GCC markets, or planning sales and marketing approach. Keywords: GTM, launch, go to market, sales strategy, channels, ICP."
 ---
 
 # Go-To-Market Strategy

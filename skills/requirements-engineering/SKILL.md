@@ -1,6 +1,6 @@
 ---
 name: requirements-engineering
-description: "Elicits, analyzes and specifies requirements: stakeholder needs, user stories, acceptance criteria, non-functional requirements, priorities, ambiguities and traceability. Use when turning an idea or request into clear requirements, writing specs or user stories, or clarifying ambiguous asks."
+description: "Elicits, analyzes and specifies requirements: stakeholder needs, user stories, acceptance criteria, non-functional requirements, priorities, ambiguities and traceability. Use when turning an idea or request into clear requirements, writing specs or user stories, or clarifying ambiguous asks. Keywords: requirements, user stories, acceptance criteria, specification, vague request."
 ---
 
 # Requirements Engineering

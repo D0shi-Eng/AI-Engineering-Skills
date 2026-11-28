@@ -1,6 +1,6 @@
 ---
 name: distributed-training
-description: "Scales training across GPUs and nodes: DDP, FSDP/ZeRO (DeepSpeed), tensor and pipeline parallelism, communication backends, launchers and failure recovery. Use when training on multiple GPUs or machines, a model does not fit on one GPU, or debugging hangs, NCCL errors or poor scaling."
+description: "Scales training across GPUs and nodes: DDP, FSDP/ZeRO (DeepSpeed), tensor and pipeline parallelism, communication backends, launchers and failure recovery. Use when training on multiple GPUs or machines, a model does not fit on one GPU, or debugging hangs, NCCL errors or poor scaling. Keywords: multi-GPU, DDP, FSDP, DeepSpeed, NCCL, multiple nodes, torchrun."
 ---
 
 # Distributed Training

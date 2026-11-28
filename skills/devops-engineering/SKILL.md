@@ -1,6 +1,6 @@
 ---
 name: devops-engineering
-description: "Practices DevOps: infrastructure as code (Terraform, Pulumi), containers (Docker), orchestration (Kubernetes), configuration management, environments, automation and reliability practices. Use when provisioning infrastructure, containerizing apps, setting up environments, or automating operations."
+description: "Practices DevOps: infrastructure as code (Terraform, Pulumi), containers (Docker), orchestration (Kubernetes), configuration management, environments, automation and reliability practices. Use when provisioning infrastructure, containerizing apps, setting up environments, or automating operations. Keywords: Docker, Terraform, Kubernetes, infrastructure as code, provisioning, containers."
 ---
 
 # DevOps Engineering

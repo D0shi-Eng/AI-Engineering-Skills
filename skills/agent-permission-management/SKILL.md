@@ -1,6 +1,6 @@
 ---
 name: agent-permission-management
-description: "Manages agent permissions: least privilege, allow/deny rules, approval prompts for risky actions, scoped tokens, audit logs and permission escalation flows. Use when deciding what an agent may do autonomously, configuring tool permissions, or designing approval workflows for side effects."
+description: "Manages agent permissions: least privilege, allow/deny rules, approval prompts for risky actions, scoped tokens, audit logs and permission escalation flows. Use when deciding what an agent may do autonomously, configuring tool permissions, or designing approval workflows for side effects. Keywords: permissions, approvals, allow rules, deny rules, what agent may do, least privilege."
 ---
 
 # Agent Permission Management

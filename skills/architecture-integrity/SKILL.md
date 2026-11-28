@@ -1,6 +1,6 @@
 ---
 name: architecture-integrity
-description: "Preserves architectural integrity while changing code: respecting layers, boundaries, dependency directions, patterns and conventions, and detecting architectural drift. Use when making changes in a structured codebase, reviewing whether changes violate architecture, or adding features without eroding design."
+description: "Preserves architectural integrity while changing code: respecting layers, boundaries, dependency directions, patterns and conventions, and detecting architectural drift. Use when making changes in a structured codebase, reviewing whether changes violate architecture, or adding features without eroding design. Keywords: respect architecture, layers, design rules, don't break structure."
 ---
 
 # Architecture Integrity

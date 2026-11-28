@@ -1,6 +1,6 @@
 ---
 name: swift-engineering
-description: "Writes modern Swift for Apple platforms: value types, protocols, Swift concurrency (async/await, actors, Sendable), SwiftUI, Swift Package Manager and testing. Use when writing or reviewing Swift, building iOS/macOS apps or packages, fixing concurrency warnings, or adopting SwiftUI and strict concurrency."
+description: "Writes modern Swift for Apple platforms: value types, protocols, Swift concurrency (async/await, actors, Sendable), SwiftUI, Swift Package Manager and testing. Use when writing or reviewing Swift, building iOS/macOS apps or packages, fixing concurrency warnings, or adopting SwiftUI and strict concurrency. Keywords: Swift, iOS, macOS, SwiftUI, Xcode, async/await, actors, Sendable, completion handlers, app."
 ---
 
 # Swift Engineering

@@ -1,6 +1,6 @@
 ---
 name: mathematical-modeling
-description: "Builds mathematical models of real systems: assumptions, variables, equations (ODE/PDE, stochastic, optimization), parameter estimation, validation and sensitivity analysis. Use when modeling a physical, biological, economic or engineering system, or translating a real problem into mathematics."
+description: "Builds mathematical models of real systems: assumptions, variables, equations (ODE/PDE, stochastic, optimization), parameter estimation, validation and sensitivity analysis. Use when modeling a physical, biological, economic or engineering system, or translating a real problem into mathematics. Keywords: mathematical model, model a system, equations, ODE model, simulate system."
 ---
 
 # Mathematical Modeling

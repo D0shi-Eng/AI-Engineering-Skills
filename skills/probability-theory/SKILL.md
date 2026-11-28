@@ -1,6 +1,6 @@
 ---
 name: probability-theory
-description: "Solves and explains probability: random variables, distributions, expectation, conditional probability, Bayes' theorem, limit theorems, stochastic processes and simulation checks. Use when solving probability problems, modeling uncertainty, deriving distributions, or checking reasoning about chance."
+description: "Solves and explains probability: random variables, distributions, expectation, conditional probability, Bayes' theorem, limit theorems, stochastic processes and simulation checks. Use when solving probability problems, modeling uncertainty, deriving distributions, or checking reasoning about chance. Keywords: probability, chance, odds, random variable, distribution, Bayes."
 ---
 
 # Probability Theory

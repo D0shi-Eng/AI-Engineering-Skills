@@ -1,6 +1,6 @@
 ---
 name: error-localization
-description: "Localizes where errors arise in AI systems and models: per-component error attribution in pipelines, layer/token attribution in models, failure clustering and slice analysis. Use when a model or AI pipeline gives wrong outputs and you need to find the responsible stage, data slice, layer or input feature."
+description: "Localizes where errors arise in AI systems and models: per-component error attribution in pipelines, layer/token attribution in models, failure clustering and slice analysis. Use when a model or AI pipeline gives wrong outputs and you need to find the responsible stage, data slice, layer or input feature. Keywords: which stage fails, pipeline errors, wrong answers source, failure analysis, attribution, find where it breaks."
 ---
 
 # Error Localization

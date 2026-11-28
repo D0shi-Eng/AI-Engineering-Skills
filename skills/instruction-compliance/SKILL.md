@@ -1,6 +1,6 @@
 ---
 name: instruction-compliance
-description: "Follows user and project instructions precisely: parsing all requirements, constraints and formats, honoring CLAUDE.md and style rules, resolving conflicts explicitly and checking the output against every instruction. Use on any task with explicit requirements, formats, constraints or project rules, especially long or multi-part requests."
+description: "Follows user and project instructions precisely: parsing all requirements, constraints and formats, honoring CLAUDE.md and style rules, resolving conflicts explicitly and checking the output against every instruction. Use on any task with explicit requirements, formats, constraints or project rules, especially long or multi-part requests. Keywords: follow instructions exactly, requirements, format rules, constraints."
 ---
 
 # Instruction Compliance

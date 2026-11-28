@@ -1,6 +1,6 @@
 ---
 name: task-progress-tracking
-description: "Tracks progress on tasks and projects: status per item, blockers, evidence of completion, burndown, and concise status updates. Use when managing a multi-step task list, reporting progress, or keeping work resumable across sessions."
+description: "Tracks progress on tasks and projects: status per item, blockers, evidence of completion, burndown, and concise status updates. Use when managing a multi-step task list, reporting progress, or keeping work resumable across sessions. Keywords: progress, status, todo list, track tasks, blocked items."
 ---
 
 # Task Progress Tracking

@@ -1,6 +1,6 @@
 ---
 name: citation-verification
-description: "Verifies citations: that referenced works exist, metadata is correct (authors, year, venue, DOI), quotes are accurate and the cited source actually supports the claim. Use when checking references in a document, validating AI-generated citations, or auditing claims against sources."
+description: "Verifies citations: that referenced works exist, metadata is correct (authors, year, venue, DOI), quotes are accurate and the cited source actually supports the claim. Use when checking references in a document, validating AI-generated citations, or auditing claims against sources. Keywords: citations, references, sources, check references, fake citations."
 ---
 
 # Citation Verification

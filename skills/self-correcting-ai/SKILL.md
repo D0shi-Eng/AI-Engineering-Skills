@@ -1,6 +1,6 @@
 ---
 name: self-correcting-ai
-description: "Builds systems that detect and correct their own errors: verify-then-revise loops, external verifiers (tests, solvers, retrieval), critique models, confidence-based retries and bounded repair. Use when designing LLM pipelines that check and fix their outputs, adding automatic repair of code or answers, or evaluating whether self-correction actually helps."
+description: "Builds systems that detect and correct their own errors: verify-then-revise loops, external verifiers (tests, solvers, retrieval), critique models, confidence-based retries and bounded repair. Use when designing LLM pipelines that check and fix their outputs, adding automatic repair of code or answers, or evaluating whether self-correction actually helps. Keywords: self-repair, retry with feedback, fix own mistakes, generate-test-fix loop, auto-correct, verifier loop."
 ---
 
 # Self-Correcting AI

@@ -1,6 +1,6 @@
 ---
 name: research-novelty-analysis
-description: "Assesses the novelty of a research idea or contribution: prior art search, closest related work, differentiation, and an honest novelty verdict. Use when checking whether an idea has been done before, positioning a paper's contribution, or evaluating claims of novelty."
+description: "Assesses the novelty of a research idea or contribution: prior art search, closest related work, differentiation, and an honest novelty verdict. Use when checking whether an idea has been done before, positioning a paper's contribution, or evaluating claims of novelty. Keywords: novelty, has this been done, prior work, is my idea new, prior art."
 ---
 
 # Research Novelty Analysis

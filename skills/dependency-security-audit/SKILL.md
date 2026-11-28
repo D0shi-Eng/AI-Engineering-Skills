@@ -1,6 +1,6 @@
 ---
 name: dependency-security-audit
-description: "Audits third-party dependencies for vulnerabilities, malicious packages, license risk and supply-chain issues: SCA tools, SBOMs, reachability, pinning and provenance. Use when checking a project's dependencies for CVEs, generating an SBOM, evaluating a new package, or responding to a supply-chain advisory."
+description: "Audits third-party dependencies for vulnerabilities, malicious packages, license risk and supply-chain issues: SCA tools, SBOMs, reachability, pinning and provenance. Use when checking a project's dependencies for CVEs, generating an SBOM, evaluating a new package, or responding to a supply-chain advisory. Keywords: CVE, vulnerable packages, SBOM, supply chain, npm audit."
 ---
 
 # Dependency Security Audit

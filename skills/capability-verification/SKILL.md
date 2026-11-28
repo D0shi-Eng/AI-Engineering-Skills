@@ -1,6 +1,6 @@
 ---
 name: capability-verification
-description: "Verifies what tools, models, systems or libraries can actually do before relying on them: checking versions, documentation, feature support and running minimal probes. Use before using an unfamiliar tool or API, when claiming a system supports a feature, or when the user asks whether something is possible."
+description: "Verifies what tools, models, systems or libraries can actually do before relying on them: checking versions, documentation, feature support and running minimal probes. Use before using an unfamiliar tool or API, when claiming a system supports a feature, or when the user asks whether something is possible. Keywords: can it do, does it support, check feature support, verify capability."
 ---
 
 # Capability Verification

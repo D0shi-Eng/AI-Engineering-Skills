@@ -10,6 +10,7 @@
 ![Domains](https://img.shields.io/badge/domains-15-38bdf8?style=for-the-badge)
 ![Format](https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-a78bfa?style=for-the-badge)
 ![Validation](https://img.shields.io/badge/structural%20validation-PASS%20300%2F300-4ade80?style=for-the-badge)
+![Trigger eval](https://img.shields.io/badge/trigger%20accuracy%20(held--out%2C%20Haiku)-60%2F60-22d3ee?style=for-the-badge)
 
 [العربية](#-نظرة-عامة) · [English](#-english) · [الفهرس العربي](CATALOG-AR.md)
 
@@ -210,7 +211,8 @@ Compress-Archive -Path .\skills\rag-engineering -DestinationPath .\rag-engineeri
 ```text
 tools/
 ├── build_skills.py     # المولّد: يتحقق من المصدر ويبني SKILL.md ويحدّث الفهرس والبصمات
-└── skill-src/          # 15 ملف مصدر، ملف لكل فئة (D / S / C / P / O)
+├── skill-src/          # 15 ملف مصدر لكل فئة (D / S / C / P / O) + keywords.txt
+└── eval/               # تقييم دقة التفعيل (lexical / Claude) مع مجموعة محجوزة
 ```
 
 ```powershell
@@ -227,7 +229,12 @@ python tools/build_skills.py   # إعادة بناء الـ300 مهارة
 | العدد والأسماء ومطابقة الفهرس | **PASS** (300/300) |
 | صحة YAML (PyYAML) والتزام الوصف بحد 1024 حرفاً | **PASS** (300/300) |
 | تطابق SHA256 والحجم لكل ملف | **PASS** |
-| تقييم سلوكي داخل Claude (دقة التفعيل وجودة المهام) | **NOT_RUN** |
+| دقة التفعيل مع Claude Haiku على 60 طلباً محجوزاً | **PASS (60/60)** |
+| رفض الطلبات غير المناسبة (none) | **10/10** بعد إصلاح حالة واحدة |
+| دقة التفعيل اللفظية (BM25، أصعب اختبار) | dev 89.7% · held-out 55.0% |
+| جودة تنفيذ المهام مع المهارة وبدونها | **NOT_RUN** |
+
+التفاصيل والمنهجية في [tools/eval/README.md](tools/eval/README.md).
 
 المهارات تعليمات إجرائية. لا تضيف أدوات أو صلاحيات أو قدرات للنموذج، ولا تغني عن الاختبار الفعلي. مهارات الأمن مخصصة للأنظمة المصرّح لك بفحصها فقط. مهارات الأعمال تحليل، وليست استشارة قانونية أو مالية.
 
@@ -261,6 +268,6 @@ On Windows, use `Install-Skills.ps1` (validated, non-overwriting, `-WhatIf` supp
 - *Explicit:* `/systematic-debugging …` in Claude Code, or "use the threat-modeling skill …" anywhere.
 - *Tip:* install only the 20–60 skills you use. Descriptions are always in context; bodies load on demand.
 
-**Status:** structural validation passes for all 300 skills. Behavioral evaluation inside Claude (trigger accuracy, task uplift) has not been run yet; contributions with eval results are welcome.
+**Status:** structural validation passes for all 300 skills. Trigger evaluation: Claude Haiku picked the correct skill for **60/60** held-out prompts and rejected 10/10 off-topic prompts after one fix (see [tools/eval](tools/eval/README.md)). Task-quality uplift has not been measured yet.
 
 <div align="center"><sub>Built for engineers who want Claude to work with evidence, scope discipline and domain depth.</sub></div>

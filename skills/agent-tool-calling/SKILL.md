@@ -1,6 +1,6 @@
 ---
 name: agent-tool-calling
-description: "Designs and implements LLM tool use: tool schemas, descriptions, argument validation, error messages that help the model recover, parallel calls, structured outputs and tool-result handling. Use when defining tools or functions for an LLM, debugging wrong tool choices or bad arguments, or building reliable function-calling loops."
+description: "Designs and implements LLM tool use: tool schemas, descriptions, argument validation, error messages that help the model recover, parallel calls, structured outputs and tool-result handling. Use when defining tools or functions for an LLM, debugging wrong tool choices or bad arguments, or building reliable function-calling loops. Keywords: tool calling, function calling, tool schema, wrong tool, bad arguments, JSON schema tools."
 ---
 
 # Agent Tool Calling

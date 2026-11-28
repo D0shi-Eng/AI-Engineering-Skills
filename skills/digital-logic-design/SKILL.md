@@ -1,6 +1,6 @@
 ---
 name: digital-logic-design
-description: "Designs digital logic: Boolean algebra, combinational and sequential circuits, finite state machines, timing, hazards, and HDL implementation and simulation. Use when designing logic circuits or state machines, simplifying Boolean expressions, analyzing timing, or learning digital design fundamentals."
+description: "Designs digital logic: Boolean algebra, combinational and sequential circuits, finite state machines, timing, hazards, and HDL implementation and simulation. Use when designing logic circuits or state machines, simplifying Boolean expressions, analyzing timing, or learning digital design fundamentals. Keywords: logic gates, state machine, Boolean, flip-flops, digital circuit."
 ---
 
 # Digital Logic Design

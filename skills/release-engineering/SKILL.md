@@ -1,6 +1,6 @@
 ---
 name: release-engineering
-description: "Manages releases: versioning (SemVer), changelogs, release branches and tags, build reproducibility, artifact signing, release notes and staged rollouts. Use when preparing a release, setting up release automation, or tagging and publishing versions."
+description: "Manages releases: versioning (SemVer), changelogs, release branches and tags, build reproducibility, artifact signing, release notes and staged rollouts. Use when preparing a release, setting up release automation, or tagging and publishing versions. Keywords: release, version, tag, changelog, release notes, publish."
 ---
 
 # Release Engineering

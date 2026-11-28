@@ -1,6 +1,6 @@
 ---
 name: agent-skill-discovery
-description: "Helps agents find and select the right skills, tools or procedures: skill metadata and descriptions, retrieval over skill libraries, progressive disclosure and capability matching. Use when organizing many skills or tools for an agent, improving how an agent picks the right skill, or writing skill descriptions that trigger reliably."
+description: "Helps agents find and select the right skills, tools or procedures: skill metadata and descriptions, retrieval over skill libraries, progressive disclosure and capability matching. Use when organizing many skills or tools for an agent, improving how an agent picks the right skill, or writing skill descriptions that trigger reliably. Keywords: skill selection, skill descriptions, too many skills, picks wrong skill, tool discovery."
 ---
 
 # Agent Skill Discovery

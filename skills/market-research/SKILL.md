@@ -1,6 +1,6 @@
 ---
 name: market-research
-description: "Conducts market research: market sizing (TAM/SAM/SOM), segments, trends, customer needs, primary and secondary research and source-backed findings. Use when sizing a market, understanding customers and trends, or preparing research for a product or investment decision."
+description: "Conducts market research: market sizing (TAM/SAM/SOM), segments, trends, customer needs, primary and secondary research and source-backed findings. Use when sizing a market, understanding customers and trends, or preparing research for a product or investment decision. Keywords: market size, TAM, market research, industry, customers, trends."
 ---
 
 # Market Research

@@ -1,6 +1,6 @@
 ---
 name: mcp-server-engineering
-description: "Builds Model Context Protocol servers: tools, resources and prompts, transport (stdio, Streamable HTTP), schemas, authentication, error handling and security, using the official Python or TypeScript SDKs. Use when creating an MCP server to expose an API or local capability to Claude or other MCP clients, or debugging an MCP server."
+description: "Builds Model Context Protocol servers: tools, resources and prompts, transport (stdio, Streamable HTTP), schemas, authentication, error handling and security, using the official Python or TypeScript SDKs. Use when creating an MCP server to expose an API or local capability to Claude or other MCP clients, or debugging an MCP server. Keywords: MCP server, Model Context Protocol, expose tools to Claude, FastMCP, connect API to Claude."
 ---
 
 # MCP Server Engineering

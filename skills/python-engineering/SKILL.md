@@ -1,6 +1,6 @@
 ---
 name: python-engineering
-description: "Writes production-grade Python: project layout, packaging with pyproject.toml and uv/pip, typing with mypy/pyright, ruff, pytest, async, performance and C-extension boundaries. Use when writing, reviewing, packaging, typing, testing or speeding up Python code, or setting up a Python project and virtual environment."
+description: "Writes production-grade Python: project layout, packaging with pyproject.toml and uv/pip, typing with mypy/pyright, ruff, pytest, async, performance and C-extension boundaries. Use when writing, reviewing, packaging, typing, testing or speeding up Python code, or setting up a Python project and virtual environment. Keywords: Python, pip, uv, venv, pytest, mypy, ruff, pyproject, typing, packaging, script."
 ---
 
 # Python Engineering

@@ -1,6 +1,6 @@
 ---
 name: api-security
-description: "Secures APIs: authentication, object- and function-level authorization, input validation, rate limiting, mass assignment protection, CORS, logging and OWASP API Top 10 testing. Use when designing or reviewing API security, protecting endpoints from abuse, or testing an API for vulnerabilities in an authorized scope."
+description: "Secures APIs: authentication, object- and function-level authorization, input validation, rate limiting, mass assignment protection, CORS, logging and OWASP API Top 10 testing. Use when designing or reviewing API security, protecting endpoints from abuse, or testing an API for vulnerabilities in an authorized scope. Keywords: API abuse, rate limiting, BOLA, API protection, CORS, API keys."
 ---
 
 # API Security

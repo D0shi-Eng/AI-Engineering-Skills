@@ -1,6 +1,6 @@
 ---
 name: cpp-engineering
-description: "Writes modern C++ (C++17/20/23): RAII, smart pointers, move semantics, templates and concepts, STL algorithms, CMake builds, sanitizers and undefined-behavior avoidance. Use when writing, reviewing or debugging C++ code, setting up CMake, fixing crashes or memory bugs, or modernizing older C++."
+description: "Writes modern C++ (C++17/20/23): RAII, smart pointers, move semantics, templates and concepts, STL algorithms, CMake builds, sanitizers and undefined-behavior avoidance. Use when writing, reviewing or debugging C++ code, setting up CMake, fixing crashes or memory bugs, or modernizing older C++. Keywords: C++, CMake, smart pointers, RAII, templates, STL, sanitizers, undefined behavior, modern C++."
 ---
 
 # C++ Engineering

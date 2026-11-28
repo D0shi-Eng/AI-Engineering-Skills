@@ -1,6 +1,6 @@
 ---
 name: state-space-models
-description: "Works with state space sequence models (S4, Mamba/Mamba-2, RWKV, hybrid SSM-attention): selective scans, recurrence vs convolution modes, long-context efficiency and their trade-offs against transformers. Use when evaluating or implementing SSM/linear-recurrent architectures, building hybrid models, or comparing them with attention for long sequences."
+description: "Works with state space sequence models (S4, Mamba/Mamba-2, RWKV, hybrid SSM-attention): selective scans, recurrence vs convolution modes, long-context efficiency and their trade-offs against transformers. Use when evaluating or implementing SSM/linear-recurrent architectures, building hybrid models, or comparing them with attention for long sequences. Keywords: Mamba, SSM, S4, RWKV, linear recurrent, long sequences, alternative to attention."
 ---
 
 # State-Space Models

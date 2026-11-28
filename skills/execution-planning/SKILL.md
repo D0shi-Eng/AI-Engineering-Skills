@@ -1,6 +1,6 @@
 ---
 name: execution-planning
-description: "Creates executable plans: steps, sequencing, resources, checkpoints, verification gates, risks and rollback points for technical work. Use when preparing to implement a feature, migration or project, or when the user asks for a step-by-step plan before execution."
+description: "Creates executable plans: steps, sequencing, resources, checkpoints, verification gates, risks and rollback points for technical work. Use when preparing to implement a feature, migration or project, or when the user asks for a step-by-step plan before execution. Keywords: plan, step-by-step plan, implementation plan, roadmap for task, checkpoints."
 ---
 
 # Execution Planning

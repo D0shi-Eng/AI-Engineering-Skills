@@ -1,6 +1,6 @@
 ---
 name: shader-programming
-description: "Writes GPU shaders in HLSL, GLSL, WGSL and Metal: vertex, fragment and compute shaders, lighting, post-processing, precision and performance. Use when writing or debugging shaders, building rendering effects, porting shaders between APIs, or optimizing GPU frame time."
+description: "Writes GPU shaders in HLSL, GLSL, WGSL and Metal: vertex, fragment and compute shaders, lighting, post-processing, precision and performance. Use when writing or debugging shaders, building rendering effects, porting shaders between APIs, or optimizing GPU frame time. Keywords: shader, HLSL, GLSL, WGSL, fragment shader, vertex shader, rendering effect, graphics, bloom."
 ---
 
 # Shader Programming

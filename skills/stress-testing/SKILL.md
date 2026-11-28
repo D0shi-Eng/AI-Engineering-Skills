@@ -1,6 +1,6 @@
 ---
 name: stress-testing
-description: "Stress-tests systems beyond normal load to find breaking points: resource exhaustion, degradation behavior, recovery and limits, under explicit authorization and safety bounds. Use when the user explicitly asks to find capacity limits or failure behavior under extreme load, and has authorized resource-intensive testing."
+description: "Stress-tests systems beyond normal load to find breaking points: resource exhaustion, degradation behavior, recovery and limits, under explicit authorization and safety bounds. Use when the user explicitly asks to find capacity limits or failure behavior under extreme load, and has authorized resource-intensive testing. Keywords: stress test, breaking point, overload, extreme load, limits."
 ---
 
 # Stress Testing

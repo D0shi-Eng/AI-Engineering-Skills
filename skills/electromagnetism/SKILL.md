@@ -1,6 +1,6 @@
 ---
 name: electromagnetism
-description: "Solves electromagnetism problems: Maxwell's equations, electrostatics, magnetostatics, waves, circuits, boundary conditions and computational EM. Use when solving field problems, analyzing circuits and waves, or explaining EM concepts."
+description: "Solves electromagnetism problems: Maxwell's equations, electrostatics, magnetostatics, waves, circuits, boundary conditions and computational EM. Use when solving field problems, analyzing circuits and waves, or explaining EM concepts. Keywords: electric field, magnetic field, Maxwell, circuits, waves, charge."
 ---
 
 # Electromagnetism

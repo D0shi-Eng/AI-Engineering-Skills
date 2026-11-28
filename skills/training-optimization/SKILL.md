@@ -1,6 +1,6 @@
 ---
 name: training-optimization
-description: "Speeds up and stabilizes model training: mixed precision (bf16/fp16), gradient accumulation and checkpointing, compiled models, efficient data loading, optimizer and LR schedule tuning, and throughput profiling. Use when training is slow, runs out of memory, is unstable, or needs better GPU utilization."
+description: "Speeds up and stabilizes model training: mixed precision (bf16/fp16), gradient accumulation and checkpointing, compiled models, efficient data loading, optimizer and LR schedule tuning, and throughput profiling. Use when training is slow, runs out of memory, is unstable, or needs better GPU utilization. Keywords: slow training, GPU utilization, mixed precision, bf16, data loader, speed up training, OOM in training."
 ---
 
 # Training Optimization

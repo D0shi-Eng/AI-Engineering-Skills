@@ -1,6 +1,6 @@
 ---
 name: bash-engineering
-description: "Writes safe, portable shell scripts for Bash and POSIX sh: strict mode, quoting, argument parsing, traps, error handling and ShellCheck-clean code. Use when writing or fixing shell scripts, automating Linux/macOS/Git Bash tasks, debugging quoting or word-splitting bugs, or making scripts portable."
+description: "Writes safe, portable shell scripts for Bash and POSIX sh: strict mode, quoting, argument parsing, traps, error handling and ShellCheck-clean code. Use when writing or fixing shell scripts, automating Linux/macOS/Git Bash tasks, debugging quoting or word-splitting bugs, or making scripts portable. Keywords: bash, shell script, sh, Linux script, ShellCheck, quoting, terminal automation, zsh."
 ---
 
 # Bash Engineering

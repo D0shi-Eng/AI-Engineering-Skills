@@ -1,6 +1,6 @@
 ---
 name: secrets-management
-description: "Manages secrets safely: detection of leaked secrets, vaults and secret managers, environment injection, rotation, least privilege and removal from git history. Use when handling API keys, passwords or tokens in code or config, setting up a secret store, or responding to a leaked secret."
+description: "Manages secrets safely: detection of leaked secrets, vaults and secret managers, environment injection, rotation, least privilege and removal from git history. Use when handling API keys, passwords or tokens in code or config, setting up a secret store, or responding to a leaked secret. Keywords: secret, API key, leaked key, password in code, vault, .env, rotate credentials."
 ---
 
 # Secrets Management

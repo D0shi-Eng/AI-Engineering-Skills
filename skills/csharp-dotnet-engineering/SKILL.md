@@ -1,6 +1,6 @@
 ---
 name: csharp-dotnet-engineering
-description: "Builds C#/.NET applications: modern C# features, nullable reference types, async/await, dependency injection, ASP.NET Core, EF Core, WPF/WinUI, testing and performance. Use when writing or reviewing C# code, building .NET services or Windows desktop apps, fixing async deadlocks or null reference issues, or upgrading .NET versions."
+description: "Builds C#/.NET applications: modern C# features, nullable reference types, async/await, dependency injection, ASP.NET Core, EF Core, WPF/WinUI, testing and performance. Use when writing or reviewing C# code, building .NET services or Windows desktop apps, fixing async deadlocks or null reference issues, or upgrading .NET versions. Keywords: C#, .NET, ASP.NET Core, Entity Framework, async await, NuGet, dotnet, Blazor, WPF."
 ---
 
 # C#/.NET Engineering

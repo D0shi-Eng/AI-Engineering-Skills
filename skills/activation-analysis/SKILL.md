@@ -1,6 +1,6 @@
 ---
 name: activation-analysis
-description: "Captures and analyzes neural network activations: hooks, statistics, outliers, dead units, representation similarity (CKA), clustering and dimensionality reduction. Use when inspecting what layers represent, debugging training instability or quantization outliers, comparing models' internal representations, or extracting features."
+description: "Captures and analyzes neural network activations: hooks, statistics, outliers, dead units, representation similarity (CKA), clustering and dimensionality reduction. Use when inspecting what layers represent, debugging training instability or quantization outliers, comparing models' internal representations, or extracting features. Keywords: activations, hidden states, hooks, outliers, layer outputs, representations, CKA, probes."
 ---
 
 # Activation Analysis

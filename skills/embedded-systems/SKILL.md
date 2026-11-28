@@ -1,6 +1,6 @@
 ---
 name: embedded-systems
-description: "Develops embedded firmware: microcontrollers (ARM Cortex-M, ESP32, AVR, RISC-V), RTOS, peripherals (GPIO, UART, SPI, I2C), interrupts, low power, memory constraints and hardware-in-the-loop testing. Use when writing or debugging firmware, interfacing sensors, using FreeRTOS/Zephyr, or optimizing embedded memory and power."
+description: "Develops embedded firmware: microcontrollers (ARM Cortex-M, ESP32, AVR, RISC-V), RTOS, peripherals (GPIO, UART, SPI, I2C), interrupts, low power, memory constraints and hardware-in-the-loop testing. Use when writing or debugging firmware, interfacing sensors, using FreeRTOS/Zephyr, or optimizing embedded memory and power. Keywords: microcontroller, firmware, ESP32, Arduino, STM32, RTOS, sensors, I2C, SPI."
 ---
 
 # Embedded Systems

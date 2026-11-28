@@ -1,6 +1,6 @@
 ---
 name: scientific-validation
-description: "Validates scientific results: reproducing analyses, checking assumptions, robustness and sensitivity analyses, independent replication and error analysis. Use when checking whether a result holds, validating a model or analysis, or reviewing claims before publication."
+description: "Validates scientific results: reproducing analyses, checking assumptions, robustness and sensitivity analyses, independent replication and error analysis. Use when checking whether a result holds, validating a model or analysis, or reviewing claims before publication. Keywords: validate results, reproduce analysis, robustness, does it hold up."
 ---
 
 # Scientific Validation

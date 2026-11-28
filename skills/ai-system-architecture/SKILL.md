@@ -1,6 +1,6 @@
 ---
 name: ai-system-architecture
-description: "Designs end-to-end AI systems: model selection, retrieval, tools, orchestration, guardrails, evaluation, serving, cost and latency budgets, and observability. Use when architecting an LLM-powered product or local AI platform, choosing between prompting, RAG, fine-tuning or agents, or reviewing an AI system's design for reliability and cost."
+description: "Designs end-to-end AI systems: model selection, retrieval, tools, orchestration, guardrails, evaluation, serving, cost and latency budgets, and observability. Use when architecting an LLM-powered product or local AI platform, choosing between prompting, RAG, fine-tuning or agents, or reviewing an AI system's design for reliability and cost. Keywords: AI product architecture, LLM app design, assistant architecture, guardrails, AI platform, local AI, AI stack."
 ---
 
 # AI System Architecture

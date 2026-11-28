@@ -18,6 +18,21 @@
       "sha256": "072051c2f97da81cea58c174258188f4bf457ee2f769e2203d42116a5b9708c8"
     },
     {
+      "path": ".serena/.gitignore",
+      "bytes": 28,
+      "sha256": "441f89b8bba2252c9f7797ebc2fca741b760712e1c8261a7ad5c282175dd52f2"
+    },
+    {
+      "path": ".serena/project.local.yml",
+      "bytes": 402,
+      "sha256": "7b5753e9fcf8348db026f8d23ff601b1cf90d9543532fe979f31650e27b15d2b"
+    },
+    {
+      "path": ".serena/project.yml",
+      "bytes": 11221,
+      "sha256": "beb2cb88cf4612511cd88a43b6e7e3236ed014297451afc5b4cf20b3aa7378ae"
+    },
+    {
       "path": "assets/architecture.svg",
       "bytes": 11956,
       "sha256": "94945320ec373effd394c67f619b536d561d3bbff0c9b38860bdf0659e186d59"
@@ -34,18 +49,38 @@
     },
     {
       "path": "graphify-out/.graphify_labels.json",
-      "bytes": 10162,
-      "sha256": "acc8290d72f489020fe8b91e6ea3448a0837ee5ecbecd42abb214eb7be401cb8"
+      "bytes": 10183,
+      "sha256": "02844d2d54e4fe24619aff32d6ba32b79d2d108e4f31e6b28d657275a3a917c1"
     },
     {
       "path": "graphify-out/.graphify_labels.json.sig",
-      "bytes": 8098,
-      "sha256": "bd29153a644f8832d9ea9f9c44c1a3c0b697f65d0591f4fb9e5a72e152a41918"
+      "bytes": 8125,
+      "sha256": "a37408258eb176cdfa34555b6578c3536f5fecce9ab7ccc95daf06437ce49f64"
     },
     {
       "path": "graphify-out/.graphify_root",
       "bytes": 1,
       "sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8"
+    },
+    {
+      "path": "graphify-out/2026-11-29/.graphify_labels.json",
+      "bytes": 10162,
+      "sha256": "acc8290d72f489020fe8b91e6ea3448a0837ee5ecbecd42abb214eb7be401cb8"
+    },
+    {
+      "path": "graphify-out/2026-11-29/graph.json",
+      "bytes": 1802993,
+      "sha256": "17848bf066ffdb4eb406d350e442ec58c6fc492d860196651cd13933a532c911"
+    },
+    {
+      "path": "graphify-out/2026-11-29/GRAPH_REPORT.md",
+      "bytes": 55515,
+      "sha256": "cece0578b67e7b123c173e62c671ffc1394b4a311a8e5f356e702f61e31c374c"
+    },
+    {
+      "path": "graphify-out/2026-11-29/manifest.json",
+      "bytes": 61377,
+      "sha256": "32bf571cd6e9283de9ba820a35f794f72caa55c9ca4a3e7dc9c6096d46ac9998"
     },
     {
       "path": "graphify-out/cache/ast/v0.9.53-s2/006bff1773b74473d02524e161569921d3ca985c493e718d6bbef1f81ea2c76e.json",
@@ -608,6 +643,11 @@
       "sha256": "ae4bc517b5fa04401355fc354999a2ee66e50adcddd4e8285d3c379343ca39a2"
     },
     {
+      "path": "graphify-out/cache/ast/v0.9.53-s2/5d141e22bc8567bb73a21075e01cfe8eb820b421388a7af9d03f95407959fd34.json",
+      "bytes": 14402,
+      "sha256": "a29316b6d622d1166bf053f23c8374ed7fae95188c0cc646b08e27712dd25b17"
+    },
+    {
       "path": "graphify-out/cache/ast/v0.9.53-s2/5d33945b32be2da01b9e088b1381375c4101e6f942c9b7e5d6a73bc152b93ef4.json",
       "bytes": 3853,
       "sha256": "e80370028c3b0ecab0cc4059e72c634f7f3a20f05cbd5e325271769cb31e6908"
@@ -828,6 +868,11 @@
       "sha256": "1fbdf4f0c3b15d949a4ef3cc895e3f1b71d2a25c23b0cb1a1ae526b66bb951bc"
     },
     {
+      "path": "graphify-out/cache/ast/v0.9.53-s2/7ef26298d4f75df7b760bca8c53ce9554e270d248f84446fa7450c9fa4947ee6.json",
+      "bytes": 22863,
+      "sha256": "8217af360658a5eb5b6953d3a41ae420bed8ef802ace7d5cf13f6b4c706e6384"
+    },
+    {
       "path": "graphify-out/cache/ast/v0.9.53-s2/808ffd26e727e4bee6eeb9ce67a355714058a6d0a07ca1b51a90f5eadfd95b40.json",
       "bytes": 3634,
       "sha256": "3fe435e28a0d4062df10afaf6af5c1b6c5ce7bb3d0046c5803f8b3646ec22475"
@@ -991,6 +1036,11 @@
       "path": "graphify-out/cache/ast/v0.9.53-s2/9bb8fb40c7b7a45ed64bf823d3b541e7fcd3984a59b1ecc9b9c1400894e4b871.json",
       "bytes": 3587,
       "sha256": "45cff5bde115d8b1d5e8f9f15eeb7489171ddac379d97b17d3c39bd00a48e691"
+    },
+    {
+      "path": "graphify-out/cache/ast/v0.9.53-s2/9c03e89f5c4d81cb166711f75492c41bdb8c54105c8f741a863f7bd7fed42908.json",
+      "bytes": 17391,
+      "sha256": "3775b5cfc1d9d7ec0dd74a1748461feb6d89242164c9c846c76d79623c6882f5"
     },
     {
       "path": "graphify-out/cache/ast/v0.9.53-s2/9c767709bb95abe65cc407385817194441f462f2d06944a0e544a9f7ca753dfc.json",
@@ -1579,28 +1629,28 @@
     },
     {
       "path": "graphify-out/cache/stat-index.json",
-      "bytes": 80194,
-      "sha256": "b124f4c6fa74439eaf4f8beef7e69fa0a4c5e100e20c687fb16e1fc4750a9914"
+      "bytes": 82075,
+      "sha256": "d317e0530155a0324ee09a773720c5b43e881b6c57161a51e890fc4340e23b2f"
     },
     {
       "path": "graphify-out/graph.html",
-      "bytes": 1510033,
-      "sha256": "dba3a550b54786f47b0f7d70f36b73152b93c988834b464028f8c671a878bbed"
+      "bytes": 1529881,
+      "sha256": "dfc8ef28ca020c9f07aac497be776d42e1dc88c8676a7ebd0f70a6e4eb0a059c"
     },
     {
       "path": "graphify-out/graph.json",
-      "bytes": 1802993,
-      "sha256": "17848bf066ffdb4eb406d350e442ec58c6fc492d860196651cd13933a532c911"
+      "bytes": 1825503,
+      "sha256": "c56c4c4db581ed0f97339568b4585a38b0a5707fb08c9105eef6d084cca21687"
     },
     {
       "path": "graphify-out/GRAPH_REPORT.md",
-      "bytes": 55515,
-      "sha256": "cece0578b67e7b123c173e62c671ffc1394b4a311a8e5f356e702f61e31c374c"
+      "bytes": 56139,
+      "sha256": "84401806ade17add87ff171b18056a81317a656d8070381d280886370a9bdb8b"
     },
     {
       "path": "graphify-out/manifest.json",
-      "bytes": 61377,
-      "sha256": "32bf571cd6e9283de9ba820a35f794f72caa55c9ca4a3e7dc9c6096d46ac9998"
+      "bytes": 62935,
+      "sha256": "95b6059003fe29c7407388f288b4038ae15238f5f96bf489d736646359d91b99"
     },
     {
       "path": "Install-Skills.ps1",
@@ -1609,1518 +1659,1563 @@
     },
     {
       "path": "README.md",
-      "bytes": 17640,
-      "sha256": "10b4718760b485ccd4ba3ed3955087988e9943a598b1a32636e349174e4c56a5"
+      "bytes": 18631,
+      "sha256": "2e08acd51b5a3e79f1d72deb2ba43861d848995921a7ebe942e403dbf86a4ca6"
     },
     {
       "path": "skills/ablation-study/SKILL.md",
-      "bytes": 1744,
-      "sha256": "4cf1676d565e08711553a0a87444b448030706116220849924e8ca0156543999"
+      "bytes": 1828,
+      "sha256": "93e7094f70b9d5580f65653b50e0a1656487f2dab37198651cb0299588f92198"
     },
     {
       "path": "skills/accessibility-engineering/SKILL.md",
-      "bytes": 1702,
-      "sha256": "4c39c5ef7718036d80adf82696a0ed77ad06cba0d2ef81ff91b19f119cd90de1"
+      "bytes": 1785,
+      "sha256": "e28939320993856f66c7de60e5c49d1cb26c1121945f8b88df402a652540b769"
     },
     {
       "path": "skills/activation-analysis/SKILL.md",
-      "bytes": 1873,
-      "sha256": "5c05cfab0a02f00a81e084e336ad9faa145eb4ab9cdf056d7bd7693bfc163d26"
+      "bytes": 1973,
+      "sha256": "e93d485889ca86be2adec72aeeb59213f4192b1e5a8e138bd41534afb14a3e7b"
     },
     {
       "path": "skills/advanced-calculus/SKILL.md",
-      "bytes": 1663,
-      "sha256": "1839a74568f51c5e729c12f5e41181bffdf1a8f45069c458d937b235b7dc8233"
+      "bytes": 1743,
+      "sha256": "b8c49fc7319d90d5f56553b67e4b93463e5ba60e5711f5c2edb82a72bccc5629"
     },
     {
       "path": "skills/adversarial-review/SKILL.md",
-      "bytes": 1623,
-      "sha256": "600e457d3f8dc1a23a8e07ae9518c4e914a5c472cbfac6c1ad3dc46c8736cb62"
+      "bytes": 1707,
+      "sha256": "2699dc60340826225948dc5197a491ad6c58663d179cc65d380696347ebf01a2"
     },
     {
       "path": "skills/agent-architecture/SKILL.md",
-      "bytes": 2097,
-      "sha256": "380742a14d9909e72d8753fd33bbfe817337937e39d532d73df1c47fcbafe55c"
+      "bytes": 2181,
+      "sha256": "660a53e3a2216dca02f2ff3248292b06325ea07d0221477c3ed4d2fc44526338"
     },
     {
       "path": "skills/agent-communication/SKILL.md",
-      "bytes": 1732,
-      "sha256": "6f93bb940926f1fe9b182715d685874cfbc38fabe43badc45c846807feabfea2"
+      "bytes": 1818,
+      "sha256": "dda53e9feb080c6a0f81fef4e6388d6fe33f755721e7bbf76f2008d04ff1178b"
     },
     {
       "path": "skills/agent-context-engineering/SKILL.md",
-      "bytes": 1918,
-      "sha256": "74dadf500d38ebe1f56878098bb912617996391e7cc2acf8188be2f07b500c0e"
+      "bytes": 2018,
+      "sha256": "a5e661a052eb4ac28aee465b27f2f9c152ed11b6cac2f8acc88e9b922522db40"
     },
     {
       "path": "skills/agent-delegation/SKILL.md",
-      "bytes": 1893,
-      "sha256": "fc9822658f1da6755c6bc5b2b646db42d7a26e2cadd778b803bd3dbc8144d285"
+      "bytes": 1993,
+      "sha256": "83bb9161fa4f808ba8738d5ba6fcbbd5a1fb0d83f712fbd7a6f917c446b2adba"
     },
     {
       "path": "skills/agent-evaluation/SKILL.md",
-      "bytes": 1785,
-      "sha256": "e623e02b4e9948fb8e44af428685ba2134ed74bf1e6b2a0e1f2badb69104c6b8"
+      "bytes": 1887,
+      "sha256": "f4cecc4f2d7e172405d4001f0a23aa5a9ed812429192676f12d98b49196f596c"
     },
     {
       "path": "skills/agent-feedback-loops/SKILL.md",
-      "bytes": 1758,
-      "sha256": "a74daa1e30c541f0d747019b9fc2d2b3e5d3f600a48d1e27a1b672208116e8bc"
+      "bytes": 1849,
+      "sha256": "c8e97698b79e19c66f604b39d19146a2cca3076070d50aa4c67ee18713bbc2d0"
     },
     {
       "path": "skills/agent-harness-engineering/SKILL.md",
-      "bytes": 1809,
-      "sha256": "748eb3d6938f262e3b38229b001a3a5f4c82d273cc85cc79e9644da293f9c147"
+      "bytes": 1896,
+      "sha256": "8dd71914212569c9485a0ef96ce3f81c559277ccac19b444fa0a859da299ca03"
     },
     {
       "path": "skills/agent-memory-engineering/SKILL.md",
-      "bytes": 1874,
-      "sha256": "29bb3eb8593b0ad2276f5a8330cbcb3d6a05d40cf867f54576510f65d50d6a2d"
+      "bytes": 1966,
+      "sha256": "654ea8ad892cf2c3f45c12ea034b589a9c54a2b08bbd489460f3d5ebbd20229f"
     },
     {
       "path": "skills/agent-orchestration/SKILL.md",
-      "bytes": 1892,
-      "sha256": "a9b05d0ca187608a36ec2e92733ac66425e6b28471c4f538af582c3423cb7dd8"
+      "bytes": 1992,
+      "sha256": "0c05eff8486f72820374449b47ea17767bf94f9eb88e40021e559c8de8bde2b6"
     },
     {
       "path": "skills/agent-permission-management/SKILL.md",
-      "bytes": 1778,
-      "sha256": "1a4c683dc60034365f0843da9aeb40f2a1efa20d9076bdc36a7b58fc2b710979"
+      "bytes": 1873,
+      "sha256": "9e80c814a70105e9566c5184ea9ef7f02dfc9e88ee971a75ee06e0ffb6485145"
     },
     {
       "path": "skills/agent-recovery/SKILL.md",
-      "bytes": 1749,
-      "sha256": "33765b656f51bfd1b3ee7ca52dbbed4e3ac43cb83f0790a15b82bc9bf41daa3c"
+      "bytes": 1837,
+      "sha256": "b7daa4698bbd786d7467edb923e2bfdd0cb720e6bd1dd28f362b4f261fc50694"
     },
     {
       "path": "skills/agent-reward-systems/SKILL.md",
-      "bytes": 1788,
-      "sha256": "22c26f0bcf3e3a019be0ed6b7e9456331747b2293e86688ea1aba257bf73b79e"
+      "bytes": 1865,
+      "sha256": "d5548dc00e5168d370749cf77ad93c6fe3ec1b4b9c573bc243a7cf3e03df0bf0"
     },
     {
       "path": "skills/agent-sandboxing/SKILL.md",
-      "bytes": 1786,
-      "sha256": "c244edc1854d0a0c52b6783c7c020a9018284f3b04d99eba5f576d254aeb0c9f"
+      "bytes": 1871,
+      "sha256": "8b9683afc00ef059360ae25268663bada106306773fd70d05bd0d388942de1d8"
     },
     {
       "path": "skills/agent-skill-discovery/SKILL.md",
-      "bytes": 2004,
-      "sha256": "1aca55cb25f13edca264ae0a9934cd4f7b5704aa7107f2ca974f1f0b543dc6a7"
+      "bytes": 2103,
+      "sha256": "6cb51c2398bec2b54cedf234ed107d4b86efae3825d2991084702a919ae4aae8"
     },
     {
       "path": "skills/agent-state-management/SKILL.md",
-      "bytes": 1780,
-      "sha256": "409b54130f362185477bddb270988054a592a05419c1050f4b10e8875bf9a481"
+      "bytes": 1872,
+      "sha256": "b609b1ec540b24ff3ff7cbdd2729f1128fc9c763784bdbc84f618e532e9402bb"
     },
     {
       "path": "skills/agent-task-planning/SKILL.md",
-      "bytes": 1744,
-      "sha256": "751f447a2c0cffda8cb5fce18367f1a9c1638d2859ba6b47b397ee7492f5a992"
+      "bytes": 1836,
+      "sha256": "65901caabfd42a9c87857ddbaac814320412b63a58f18508be47308c6a8dc12b"
     },
     {
       "path": "skills/agent-tool-calling/SKILL.md",
-      "bytes": 1964,
-      "sha256": "61107f9e360d9a466ec6baf416747160a5cdd84d014449d1dd539d1de149f026"
+      "bytes": 2065,
+      "sha256": "e831ca051ed733b6c328e2d40ab7eda3c18f1451d2183cfadcfb8934ba2b46a2"
     },
     {
       "path": "skills/agent-verification/SKILL.md",
-      "bytes": 1804,
-      "sha256": "3196effde86419bb745cdc2d822c57b05179f27206a3d39fb4c5396f6896b79b"
+      "bytes": 1892,
+      "sha256": "3b4f7b36502441960bf0ae61c8c40b99f0023acc9fd825fcff3393fc14633b31"
     },
     {
       "path": "skills/ai-security-audit/SKILL.md",
-      "bytes": 1842,
-      "sha256": "6a43c7322a6499b4b6ed767057f6cf7c0f6b447da4efdbaf1ac6f5fff86af272"
+      "bytes": 1921,
+      "sha256": "0c1a2d56d86e364ac4131ce89613dab428550084c38cabcac2a4f9260bf4b4a7"
     },
     {
       "path": "skills/ai-system-architecture/SKILL.md",
-      "bytes": 2198,
-      "sha256": "1d6d2b385727e7a21c6937baa11e2dea6b94e8813ee046c3115348822851b64d"
+      "bytes": 2318,
+      "sha256": "d6d8940173f732d0fc3cb51a375e00a90d286e71b8eab198b65bc052bb32f107"
     },
     {
       "path": "skills/animation-engineering/SKILL.md",
-      "bytes": 1626,
-      "sha256": "9142083dd84ddab0320e5602eaa2d53caf7f76a1d9375487c8d5b975bd437e6f"
+      "bytes": 1713,
+      "sha256": "aaf873f467d0f8b8dde21a8d924dcef704195a75290accfe5093b8f0bac056dc"
     },
     {
       "path": "skills/anti-hallucination/SKILL.md",
-      "bytes": 1895,
-      "sha256": "36096c839f2d8433d79910e27813836751a2bac3076b7be1753967c60ce8e6d1"
+      "bytes": 1991,
+      "sha256": "c011858c0abb3fc512296bd0c0774cdd6cf001a3e1c8518dea03846e1f423ce8"
     },
     {
       "path": "skills/api-engineering/SKILL.md",
-      "bytes": 2227,
-      "sha256": "719d8ef3706d1282e2cb84c9da8dbc7987f800d1c9749a97f3ed6d0a440d1d39"
+      "bytes": 2341,
+      "sha256": "b102f09412f67ac49455a9d80d64228831eeae7376bd81c55ae9ba204dd9da76"
     },
     {
       "path": "skills/api-security/SKILL.md",
-      "bytes": 1748,
-      "sha256": "07cce8913d2ce67cde4109b30699586f861f6d4862fd0fcbb45e136ae79315bc"
+      "bytes": 1822,
+      "sha256": "e181448b8874cf23af8590800316240f72be46a7543a51ef470b732e7efbe493"
     },
     {
       "path": "skills/application-security/SKILL.md",
-      "bytes": 1739,
-      "sha256": "f9ba91a448410e6863a09b22b10153141de8f39403f39409a251807f014469c2"
+      "bytes": 1805,
+      "sha256": "dcbb795455e13ab54aa74a99b0decc0294bd33642f1198d39148877dbb334c2b"
     },
     {
       "path": "skills/arabic-professional-writing/SKILL.md",
-      "bytes": 1797,
-      "sha256": "74ed1c62590ef12b34896bdfdf8521a305f38694519b54de1137743065498a69"
+      "bytes": 1890,
+      "sha256": "fc4342e35266b09e5261434d70f4f33540da6e91dc46ad37609dfee90bcf42aa"
     },
     {
       "path": "skills/architecture-integrity/SKILL.md",
-      "bytes": 1602,
-      "sha256": "28bae34838874cd386a6cae26d37d36e63efb24970085c39ace96856d35a867a"
+      "bytes": 1679,
+      "sha256": "40d8d9c9141669da914d8f1e88dc71e0328bba6b842b4386df637ca3168c2598"
     },
     {
       "path": "skills/architecture-review/SKILL.md",
-      "bytes": 1797,
-      "sha256": "deb935d46a78feda679945de54dedf311b5dd12e23de001514eccf0652119153"
+      "bytes": 1884,
+      "sha256": "16566fe39ac21082ddc0e4c2cf81e11e656843e90ea8ad2eb9ef12aa2fe529cc"
     },
     {
       "path": "skills/assembly-programming/SKILL.md",
-      "bytes": 1984,
-      "sha256": "d149548b12396ac41053cfff3737d7e430780418739777e62542ee18c1db3f54"
+      "bytes": 2094,
+      "sha256": "edceb2b68995bca2d33f608df19e186ccf2b9988d5a7b171fa23693f7cfd7f96"
     },
     {
       "path": "skills/attention-mechanisms/SKILL.md",
-      "bytes": 2052,
-      "sha256": "30973a79754049eff244c6c3e043b142f1e90c16829aa469193e4a607e82d02b"
+      "bytes": 2164,
+      "sha256": "75f1bc1bbcb58cc231159ed1cf0fe2d2b9974f1b913a1b7905a8143106305270"
     },
     {
       "path": "skills/audio-generation/SKILL.md",
-      "bytes": 1606,
-      "sha256": "2d09225042f8e9e321529c10333fbc17d432ef45a85b09ebc26b7b6de150dfaa"
+      "bytes": 1668,
+      "sha256": "b6bbe83912e0a0af04adb0758bf259c1a51004c8ac9609890055b23180ab592d"
     },
     {
       "path": "skills/audio-video-synchronization/SKILL.md",
-      "bytes": 1640,
-      "sha256": "d99cda1b5d327d5037a9e09cbf259b8a8b81c0698df62c2304cfbcbf7fbf6de5"
+      "bytes": 1699,
+      "sha256": "aab13d35e5ed80166198c246a0b7939895b9ad389fd525da77b05044e5cbd807"
     },
     {
       "path": "skills/authentication-engineering/SKILL.md",
-      "bytes": 1804,
-      "sha256": "89e0fdc84ee1236d8a08bb312ed6e1ca8dbdab7f0c6088f6373e5185cb679246"
+      "bytes": 1890,
+      "sha256": "d857bae1588fe04ce0cf1bb0fe062a2b9dac37ea0787591de3e928b594fa03e7"
     },
     {
       "path": "skills/authorization-engineering/SKILL.md",
-      "bytes": 1741,
-      "sha256": "638fff6c8bfd8b078e9a0436efb8be982a3befd9ac223c1c69ca0a985c2b1daf"
+      "bytes": 1824,
+      "sha256": "16864317533a63c23b71fa7b34a1b797473c12f4f49d78c3210628c6403a5d1d"
     },
     {
       "path": "skills/autonomous-task-execution/SKILL.md",
-      "bytes": 1675,
-      "sha256": "f10d6875e87359f29cb80bb27a1ef9ee0b37ea4428753b1d4e34850d84a7cb4f"
+      "bytes": 1760,
+      "sha256": "8e6a61ff34df7dfbfc286dd553d09328b22de4d9b79c81adbd403890de9def68"
     },
     {
       "path": "skills/bash-engineering/SKILL.md",
-      "bytes": 1872,
-      "sha256": "bb7e163b9520177d88e965afe99998380a53b489a96f6484fb6b94dbafb426a0"
+      "bytes": 1967,
+      "sha256": "46ef8399ae81d3b5a779669432aefb47dc09755036312b99b34fd7d6b58a038d"
     },
     {
       "path": "skills/brand-identity-design/SKILL.md",
-      "bytes": 1522,
-      "sha256": "7c8393d55b85c509b21e994bff6057c87a5833cb5f7fb4bbb30d80c39f3efbd4"
+      "bytes": 1592,
+      "sha256": "364b39520203b97ad69519f0901bf375946430a77c2775245234a0ceedacaf9c"
     },
     {
       "path": "skills/business-model-design/SKILL.md",
-      "bytes": 1581,
-      "sha256": "c01d4969ee02fec77233b29da016486e02a51243ef45f0694f0981575f5c2223"
+      "bytes": 1663,
+      "sha256": "999cbc227ddc4f02df333412ba1fb92dc9a93828ca3be231c778f7bf248adf44"
     },
     {
       "path": "skills/c-engineering/SKILL.md",
-      "bytes": 2081,
-      "sha256": "c4176003fa75a69cab41cc19f213a58cd00cdf2ede3ca3bc763fecfe95759b5f"
+      "bytes": 2187,
+      "sha256": "2a48416c2d3a631d09c806efaf2fe86ffe06122fbb9d5120878d8e792a47cf4c"
     },
     {
       "path": "skills/capability-verification/SKILL.md",
-      "bytes": 1566,
-      "sha256": "fc4c2e7788906ba7aca59b74814650f23b9ce02f3cf0896e9593b0bf95f484a7"
+      "bytes": 1646,
+      "sha256": "a63790b0439ad4c03668f800291254c67b567e4d35cfa9d7ccc4a33ba6358f7c"
     },
     {
       "path": "skills/catastrophic-forgetting-prevention/SKILL.md",
-      "bytes": 2001,
-      "sha256": "a6bdc3960de3b21a7776278905198701cd255b49007873e10f90fcef90e5ba43"
+      "bytes": 2115,
+      "sha256": "95ce050eb1bff58e7d4ee21e4125e2b62cfbd16e9fee787de9b5aa3f28615677"
     },
     {
       "path": "skills/change-impact-analysis/SKILL.md",
-      "bytes": 1545,
-      "sha256": "31597153500d1acfaf47e24b16a9cc1c0e2a69788b9ae35af392f7a468df9388"
+      "bytes": 1627,
+      "sha256": "682e89ce104f73f77049f3e8be2ebbb1c4cc172a5e21c26c5c79eba7fa3d9565"
     },
     {
       "path": "skills/character-animation/SKILL.md",
-      "bytes": 1582,
-      "sha256": "9063c132f42a3bb145c6f94b9d0abc0df830d914abb8aa602dfaf2122bd7c1cc"
+      "bytes": 1658,
+      "sha256": "bce34ba58677f58958f98d6d36192d48df89f66d32beecea0308c504bb002579"
     },
     {
       "path": "skills/character-consistency/SKILL.md",
-      "bytes": 1733,
-      "sha256": "48acccf69266a1b51ec95bc09f8b10c969f89a0448c5ce1cd439625ed50c13cf"
+      "bytes": 1808,
+      "sha256": "874b932c4a298d09516867bce32c6a1ecc3bbf2c4eaa6b56e41a0e75f364076b"
     },
     {
       "path": "skills/children-content-design/SKILL.md",
-      "bytes": 1606,
-      "sha256": "bae01c0bb4867825a5c722c6b26329e0d2b423702b24128fc69633ecc31e2c73"
+      "bytes": 1684,
+      "sha256": "dc038ca08e011807620e70d40a0f74bb5ee7f59032c3b3c18f4e805e8de400ea"
     },
     {
       "path": "skills/ci-cd-engineering/SKILL.md",
-      "bytes": 1592,
-      "sha256": "250f7a65ffa33e26a11f14b1241f6ec4294548ce6fdf714921ebd92042e80e49"
+      "bytes": 1683,
+      "sha256": "4a79e17d7ff6084487cc0ae29b014cb689b3c5e70604ff68fce1ee39b5bfab25"
     },
     {
       "path": "skills/cinematic-storyboarding/SKILL.md",
-      "bytes": 1624,
-      "sha256": "b2ff0dd3391ddcb89d10f8d4f8046a728d236a620f47de8c237067d2aa4007d7"
+      "bytes": 1687,
+      "sha256": "61cf933a23e715113d8c84316a63e253bb9c7fac0020820f716a6d5d16c090f7"
     },
     {
       "path": "skills/citation-verification/SKILL.md",
-      "bytes": 1604,
-      "sha256": "45b3e197d97e94347c64d3d89822e67eebb960f2058423f4bfa85691b10f29c4"
+      "bytes": 1680,
+      "sha256": "68a19c47c74550effe78e82416c9eb234cc9f1b14f592024fddd344101fa55b3"
     },
     {
       "path": "skills/clean-architecture/SKILL.md",
-      "bytes": 2354,
-      "sha256": "08212d66f6fc1eab18aba932d0230e587778b21eeaa7d2ffd2d1c34a8c8d732c"
+      "bytes": 2478,
+      "sha256": "baf46bd00c1be0666a5598028d60dacabe086ef9cb454aa6e9d5b89e61e060e7"
     },
     {
       "path": "skills/clean-code/SKILL.md",
-      "bytes": 2280,
-      "sha256": "4e222ad1146ab16bdb832921ea6c3efa17e222684c681b0bd95db5f3680a907c"
+      "bytes": 2393,
+      "sha256": "b7b3fbc025285a838a93e0d015e62a0320dcf1f1101b472a189faa51f983ac3a"
     },
     {
       "path": "skills/code-refactoring/SKILL.md",
-      "bytes": 2065,
-      "sha256": "c23ccf1d8f38b29b20d3ec2dc735daacbe4bce9a6f5fce375055dfb5f28725c1"
+      "bytes": 2185,
+      "sha256": "c5e52451e77d0266b8a75d27d56040701a3e553740e8bac90586a6015a072bc8"
     },
     {
       "path": "skills/code-review/SKILL.md",
-      "bytes": 1851,
-      "sha256": "2980356d1a3f1f19120961847c0c492ce92421a9b4eb804b41af7268052f1709"
+      "bytes": 1936,
+      "sha256": "362243e009c33414307be803fa5ca5fb0f9e7db5246f6dec915b8bed6421fa21"
     },
     {
       "path": "skills/competitor-analysis/SKILL.md",
-      "bytes": 1597,
-      "sha256": "6ee5e2f4db6871a43f6e2864e17c2560abcb5f89d5f3da625125620fc692feb4"
+      "bytes": 1668,
+      "sha256": "619673ff9dff211b4830221670a5e81ea69c018a388218e2d44d1f386b855363"
     },
     {
       "path": "skills/complex-task-decomposition/SKILL.md",
-      "bytes": 1528,
-      "sha256": "533bdae03543a75cd2bacbb1e3c5a08565e145fcc3e08051ad8cff1ad9843c04"
+      "bytes": 1592,
+      "sha256": "9fb6ac141c4bcae077bd2ad64a8f5859e846be727e56eb152bfd9d5f0a9d4000"
     },
     {
       "path": "skills/computational-physics/SKILL.md",
-      "bytes": 1590,
-      "sha256": "12a9ede1fc821b57c3b3545b2588f178d564c932a482fd758f890ea60f0d610b"
+      "bytes": 1677,
+      "sha256": "d9a0802ca79af2400bcc28199a67be3b277f198e03eab42fa66a17de474d945f"
     },
     {
       "path": "skills/concurrent-programming/SKILL.md",
-      "bytes": 2148,
-      "sha256": "ea189d9589068b9599d7aaf5e0bccae56de494def1f8968abce25d084dff8ee5"
+      "bytes": 2267,
+      "sha256": "8f066f7509ce74f164536e642d02cbdfa2708550c2a2f51fb76cba38889187c5"
     },
     {
       "path": "skills/context-compression/SKILL.md",
-      "bytes": 1604,
-      "sha256": "93361a13e77d4b0b9d416e3a36a4db2b3cddffb1992f69b5c428784b73b18683"
+      "bytes": 1682,
+      "sha256": "6db6b83511bc71d783662eba4b52d2e87f41398151c73524cf6b24ae661e6d52"
     },
     {
       "path": "skills/continual-learning/SKILL.md",
-      "bytes": 1977,
-      "sha256": "500fff7a103ac0bb00386af69a937fffc3ad2f188fc77a10eda7beb1efbafafa"
+      "bytes": 2089,
+      "sha256": "442eaaf8a8f40272b884419873c49a8f00959244911b74cd39505e98aad7fc86"
     },
     {
       "path": "skills/continuous-improvement/SKILL.md",
-      "bytes": 1458,
-      "sha256": "08fe5142b71912f2d66384ed35ad5c04a58206b3ebff3b751d684bef3c8e9a36"
+      "bytes": 1525,
+      "sha256": "74539ec27ac0900e320995149b9eeac480dcf7da5d374e890628db4629f74752"
     },
     {
       "path": "skills/control-theory/SKILL.md",
-      "bytes": 1663,
-      "sha256": "7a2c194d737b904a36c394ea54c3436bda10987d1c6411abb256fe14dff9e691"
+      "bytes": 1753,
+      "sha256": "bdc1485d48ad637ed511d0169d75f3b8c91bfabb89ac071ac9f47978c25075fb"
     },
     {
       "path": "skills/cpp-engineering/SKILL.md",
-      "bytes": 2037,
-      "sha256": "898ede87814df049bba1f5b70b98f6d959af48ac44bf8564dcceed3fda184511"
+      "bytes": 2141,
+      "sha256": "a782ad78b0125b93238ae63deb19f3a21c09e914775bb7e4b203b605bf3a9137"
     },
     {
       "path": "skills/cpu-optimization/SKILL.md",
-      "bytes": 1676,
-      "sha256": "48d1c267da826175b2d13dd5e1edfa75ccbb19b5d44e076ee7bbd5dbed89ea27"
+      "bytes": 1771,
+      "sha256": "c7880aca714a1afa5ea88e87b1458bcc347f2aedfb8c9ff9ff15a66b83cd0d24"
     },
     {
       "path": "skills/cross-model-orchestration/SKILL.md",
-      "bytes": 1922,
-      "sha256": "80018404e0b4c865bcc6d3906a88dfaeb9660206a0b96e8d276f8b4c12a61de3"
+      "bytes": 2012,
+      "sha256": "c0c5a0ccb01cde5fccecfd88696920f90f7b6b078e24e8940a5fec1d5f655d0f"
     },
     {
       "path": "skills/cryptography-engineering/SKILL.md",
-      "bytes": 1796,
-      "sha256": "da6a657e883a943ad81159a2e179d55a58be64328c573a332df05a45375a2416"
+      "bytes": 1878,
+      "sha256": "6e15b6ca4a4e9ff0d709c8e73218e72556b00047c02559bb6d43fcb055ef0031"
     },
     {
       "path": "skills/csharp-dotnet-engineering/SKILL.md",
-      "bytes": 2057,
-      "sha256": "06219e67906c6301431c436a0a321a8dbfb720df78a1607b94923e586d0153cd"
+      "bytes": 2150,
+      "sha256": "18a295cb4713cd22c3f963ad96de5c27e639e074bce9477d26db10eeac2d6b69"
     },
     {
       "path": "skills/cuda-programming/SKILL.md",
-      "bytes": 2155,
-      "sha256": "8cb8795dfd193945c8ff4a05777e0575dc1316633b1726066ffe5af34eceb251"
+      "bytes": 2257,
+      "sha256": "74390dc231345fe5d3859ce22469ab973b4b72d24b15a64af55433025ecb5206"
     },
     {
       "path": "skills/customer-discovery/SKILL.md",
-      "bytes": 1567,
-      "sha256": "27ebfaff2559256d71200968c8e0fc36bfaf617cd55df1541f0b77ef03592ff0"
+      "bytes": 1648,
+      "sha256": "74420775d4862cc3bd2b9c564737f914a8a0cd1a6d863748b2cb4f4b7271b197"
     },
     {
       "path": "skills/data-contamination-detection/SKILL.md",
-      "bytes": 1952,
-      "sha256": "a73e5f7cd193c0d719f475ee8356274223bf72026940c94d1b35d67bd0ca9387"
+      "bytes": 2049,
+      "sha256": "c5e40051ecc80b17a1cfbf636760577670911ff0ec94e3d69f73e2462296178b"
     },
     {
       "path": "skills/database-engineering/SKILL.md",
-      "bytes": 2277,
-      "sha256": "8f326facf93b5e42b6a92aea11f66ceb1ae54c3af302127aa1e102ca5ddb4104"
+      "bytes": 2394,
+      "sha256": "27d961b91dd2cf3c841c3714b948624541ef5557d47cd7253f570df3cc8a042d"
     },
     {
       "path": "skills/dataset-curation/SKILL.md",
-      "bytes": 1948,
-      "sha256": "6ad8cf9926b8e663a830ca9218ac3838e4cee429e4f3061157da5e1da075922f"
+      "bytes": 2050,
+      "sha256": "be1ef812af2843911e5dc75771f912b2e1c58addedc36146241e3f1649917965"
     },
     {
       "path": "skills/dead-code-detection/SKILL.md",
-      "bytes": 1748,
-      "sha256": "22fd2999c792f16d3c91a4d2dd878fe407d46a0d33e1c9c9c6edfcd3674161d3"
+      "bytes": 1827,
+      "sha256": "ffc817f60a3dd7ffb262a7a53c8c5bb11c16c2eb568a809ff3ef6514c3d17cb4"
     },
     {
       "path": "skills/decision-analysis/SKILL.md",
-      "bytes": 1449,
-      "sha256": "5353ce5f882a4c54888a58349b7d3229ae61841eae79ef51d7dfb0aa17648713"
+      "bytes": 1535,
+      "sha256": "b38529b3554043e9fc8fabcbc02f7b2071afd115d72c1f579e8ed9bc44df3d4c"
     },
     {
       "path": "skills/dependency-management/SKILL.md",
-      "bytes": 2284,
-      "sha256": "a53499b054d2ec3f9c6feba2a6ffaed41ff56242578de2d911ef70a463c04099"
+      "bytes": 2402,
+      "sha256": "192846f9f0b41e340fff564c49d42852da0914a00dbfac800dd67b5919b8bd01"
     },
     {
       "path": "skills/dependency-security-audit/SKILL.md",
-      "bytes": 1792,
-      "sha256": "ae6780b11dd98354053c76ac5cc624111657f83ffb26fbf17d87c00aeeb25fa0"
+      "bytes": 1859,
+      "sha256": "3387722dced32a2dcfccbc5ba5fb3494e4e238cfe2e5231f441aafdc8370b0ec"
     },
     {
       "path": "skills/design-patterns/SKILL.md",
-      "bytes": 2202,
-      "sha256": "dc230bb3ffe11c6dd501040d2bb96362df22e9fed4c496fb7688cbeff2404540"
+      "bytes": 2318,
+      "sha256": "225f8022108c9b92a8e87f4ebee65c343e9e7de5699172d05fb355c79e802026"
     },
     {
       "path": "skills/design-system-engineering/SKILL.md",
-      "bytes": 1643,
-      "sha256": "c87715e9a4e308cabe1c34f53cd1008202648b0480eab1feda1b72dd438e0591"
+      "bytes": 1722,
+      "sha256": "f3f0ce1232a29fd3b746833c81441cf4cb25fa4bc734e9344755636eeea331ad"
     },
     {
       "path": "skills/desktop-installer-engineering/SKILL.md",
-      "bytes": 1736,
-      "sha256": "e5c87ce89aa8d7466fb28d54e62b7cda3509218611ffcf03f7b9dbcb5ce37a14"
+      "bytes": 1808,
+      "sha256": "849a3c05dfc04d5e32b80d348217d664f71d2495bad257fdfdfab4a953b872dd"
     },
     {
       "path": "skills/desktop-ipc-engineering/SKILL.md",
-      "bytes": 1677,
-      "sha256": "c2fdff688ab666fa6d15d47f4b4de4729809fb729626fe91d78f48bd827182dd"
+      "bytes": 1762,
+      "sha256": "9174b68a7f618f8f73d1a4601cc49ffb2ae7e8dd8d90b108b4381163ca8e01d2"
     },
     {
       "path": "skills/devops-engineering/SKILL.md",
-      "bytes": 1702,
-      "sha256": "ca5a5995b9c0bb9ae4e944e0d49cce7b66e0cc09cf429f05b5abd46990839ca0"
+      "bytes": 1793,
+      "sha256": "86676fce0563ffa9c5455bf02b497394a59442744c64efde06819a9edc86003d"
     },
     {
       "path": "skills/diffusion-model-engineering/SKILL.md",
-      "bytes": 1814,
-      "sha256": "a1948d5ec847d0b4168ba62d9b2f952d83c58870820b2963d1bdfae0c9f880d7"
+      "bytes": 1888,
+      "sha256": "cfa8c86ce134ba7ddbafbb354e55a183773c4b89068cf175519199943f50a936"
     },
     {
       "path": "skills/digital-logic-design/SKILL.md",
-      "bytes": 1703,
-      "sha256": "f30b2a1ca593e69989a3afa6041098070fb59bfd43c4a02ed3d63a76e4032446"
+      "bytes": 1779,
+      "sha256": "5968c22e7624003c654081b4564298302812c82781f6c505c2e9b1de45c9f707"
     },
     {
       "path": "skills/digital-product-creation/SKILL.md",
-      "bytes": 1480,
-      "sha256": "d4eebfb4e6983c864bbf15cd827272ec661ec386abb835749c4efacc64109e90"
+      "bytes": 1547,
+      "sha256": "17c572017b5b22faf8e4f0f39bf99f93e1bf406deb8394bc7fd11f5e606d6be9"
     },
     {
       "path": "skills/distributed-systems/SKILL.md",
-      "bytes": 2372,
-      "sha256": "187fa1b062dda8ade41dfaa9a86079ec7052ce2c32f3470d3873f88664041eb6"
+      "bytes": 2515,
+      "sha256": "31a983ae20c2faf6b95643f9601fcd79b2ba3b5eb2fc54df87586d7275e10ace"
     },
     {
       "path": "skills/distributed-training/SKILL.md",
-      "bytes": 1898,
-      "sha256": "181a2be4fcdb13512b1eb7c645faf6260c0da0aa067b6524ab3dc5952d211e6b"
+      "bytes": 1973,
+      "sha256": "4cc121115fedddc36c886042dbbcf7c30c84896a517fcc160b4554040fb12e4f"
     },
     {
       "path": "skills/domain-driven-design/SKILL.md",
-      "bytes": 2324,
-      "sha256": "ffcab502558da5fbc158847044f13773e44d2377d664034b35f3355812cf8325"
+      "bytes": 2444,
+      "sha256": "74e7f4e7883c357e6344c50b8496e087b2c9fa2511be1190a4d459e391c29674"
     },
     {
       "path": "skills/dpo-training/SKILL.md",
-      "bytes": 1933,
-      "sha256": "293900ccd00bbcade26ed5d8062a83d2dc68f0d155ae222aec5c9b3ae3ce46b7"
+      "bytes": 2019,
+      "sha256": "bf9af37b713c8699768102fd3bdd73b7e87ee1dfa19b045ad2d855256bcb1186"
     },
     {
       "path": "skills/driver-diagnostics/SKILL.md",
-      "bytes": 1772,
-      "sha256": "d1b3373b3949002f2cd6caad41f78fd8d25a7b46a8c062632bc0b0989d6edd4e"
+      "bytes": 1853,
+      "sha256": "94f6f0028cb6a21f4d098bafcc80007eb750a38b0e69992c47ec370ee0315b67"
     },
     {
       "path": "skills/dynamic-security-analysis/SKILL.md",
-      "bytes": 1747,
-      "sha256": "7c2a8b734974d142176c1d98a914316799b1859c0ff12ff9686e699f41a50751"
+      "bytes": 1815,
+      "sha256": "04832a175a8188340bea356d45fa8a2b06054fd6cb18dd95c417dcfcb5ab5c25"
     },
     {
       "path": "skills/electromagnetism/SKILL.md",
-      "bytes": 1486,
-      "sha256": "78f802eaa3b1ba457e640e42a1e73043f8f5c4619484a8040b71b5a0f7db64cd"
+      "bytes": 1562,
+      "sha256": "9972445ffd7cf80484f1beb756ce7d60a412a80977650fd521b5a54ab2331e09"
     },
     {
       "path": "skills/electron-engineering/SKILL.md",
-      "bytes": 1670,
-      "sha256": "d1e9b6e09c3de0b7c8e9e95655d62582e34e41dadde6ad79f0a7cb8053de1293"
+      "bytes": 1744,
+      "sha256": "40db1934883c256e9680e389ad6da745eb7c21cabfb39915314b06201f75e6f4"
     },
     {
       "path": "skills/embedded-systems/SKILL.md",
-      "bytes": 1833,
-      "sha256": "7cb283372dce0617fcab1eef33ad42657c47a2118ad188594ed260c6b07d29f2"
+      "bytes": 1918,
+      "sha256": "f1238428fe7d6a1b6ec8fd28b586edc8f0241a380e64d51723306491e9b6bd25"
     },
     {
       "path": "skills/embedding-engineering/SKILL.md",
-      "bytes": 1975,
-      "sha256": "92f8361ef45f9d5f540bd8bfd48b7c418a46d8dd9ceaa9b59dc5a0294d16429d"
+      "bytes": 2075,
+      "sha256": "ed842959b4c6cd33d844f57e5bea8ba1faab9c58a650020733c40c8ac6198708"
     },
     {
       "path": "skills/end-to-end-testing/SKILL.md",
-      "bytes": 1616,
-      "sha256": "62aad5289e155bbb104a869534a5e77b83c545861b4ed7c9421f7d813b3fef66"
+      "bytes": 1699,
+      "sha256": "2bae7d154e3cd94447f7d711bb719c29ae37446ee72d509a8830a160fe5279cd"
     },
     {
       "path": "skills/english-professional-writing/SKILL.md",
-      "bytes": 1422,
-      "sha256": "fb4133e749d1a41bed1849e3797091a73e1e2d24a47d55a600182a8191cc1f4f"
+      "bytes": 1507,
+      "sha256": "f376949ee6ba93936ebbe3bc9e688a0d5b0cb0ccf418956be4503489a8edb371"
     },
     {
       "path": "skills/error-localization/SKILL.md",
-      "bytes": 1952,
-      "sha256": "ec7b1c3893052d1e56f31d4961dfe8cb8cce69c67c426569290a9b9f62620bad"
+      "bytes": 2073,
+      "sha256": "204b1fd546cb47992e83d21ab709e02630ede6229b69b5ed2a2488eff5947d79"
     },
     {
       "path": "skills/event-driven-architecture/SKILL.md",
-      "bytes": 2284,
-      "sha256": "f00355d78bcfb216c994e543bc759a62e4c1075fd5e571e903123ef2545b5cb1"
+      "bytes": 2393,
+      "sha256": "258beb49579319564c462c273ac3e2b8d0c5de0721d43c493d088626eebcd59a"
     },
     {
       "path": "skills/evidence-based-verification/SKILL.md",
-      "bytes": 1688,
-      "sha256": "536b350c8f29f7237b595213a96cdcbcdaa342bbf937537089245c5f64bf368f"
+      "bytes": 1760,
+      "sha256": "f1e33c81105e71b9301f1076a8f930e90964bedf69b78b4f6fdcf17e727ea38f"
     },
     {
       "path": "skills/evidence-first-execution/SKILL.md",
-      "bytes": 1653,
-      "sha256": "7a1eb78521c7dd04825c4fc53c6ee27bd1b4fe19658a8f79ca30e84a9a99f8f1"
+      "bytes": 1739,
+      "sha256": "ba59d1ecaff35a50291ba43a2d2d365423149304ded31a95a36797d9e87dfb80"
     },
     {
       "path": "skills/execution-planning/SKILL.md",
-      "bytes": 1501,
-      "sha256": "dc08d2ee61cf0aedd1f67f81092062a1705e2870943dd778194540233103ab7b"
+      "bytes": 1588,
+      "sha256": "50c65c0abb0a70d9cbcd3ccc13eb007c03a76b7851be170b896efd379d8e4468"
     },
     {
       "path": "skills/experimental-design/SKILL.md",
-      "bytes": 1716,
-      "sha256": "2d6175271bab6d659127b9a41de022cf1075926cef563c8baee76bfa4facb8e6"
+      "bytes": 1798,
+      "sha256": "448342d04881a5abca385c327a4f06bbeb8164b52d6b39da37f0a2d00c830cea"
     },
     {
       "path": "skills/fault-injection/SKILL.md",
-      "bytes": 1709,
-      "sha256": "88175043bf7b0ed2fa2a51e8b39b01b411c129357fe3a4795898ce5ada368b1d"
+      "bytes": 1803,
+      "sha256": "3c3d33b933079cf215ebedbff3dc3c0600fda3873a8f5c8749cdbf69694df16d"
     },
     {
       "path": "skills/ffmpeg-engineering/SKILL.md",
-      "bytes": 1832,
-      "sha256": "e980053f31a6ecf09b57b97f15181e745e5907529cc333b5b8755c423c0599ea"
+      "bytes": 1916,
+      "sha256": "38ec1c715800acd55cab2ce96a51be0a40b67c03f0dc6aeac9a6bdf781e85e14"
     },
     {
       "path": "skills/filesystem-engineering/SKILL.md",
-      "bytes": 1836,
-      "sha256": "d231c9296b4e36b0da7b868f9c53132c12e05317018abd5f07c7937d304b6b9b"
+      "bytes": 1927,
+      "sha256": "1125167c8092a11e281335339e47a1c3296c241a1eeba107e51ab7fc9f359fd3"
     },
     {
       "path": "skills/financial-modeling/SKILL.md",
-      "bytes": 1566,
-      "sha256": "19c9644bd5ec2b05f4e01aeae8f719f80e59c5c59ed322e3959424888494e727"
+      "bytes": 1635,
+      "sha256": "fe3d8be784d2b4b15e87fe7acc989abfef3a5cbbd30f43f78d2a704eac248bff"
     },
     {
       "path": "skills/fpga-engineering/SKILL.md",
-      "bytes": 1805,
-      "sha256": "35f1b382e67fb5db0dbfde0ace0f18d6fa842f65fb60533e5e24feebc6e692d0"
+      "bytes": 1874,
+      "sha256": "2c5385e602d808f51c585001bf6699f12192cbf4aaae93f9991faf13c8e8f205"
     },
     {
       "path": "skills/frame-generation/SKILL.md",
-      "bytes": 1677,
-      "sha256": "1085088424172114d1c40fd08c3e715d266f67f2da3a3dd0b26a11e60747247f"
+      "bytes": 1738,
+      "sha256": "2e8154c64194b204eb148de43e6f5ed0f891553c8b8f7e79ee8ee755d62bb782"
     },
     {
       "path": "skills/frame-interpolation/SKILL.md",
-      "bytes": 1613,
-      "sha256": "bc2464548933460b0bbd22dbf716f7000866f5df8801dfb0fcde6717dd248a80"
+      "bytes": 1685,
+      "sha256": "51b10fd4071b4d47e1f7e88a3ec175d8edb82810113683f0f4e68eac50315c9a"
     },
     {
       "path": "skills/frontend-backend-integration/SKILL.md",
-      "bytes": 1559,
-      "sha256": "34c6f3ca35c6e41d8cee328a04a3a3f6df4ee777894439c79dd381515d2d7931"
+      "bytes": 1633,
+      "sha256": "d7d12fa4494b3ba8df83b2c4cd6f0013d565c560b54be8515d05b8b32ab1ec82"
     },
     {
       "path": "skills/frontend-design/SKILL.md",
-      "bytes": 1694,
-      "sha256": "6302a240aa0502d0521be37a13f878314b4b1550c723e081346238f1350b9a73"
+      "bytes": 1786,
+      "sha256": "8c884d4db2d9699eeb89dda3fe51ba1745bb57b06e83064eb2915c5cbf82b853"
     },
     {
       "path": "skills/gap-analysis/SKILL.md",
-      "bytes": 1616,
-      "sha256": "db78278396ecb76d0f7c78d1680651d4c05eac1816d90bad65f7b463d4eaa928"
+      "bytes": 1711,
+      "sha256": "14e31e77345fb0fb2343d9fc10af6f9aaf36df6d07ff09efa9ca8ad859489e87"
     },
     {
       "path": "skills/gguf-engineering/SKILL.md",
-      "bytes": 1892,
-      "sha256": "7f4d1d81064482f554ab6f8e92f984bcc36a19fe746424fd509316ddefdcfcb2"
+      "bytes": 1970,
+      "sha256": "713a0915c0ff1c8f368d53ce049a3c483a02614c54bf7ca083ace0688988bb32"
     },
     {
       "path": "skills/go-engineering/SKILL.md",
-      "bytes": 1829,
-      "sha256": "efe779528860bc1cd12ab1d57f51c54b5bab46d6b32212331e524e46078aa833"
+      "bytes": 1925,
+      "sha256": "23a9fa5971c98d8d9f3f56695e85eaed82a5155a891794ba44d58b391cd93f03"
     },
     {
       "path": "skills/go-to-market-strategy/SKILL.md",
-      "bytes": 1531,
-      "sha256": "6752f503ae3f141226bd99035cc53e9c5cb3b2f8b1e214385a62700c3de6cd3d"
+      "bytes": 1599,
+      "sha256": "f5ad22325f052164b07d1cf3017a67a36a7aa2a8d0e02447c7aab0e823406e55"
     },
     {
       "path": "skills/gpu-computing/SKILL.md",
-      "bytes": 1728,
-      "sha256": "229ff5e95ed5487f93401801332546897cafe223a9b349faad9c4cb4cc230eba"
+      "bytes": 1798,
+      "sha256": "d05efff167de8652bd1bf863246edb1c3d9733daebfa61ce396b8b658953781f"
     },
     {
       "path": "skills/gpu-memory-management/SKILL.md",
-      "bytes": 1738,
-      "sha256": "df03074473c939acc3254cee3926c2a5d952829b4c3f767e67aae249348f3bf7"
+      "bytes": 1814,
+      "sha256": "a0bd6f4c06db8fdb3145197091b71c00897f2259b38f220e367791443c2d7e76"
     },
     {
       "path": "skills/graph-theory/SKILL.md",
-      "bytes": 1553,
-      "sha256": "9416f710a6f1cb17c2e91dc2542b334974c3cd095c3d104557b1d09912cbeb91"
+      "bytes": 1634,
+      "sha256": "82d7b616ab0ad24e0d4f18dd8d8a32e9e9890324878ba183fbaf74b6d96e7fb6"
     },
     {
       "path": "skills/growth-marketing/SKILL.md",
-      "bytes": 1421,
-      "sha256": "06bb335501401c429d134cae4d3c2d39dfd0db42c01a0357b08c03cf88e27db0"
+      "bytes": 1494,
+      "sha256": "80fec7ebb7f83f98add6405e534b8119f39552ff4a9e838b1a9ae2dcde4083b5"
     },
     {
       "path": "skills/grpo-training/SKILL.md",
-      "bytes": 2013,
-      "sha256": "396600d86535485a4485bbb3261782802dd7a987c297cf2072e130b0782be500"
+      "bytes": 2106,
+      "sha256": "136fc5036d39a113400a030c456ba10f6a487214c45cd11d58856d1347b3913a"
     },
     {
       "path": "skills/hardware-diagnostics/SKILL.md",
-      "bytes": 1785,
-      "sha256": "feb811a2737e1fb79f4dbd0c9b95d55701d4a3dde7462d39c315a3a43f169e79"
+      "bytes": 1870,
+      "sha256": "7cf5a2d9f0d49d54941cec72ffa012a8306407d950442565fcdf1351bff1669e"
     },
     {
       "path": "skills/hardware-software-codesign/SKILL.md",
-      "bytes": 1736,
-      "sha256": "0840447f4de53a011f902ca8ff4ad41ba5bf9cab37e77d260586bb95712cc071"
+      "bytes": 1819,
+      "sha256": "aba31cd7933c33b1ef13fe637451f5c2de5e3e74937415dd3c3dbb5d5feb54c6"
     },
     {
       "path": "skills/hierarchical-agents/SKILL.md",
-      "bytes": 1788,
-      "sha256": "c58c335efbeb440c87b5c4202ff698a222c893aae9ebeaa97ac277579fdb282c"
+      "bytes": 1867,
+      "sha256": "3dc635e07b09aac3edf637db84ecef17b7e1941460288035c1943c0d60a4147d"
     },
     {
       "path": "skills/huggingface-engineering/SKILL.md",
-      "bytes": 1840,
-      "sha256": "c6a767fb1762838bddd9f41110fe03580e2b2a6670c0ebaeb7a9174b0b02fa03"
+      "bytes": 1933,
+      "sha256": "2ad5b015d837847a7251806ca17971c64c1685607113a80822e8c09c3867b370"
     },
     {
       "path": "skills/hypothesis-development/SKILL.md",
-      "bytes": 1625,
-      "sha256": "4f93f1e7417d0883d7fca8ffa2007c2ff85c8b75fc46487b1150167e153aed98"
+      "bytes": 1693,
+      "sha256": "79ee034b60b4650fd2cadab2749332ae9a2ce7040131aae46f33158872def1c9"
     },
     {
       "path": "skills/image-generation-engineering/SKILL.md",
-      "bytes": 1767,
-      "sha256": "7e1d700fd4994012a970af79bbaacd9d47c34c97f076e1ee5ba15dac8b653396"
+      "bytes": 1850,
+      "sha256": "db7d3a6a6e6c6b4306a40ea8373719561830dd4bdb8185ff0fbd95c5cf752e99"
     },
     {
       "path": "skills/incident-management/SKILL.md",
-      "bytes": 1492,
-      "sha256": "73a7f7fe704cac34508fa785f824f08a24a7472ae8d3fbe2f9831149158fc3cb"
+      "bytes": 1556,
+      "sha256": "95f420e75881986dae2a27dd300669f5f7692cf6e8b628a26bad0fa9045ff23a"
     },
     {
       "path": "skills/information-theory/SKILL.md",
-      "bytes": 1608,
-      "sha256": "1b8b2c9441fc8773f063635b00c63d08d04c3f9b2ffc18331724a3219ef16d55"
+      "bytes": 1699,
+      "sha256": "2a156149d6c6e96c0122c521806b21879e11eb4d456ec507afd14bd57b20748f"
     },
     {
       "path": "skills/instruction-compliance/SKILL.md",
-      "bytes": 1778,
-      "sha256": "e38ee132040ae00595c51f3570e3da4858c3221c4bac6be8ecb81480fd5ba48f"
+      "bytes": 1858,
+      "sha256": "587e8ea7d5b37ad2cac727012bd6b4fe0552636de65be01e7e61d106266addf6"
     },
     {
       "path": "skills/integration-testing/SKILL.md",
-      "bytes": 1785,
-      "sha256": "c3ea57081a50ee4e444d83161365eadb8babb41d1fee6bb7f5c9622e227d23bd"
+      "bytes": 1883,
+      "sha256": "f6d3d8c2fb0249ee9460bd2909df0c024c0a5acfd1cd16965260cefee4aac05f"
     },
     {
       "path": "skills/intellectual-property-research/SKILL.md",
-      "bytes": 1788,
-      "sha256": "32274f977f03283b572cb7de09052054d55f28d194da0b817dc6216ebbb23e44"
+      "bytes": 1841,
+      "sha256": "ad2d5ed491f89d6b6b17fc9fa449b29409a73621a2d4d6d5ec4c454e5525886b"
     },
     {
       "path": "skills/investor-pitch/SKILL.md",
-      "bytes": 1538,
-      "sha256": "630f7e25c8133f5c23017b2a18af4bc7ff2727e27229491dfddd157b97688d2a"
+      "bytes": 1600,
+      "sha256": "2bc8dc2b77ea660b0da94cd47af781043605caca35a422f2a7f2b206079510e8"
     },
     {
       "path": "skills/java-engineering/SKILL.md",
-      "bytes": 1906,
-      "sha256": "9ad5e6e7c638a3006b44b386e54dadfd78239c18b035014e04e42f88c512cda2"
+      "bytes": 2004,
+      "sha256": "ce21b84d482ee51b15aa5b5e62f31562c81d988d3953dda7cad4a86c305a7d1d"
     },
     {
       "path": "skills/javascript-engineering/SKILL.md",
-      "bytes": 1919,
-      "sha256": "6d19c294badf763e7f91bc926f7f7c8ca9ebab5389a6930f00fda3d5ba3b0250"
+      "bytes": 2024,
+      "sha256": "18bcd78c243a240f83b77ffc3686c56d3038c45fac5917371560a1a29f17e92f"
     },
     {
       "path": "skills/knowledge-distillation/SKILL.md",
-      "bytes": 1967,
-      "sha256": "c7d8bc44f8f847a0b09866fc9bdeb4810db0e47cb7d35d9384372117039181e9"
+      "bytes": 2061,
+      "sha256": "fc4431209e47594e2f00beec89d8820bd5fa7b258bd39156359f1d934a1d1144"
     },
     {
       "path": "skills/knowledge-editing/SKILL.md",
-      "bytes": 1844,
-      "sha256": "0cdbeee61c407a121302d5ccf838c0588336275b226dfb62be3d48e5a3708b30"
+      "bytes": 1941,
+      "sha256": "fd07364a463aa9fa8cc95146c1633e762316dc4140b963840ed35e7960a52541"
     },
     {
       "path": "skills/knowledge-graph-engineering/SKILL.md",
-      "bytes": 1916,
-      "sha256": "24a072ebb8900cc1b539c141060fc216731ff4f5b80729898f63c91f7b440c18"
+      "bytes": 2010,
+      "sha256": "d152d695cb64466920dd9eade27226c00cb52e7c31de35cbeba6d682ae35349a"
     },
     {
       "path": "skills/kotlin-engineering/SKILL.md",
-      "bytes": 1833,
-      "sha256": "2e482a4c92871d0671c8cefe9e30d848c3c6aa2204718533245eba4faf11e6d3"
+      "bytes": 1927,
+      "sha256": "cb117eac1d11c4eca4bca110ccb5f91e932cfaaa4c762755503b37fa1be37b93"
     },
     {
       "path": "skills/kv-cache-optimization/SKILL.md",
-      "bytes": 1866,
-      "sha256": "91c9700af067b61eaf1166e10a09e657d205f9a3deb909323d8af273ef3367ab"
+      "bytes": 1953,
+      "sha256": "35dcb751d102d9ef7736bc02b4dd1081527c37e279142fc53e6cf184a1c7984f"
     },
     {
       "path": "skills/legacy-code-modernization/SKILL.md",
-      "bytes": 2233,
-      "sha256": "91cede921e38f00b45ef4aaee0e99a7946523d1a4d63436c77d7820cb3d69929"
+      "bytes": 2352,
+      "sha256": "3a431e9764835000717f47a50638dc5e4a5e440545ba3e3e8f64035ed81efb98"
     },
     {
       "path": "skills/linear-algebra/SKILL.md",
-      "bytes": 1745,
-      "sha256": "6f82cca54cd81334c40a465dbbbe38ba5c97ae2e484c6ca28b951a7f32e13296"
+      "bytes": 1818,
+      "sha256": "6c121ba634b557da56926e07411c215397328d96609de2961e5b65ae2a11338f"
     },
     {
       "path": "skills/linux-internals/SKILL.md",
-      "bytes": 1875,
-      "sha256": "25ac09afde6d438135aba9dacc6f8417c683b85a0f7c33dc812daf4de6ba2a4b"
+      "bytes": 1946,
+      "sha256": "070c7b4af9d7ce671ecd36e103ea05449224706781db1b51d7396fa1a8bd31de"
     },
     {
       "path": "skills/literature-review/SKILL.md",
-      "bytes": 1728,
-      "sha256": "3c6a9a09daa844500f9caa621e81b608dc9f4742127fc67c72017515fd838d48"
+      "bytes": 1823,
+      "sha256": "860b9c8cdc19971fda29a711d72f5d8b8ed7eeafbe0e0d898f42c8af709550e2"
     },
     {
       "path": "skills/llama-cpp-engineering/SKILL.md",
-      "bytes": 2209,
-      "sha256": "a980c19df14c3f82df51d14767c3f7da72af03c710f5947edb0ed1f54a0c29a0"
+      "bytes": 2307,
+      "sha256": "cd7c17240fc8fa0360b270dc199c5cd6b9c917d74c15de1b1a15e2b19c4b90ae"
     },
     {
       "path": "skills/llm-architecture/SKILL.md",
-      "bytes": 2203,
-      "sha256": "825e52cb05ae90eb1a4808eeeedd57bed431151c9d442bc7e4e69d9c44794295"
+      "bytes": 2321,
+      "sha256": "fc8974d8500a80c6d06f306d414091bd3e0a1f8d745d05c725d694a9f8484706"
     },
     {
       "path": "skills/llm-benchmarking/SKILL.md",
-      "bytes": 2062,
-      "sha256": "93265527f00ea0237dcb9134ad71cc0d9fa7913180b016d022aaa43c5c84723c"
+      "bytes": 2170,
+      "sha256": "0db52a556d3350eb3aca6af02b29abd849a834f94f11a12d9bd338e1892f966f"
     },
     {
       "path": "skills/llm-inference-optimization/SKILL.md",
-      "bytes": 1999,
-      "sha256": "88db07785404001a5625b546194766811e3dada19a12ed08bf124ef8fdef695f"
+      "bytes": 2097,
+      "sha256": "8c23ea0f1b0253cf07277fc9e4b60e5347a6649db7cce5c9a80361ef835ca7d9"
     },
     {
       "path": "skills/llm-pretraining/SKILL.md",
-      "bytes": 2168,
-      "sha256": "7afd0ae54f665c1a70fedb094dc1f7feb6f9bfb020218bf7548776cd42338ff5"
+      "bytes": 2262,
+      "sha256": "f79565e17ae897ebf16f6000e1166cc0abb0052c65eb46140320c5ea4bb9833a"
     },
     {
       "path": "skills/load-testing/SKILL.md",
-      "bytes": 1691,
-      "sha256": "bda744b685f68094613069ef66b78bbf87272cf0e30a9e613fadf645e7d7ab2b"
+      "bytes": 1776,
+      "sha256": "66af06f0849ce9147bd3143425b0516a35619c768c0e291632b94e2c9ed02e30"
     },
     {
       "path": "skills/long-horizon-planning/SKILL.md",
-      "bytes": 1484,
-      "sha256": "899a859d600f2b1ce3e726e916d93261f0155309ed6d034ce5f85eec15ec40e7"
+      "bytes": 1560,
+      "sha256": "2a9661a85ee7edba7e74ae16e229e52c886de590de6c60cf9ef323143dcf7f92"
     },
     {
       "path": "skills/lora-training/SKILL.md",
-      "bytes": 1991,
-      "sha256": "2f21542b66c61c9630e601fd5d08339deb55f5a9acb27dd7e34f06e7f8f0d2a8"
+      "bytes": 2057,
+      "sha256": "265683256717e8b67f141b0062a0f0f3662e0e3396875d77aa5b7a4a06bb08b3"
     },
     {
       "path": "skills/lua-engineering/SKILL.md",
-      "bytes": 1777,
-      "sha256": "9ef3263776d7092ab09ce68b5f03d1dccda71f6d88a3f192d742db978d36f99f"
+      "bytes": 1861,
+      "sha256": "dbaf67c805332830b4d5bc3aa93f7a29297f3e49757745239b16ae7cac6ad338"
     },
     {
       "path": "skills/market-research/SKILL.md",
-      "bytes": 1588,
-      "sha256": "bd5b3771f37301f10025f9428bc550910e5d1b19f6c1af79e6718073905e883e"
+      "bytes": 1662,
+      "sha256": "483bc31864d43c83d0d48911b85766908be24952db80cf8aa50ebb477ab36196"
     },
     {
       "path": "skills/mathematical-modeling/SKILL.md",
-      "bytes": 1637,
-      "sha256": "c911d7dec59e08898e3969b1b371cc500c3f68734bfea1c1f415e6b3a43bae3e"
+      "bytes": 1722,
+      "sha256": "fe6efab809e5e73fd614c6909864461f01c8d78aacdbe8cccd79f3d99e79498d"
     },
     {
       "path": "skills/mcp-client-engineering/SKILL.md",
-      "bytes": 1880,
-      "sha256": "48f75f81a99cb0ea964277218d5f6b63340f4ddfaacaade1718fc4460c47b045"
+      "bytes": 1964,
+      "sha256": "42658e9cf0c751c4675183f83a403f71965e11c586657817cee0c731375f3c48"
     },
     {
       "path": "skills/mcp-server-engineering/SKILL.md",
-      "bytes": 2031,
-      "sha256": "4de955ee45ca131bd447a0bc60e716f1c765df16432e323c8f9a12c068c79edc"
+      "bytes": 2133,
+      "sha256": "c51aaed20cad544328386ec8d06595a72989eed02d2064929714e0890b3abaff"
     },
     {
       "path": "skills/mechanistic-interpretability/SKILL.md",
-      "bytes": 1994,
-      "sha256": "e4ba764bae7a752ad8fe6af3c05f6f8231fc7f19f2cc52139b44fc011ac88522"
+      "bytes": 2118,
+      "sha256": "c5e6a23f0326a2e46c3ef9af7f80ea3017fafeb13dce181ce6c2b7f8220a2ebf"
     },
     {
       "path": "skills/memory-management/SKILL.md",
-      "bytes": 2211,
-      "sha256": "b33b61de7568ee02277eb61d4ae5d8ca2a729afb9744b8f91c4be8732d35a2f3"
+      "bytes": 2328,
+      "sha256": "370241a359384e512748ff70d0748cbc4cc27bb5957a5c89e5a42b009a9eb386"
     },
     {
       "path": "skills/microservices-architecture/SKILL.md",
-      "bytes": 2335,
-      "sha256": "445307fc6ec95163750b3e002d656332a618e06d48b51873742afc19f4fbdcac"
+      "bytes": 2455,
+      "sha256": "d2a7dc386a62d87487e03bee3de2c58e1fe4a57fae48570c0e252b33b6b59a56"
     },
     {
       "path": "skills/mixture-of-experts/SKILL.md",
-      "bytes": 1976,
-      "sha256": "23f038f9bcd9dfa44cee4a57bb84b9b3b46c12dfd38dc860349064d9cede32ea"
+      "bytes": 2069,
+      "sha256": "0df3c11012a7117267331940db82ec1145c6e22254285589707e3928af31d80a"
     },
     {
       "path": "skills/mock-detection/SKILL.md",
-      "bytes": 1885,
-      "sha256": "82fcfcb8ba493829e142fb4e8b10bc02d9e1edc75d6579d3bfc2efc38cae35a2"
+      "bytes": 1967,
+      "sha256": "852e5dce0b3b7a8315f5e5dd9c9347b55556fb19309349b58cb8d600d82beea4"
     },
     {
       "path": "skills/model-pruning/SKILL.md",
-      "bytes": 1786,
-      "sha256": "3637161824d7a282bb82a0c25654be26d8c4334e727718d2d793e3e192b43da1"
+      "bytes": 1873,
+      "sha256": "a1fe2b4370eaecee4822f9c935f6418bf0796ae8a0f1d950b4cd95307439b364"
     },
     {
       "path": "skills/model-quantization/SKILL.md",
-      "bytes": 2042,
-      "sha256": "fb03987db79a13826e536661b8098a82fca0695649feb7dc89d4c8c9b50342b4"
+      "bytes": 2132,
+      "sha256": "5f326c517afb1c3a76ff829c42c5b62377e68b480dea0d238a9c36dc24279154"
     },
     {
       "path": "skills/model-router-engineering/SKILL.md",
-      "bytes": 1824,
-      "sha256": "5ad03e71182f6a935377143fcd915f4a13dcefaf6c528bd272912dd0cb8556bc"
+      "bytes": 1926,
+      "sha256": "11ecc4e582686749f90fdb2c4c0776ed78d6b3a9f16ebb8074b9b4961c4e66de"
     },
     {
       "path": "skills/modular-architecture/SKILL.md",
-      "bytes": 2246,
-      "sha256": "68bfcd6207dcbc9979b1fab77b123852b9d2117087fa89dfd1640332469e12bc"
+      "bytes": 2356,
+      "sha256": "bb4cc14a15953c759b401ea474c84c380661acd1035d301a5ecc669863964079"
     },
     {
       "path": "skills/modular-neural-architecture/SKILL.md",
-      "bytes": 1962,
-      "sha256": "a5529c2284d921940a51dacc48113914de434e846120e0b4cf0bd2db44100052"
+      "bytes": 2069,
+      "sha256": "e7a7554bc1daf60f79ca9adfc913811a18a883699a29a0c540826ed955180acc"
     },
     {
       "path": "skills/monetization-strategy/SKILL.md",
-      "bytes": 1606,
-      "sha256": "fc22b2794d43262b7799bbedf066e1cd03ec1cc5428e88c8d09f20c02bf7a9f4"
+      "bytes": 1680,
+      "sha256": "6e1691482ab1f4586488df36b39675761b05d725d35f4cad2130a60a4c495356"
     },
     {
       "path": "skills/motion-graphics/SKILL.md",
-      "bytes": 1540,
-      "sha256": "9dc69c10165a551fc8c5eab191dcc1d6a675ba89abc6c64cabe4712260c65b48"
+      "bytes": 1625,
+      "sha256": "6c1912d8dc1231e726076ba47b1abbb434143b8f2112d49b14c5722e93c7abf4"
     },
     {
       "path": "skills/multi-agent-consensus/SKILL.md",
-      "bytes": 1668,
-      "sha256": "924b1baa296af06cfe41eae054afc04934965664fb409bd267d0f970395df367"
+      "bytes": 1749,
+      "sha256": "a86d1df0ccb1daf3c16add6cc2916ac06f1dc255db989a8d90bdac92749a538a"
     },
     {
       "path": "skills/multi-agent-systems/SKILL.md",
-      "bytes": 1968,
-      "sha256": "048e94c157ee45a25939b85a661282e52302f035940e3f6aefc3ba666be83fcf"
+      "bytes": 2064,
+      "sha256": "2e603fd41be1c6f741e8ae782c5e8454ac0179aeb05e9ad49f210b67e4116b9a"
     },
     {
       "path": "skills/multimodal-ai/SKILL.md",
-      "bytes": 1875,
-      "sha256": "4510da62dff345bfb181ff0cd87f3f44d84e354f81d1116711cd7e5d34e97533"
+      "bytes": 1968,
+      "sha256": "7b4d0013e1bd855d2d96da072baebd16a33a172b7e2bef7f2520fa620953c86a"
     },
     {
       "path": "skills/music-generation/SKILL.md",
-      "bytes": 1578,
-      "sha256": "b92dbdeee5ed7b7eb1ebea6cf0f872f402f7402bb832d9c8c0ae4c0db4545407"
+      "bytes": 1654,
+      "sha256": "8da478275d54df54b08ada226c6b631a715cd70ed62870de1997a823bf57d9f9"
     },
     {
       "path": "skills/network-security/SKILL.md",
-      "bytes": 1690,
-      "sha256": "542dc2c0d81c58b67605f076ffaa152955a1df3a60bd1990ac755ead6259fcf8"
+      "bytes": 1774,
+      "sha256": "5228d47468edd24bfbde466ad35e92fa3174d2e9c2b5c028be05fc4a722c8df2"
     },
     {
       "path": "skills/neural-network-engineering/SKILL.md",
-      "bytes": 1950,
-      "sha256": "99259f15084a4aaac8a5397a1a2f5bb2f60151d4d1353f5082061896ab15ffec"
+      "bytes": 2065,
+      "sha256": "f968dfa054ca40c289741c5fad80d4dd1b8e60503dc946377dd0409f8a7244fa"
     },
     {
       "path": "skills/neural-plasticity/SKILL.md",
-      "bytes": 1977,
-      "sha256": "c87bfa18addf5ffb2d50559984f40527f4960a72528fd9b98021b7b158c77327"
+      "bytes": 2064,
+      "sha256": "6a1839de4d69440e2ade91724c7fa66593f296f2ba05e434a2197dfdb85e8031"
     },
     {
       "path": "skills/neural-routing/SKILL.md",
-      "bytes": 1809,
-      "sha256": "ccc03f971deff2250703d7ebb9e58b4a88179227f5662edc73ac2601e6d86c34"
+      "bytes": 1908,
+      "sha256": "e5bf9429cf9ae0f2a16bb4aeff9eae497dbd800b62321c619cee05b9d0fb26d0"
     },
     {
       "path": "skills/neuro-symbolic-ai/SKILL.md",
-      "bytes": 2020,
-      "sha256": "4dfa9e722a800ab25876b021965fc956eb05250c8cfbd94e6c48c62de153edc1"
+      "bytes": 2132,
+      "sha256": "521839934a4d40590276cef8dfab01e3134cca34e3022dfba9dea7e0c65289f0"
     },
     {
       "path": "skills/nextjs-engineering/SKILL.md",
-      "bytes": 1788,
-      "sha256": "bc556c00e14d8311c2e432d4a3157e1a3d30e652f0c1641d4b75baab796aee44"
+      "bytes": 1862,
+      "sha256": "9a91ec48fa7a262c8feee9a441249c1ac5f7de7e5317acebfa8748378afdb4a9"
     },
     {
       "path": "skills/non-destructive-execution/SKILL.md",
-      "bytes": 1743,
-      "sha256": "c5cee589bb1995d7aacdde35c6762ea678a6bc78464e0cbc3cd78bf1603f9e78"
+      "bytes": 1828,
+      "sha256": "09088396577563424125ee5c13fc59faf913f03862f9be276a1a9f12ae7bfa14"
     },
     {
       "path": "skills/numerical-methods/SKILL.md",
-      "bytes": 1673,
-      "sha256": "66b714de22c00571f851b835448e1b2c9ca2a884a4c1695ecc386c7798f96c79"
+      "bytes": 1761,
+      "sha256": "8ac0b282f8768970d7c033c7b0e65f47a7c206516815a467ad204e1cbd06eb58"
     },
     {
       "path": "skills/nvidia-hardware-optimization/SKILL.md",
-      "bytes": 2089,
-      "sha256": "1b0702ad4da139149dd254ae1f3ecc520f9b482a1d0347123ee132120ff62947"
+      "bytes": 2171,
+      "sha256": "1009970f7d4b29c1cd645cc0e36e34a909dc280235fafffca508a16488084bcb"
     },
     {
       "path": "skills/observability-engineering/SKILL.md",
-      "bytes": 1625,
-      "sha256": "e8cd73119e846b6a42cd756148a290856c37ecf595b63f23d3b8513e392c424b"
+      "bytes": 1706,
+      "sha256": "7a35f37153a67e1cad562187d0d52a3d0a148d984ce954899c49729853cd4af4"
     },
     {
       "path": "skills/operating-system-engineering/SKILL.md",
-      "bytes": 1901,
-      "sha256": "31eb3d45ef84d58b4250f4e2507cd80c75d8259570cebe264d0bc635757b22f0"
+      "bytes": 1978,
+      "sha256": "eea0643ffa5105d672aecbef6c4381a533456d3dd33cb5876e4282a6dfc1c350"
     },
     {
       "path": "skills/optimization-theory/SKILL.md",
-      "bytes": 1671,
-      "sha256": "04659250de9730d333442d517f45d0bbeaacd2033aa1a5889a612d739a67e55f"
+      "bytes": 1764,
+      "sha256": "66ff3af3044c3310ca670e31159d53bd555a61b063e75364f506f51dcc05d456"
     },
     {
       "path": "skills/owasp-security-audit/SKILL.md",
-      "bytes": 1749,
-      "sha256": "ec33ea0d7159a6bf5d207b8568e081189651fe4665f7b28765e9cb7f427867de"
+      "bytes": 1820,
+      "sha256": "0f3debd5868cde509cf9ad9447dcfc3ad44c5bd0d939dafd61a77727ac5bc390"
     },
     {
       "path": "skills/parallel-computing/SKILL.md",
-      "bytes": 2214,
-      "sha256": "256156490010d8de27b279d682f54a0bd9b24fdf85c3dbaa34a2b5bcc8c516ab"
+      "bytes": 2318,
+      "sha256": "d6684d4c583308d6f53d6d64b2127193a9c45df14b99f6ccfdbce0cb4a029602"
     },
     {
       "path": "skills/pcb-engineering/SKILL.md",
-      "bytes": 1771,
-      "sha256": "72d16a9a1282964d37239b06944ba1f83fb36bec1d38bd9cd7571b2220321e79"
+      "bytes": 1837,
+      "sha256": "97550c338ea221a102c916e8ed15343653d84bc895dd5f070e2d9b2de43707a0"
     },
     {
       "path": "skills/pdf-engineering/SKILL.md",
-      "bytes": 1759,
-      "sha256": "2ce7a3ca04c749e2a29dffdc4a67998eb2ecb2da2e15b3ee35cea25a69be9ca9"
+      "bytes": 1829,
+      "sha256": "fd42253974a31ccc35a740be24b17db776a7ee6882f7411d6627c8b54c1d5359"
     },
     {
       "path": "skills/performance-profiling/SKILL.md",
-      "bytes": 1858,
-      "sha256": "e5d442a53d8ab04ccbacb91a3e836409676751234ba032a58195e250f9611757"
+      "bytes": 1953,
+      "sha256": "1fbff5c39cf807854e6446ef8516c2b0f77d875630c09b530939698a17e61654"
     },
     {
       "path": "skills/powershell-engineering/SKILL.md",
-      "bytes": 2118,
-      "sha256": "df5e7ca8213b6aee013f71e5023f7d1b6b045c449a15747ddc9e16aef16e4953"
+      "bytes": 2225,
+      "sha256": "c08ece8a24542c0ff06604729e503110244d76f928932bd0b68fcd608059f401"
     },
     {
       "path": "skills/presentation-design/SKILL.md",
-      "bytes": 1415,
-      "sha256": "b2409e987bab51df822a74b7ae8cf3fac062ffbc1ad950c99a6c6adfb0998944"
+      "bytes": 1471,
+      "sha256": "4014645f6e6665f49f1b6fd9e596a5450f2ffd1f6dbf14fd0546912760fd17bd"
     },
     {
       "path": "skills/pricing-strategy/SKILL.md",
-      "bytes": 1621,
-      "sha256": "d6d6d297902f988faaef47ffe315329a01bc6476741769b130f48b04c46ba191"
+      "bytes": 1691,
+      "sha256": "ed42e2d38ae3f8f5297014a3be2c19f43ef083cebec8cc0a03038b75a3c613d1"
     },
     {
       "path": "skills/probability-theory/SKILL.md",
-      "bytes": 1588,
-      "sha256": "268bb02bb9e5ee6fd9a6d1ca22689aa51c64bf6d236820c6b0bf08a0e6143279"
+      "bytes": 1663,
+      "sha256": "3c83c0fb893e70afacd9b8827b0c17d4592119efff8963dadfb32e78b0707ea3"
     },
     {
       "path": "skills/process-management/SKILL.md",
-      "bytes": 1845,
-      "sha256": "42ae0d7b80262d47d0b50382314aa0c8a1cde5907dac8bef8516087fd54cbcd0"
+      "bytes": 1938,
+      "sha256": "00c311b890854ad1bd902f8cab49c45bb301ecd4f57cca1cfc335165d1a9fcc8"
     },
     {
       "path": "skills/product-market-fit/SKILL.md",
-      "bytes": 1577,
-      "sha256": "a1228732febf24c85e190f90a274e0d4b83527b0e2151b1a3de73cf2d8415bb5"
+      "bytes": 1645,
+      "sha256": "c1d0711aa127806f372cf9423c858071a39ccdd39dfbc5db3f063309017ae970"
     },
     {
       "path": "skills/product-roadmap/SKILL.md",
-      "bytes": 1545,
-      "sha256": "0b7e473b78db2aeffdff65044cdcfd4e5cc9122150401b390517a0875452219b"
+      "bytes": 1609,
+      "sha256": "467b3adbe700803e008f5d6b50d55d3c63152e09f67c97b2c396d83dd0f5d4a6"
     },
     {
       "path": "skills/product-usability-audit/SKILL.md",
-      "bytes": 1631,
-      "sha256": "cd89d22e991b4c001c64dd0b3af663dcaf731dd818c3e0bc19ef0d67473296ac"
+      "bytes": 1698,
+      "sha256": "cb246ea5556655bc3f61e7e95e6200ba71d37643be22afbe46bb9de642f654bd"
     },
     {
       "path": "skills/production-readiness-audit/SKILL.md",
-      "bytes": 1821,
-      "sha256": "b8106651c02bb01b69283bacf03431fc83ee5f802410220db791223b628b32a0"
+      "bytes": 1894,
+      "sha256": "f7409a96547e0d9a37d7b56f555e4c2da12faa4861d97fb270b3e5ea79facb28"
     },
     {
       "path": "skills/project-completion-verification/SKILL.md",
-      "bytes": 1548,
-      "sha256": "a3a96cb00d4785775be739c246ab4a058f5f242cd3ea4788cc3a61107484762b"
+      "bytes": 1618,
+      "sha256": "17e41316250275a132b87b05af6931131bab2730c5d5f64eaf921db102a9e8e3"
     },
     {
       "path": "skills/project-discovery/SKILL.md",
-      "bytes": 1744,
-      "sha256": "08b7b389cee22d71917c115b3beff65630e12c2bf1442f410fefcd1404f0acdf"
+      "bytes": 1844,
+      "sha256": "bdb114c38f46ae9951be3af0dace48fa001ccefcd46920d1a6014d10a24f2c68"
     },
     {
       "path": "skills/prompt-injection-defense/SKILL.md",
-      "bytes": 1998,
-      "sha256": "c78c9ec8775a80fc263b9faa6b2b261dc60f8b2931c980c97b5e742e8ea1c56b"
+      "bytes": 2109,
+      "sha256": "879c70b4fc547eb8d7729eef0ae4b4bb407fb29d028e95631a60a647a7cefc5e"
     },
     {
       "path": "skills/property-based-testing/SKILL.md",
-      "bytes": 1794,
-      "sha256": "6ad021a3813cdc192fff048b0d21c3d13c973a3f2ea952680a79fc50d05354c0"
+      "bytes": 1888,
+      "sha256": "86fed33889e0146ecc05f544995e59eaa5c45e0d04cecdb6e53fd4ace1dd3cc3"
     },
     {
       "path": "skills/python-engineering/SKILL.md",
-      "bytes": 2236,
-      "sha256": "bd9f6a108b862bfa0d224ebf884c0e7d0c86ceadf48217351ad4b346940d6a61"
+      "bytes": 2327,
+      "sha256": "3a838eaffc35700b00003eccd8fd6e752d15f05aa7066b3fb935ff1ee82aad70"
     },
     {
       "path": "skills/pytorch-engineering/SKILL.md",
-      "bytes": 1895,
-      "sha256": "078ad24865d6a43ec0c9044e0a8a312e59ff5cad12ae7a850e6931cfe1f293aa"
+      "bytes": 1983,
+      "sha256": "e409465d367ceedcdaa768fa329ed362ad86dfb1ace2cb18791397cbf70e86b9"
     },
     {
       "path": "skills/qlora-training/SKILL.md",
-      "bytes": 2037,
-      "sha256": "852b48f9aa3651a7af367ba613448a8c92250116e4e464c420ca31ffb762ce36"
+      "bytes": 2129,
+      "sha256": "88b6f6431f366ea7f7f0b6024108cae9f2f0e7b6bedc25b4f5d0ddd042102fcd"
     },
     {
       "path": "skills/quantum-mechanics/SKILL.md",
-      "bytes": 1602,
-      "sha256": "33ffba6db990b068bd33dc9a277ce7e208ab04e949d4abea099dba7a0d3a144b"
+      "bytes": 1678,
+      "sha256": "1c18960f769ad3ef6cb7e4ed1a665f7f8856aa4e3f2448a57193dad0cb3fbfd4"
     },
     {
       "path": "skills/rag-engineering/SKILL.md",
-      "bytes": 2070,
-      "sha256": "177475a26052390c7013c9d04177de12cad688d10c201f1020585982bbb513d7"
+      "bytes": 2196,
+      "sha256": "8472f2f12be9ee5bce10eebfa2791f21235b6ae57836178144d44490b61d4641"
     },
     {
       "path": "skills/react-engineering/SKILL.md",
-      "bytes": 1708,
-      "sha256": "066706274e1fc1dd6b72f83c1f47e6f8c8ff49ea7257363c4fe68c3c860e7b3c"
+      "bytes": 1778,
+      "sha256": "963469762f8fa5da853ff97d86826f7a2d699a3b5914a908392c581ca1bc687c"
     },
     {
       "path": "skills/read-only-project-audit/SKILL.md",
-      "bytes": 1811,
-      "sha256": "35daae27929ca941510be542b9bcfae77bb7d4145fa91a68e781df5d59435892"
+      "bytes": 1900,
+      "sha256": "bba1116e6a0f89906e89bfb2f5f35d663afb25d095d1b8e529adf97a4c29dcbd"
     },
     {
       "path": "skills/real-execution-enforcement/SKILL.md",
-      "bytes": 1683,
-      "sha256": "f44473bb33b9d886eab5b3a95a4c4510fd43bac4f2c0cffa4087d865e6222dae"
+      "bytes": 1753,
+      "sha256": "b0730d6c493651920f92820472d539ad878d0583bb8ea685019927e549d21603"
     },
     {
       "path": "skills/real-time-dashboard/SKILL.md",
-      "bytes": 1637,
-      "sha256": "cb5577f7c1e801c998541bb9aaf4ff10aeb11f0248fc9d01a386a35131ef480d"
+      "bytes": 1714,
+      "sha256": "073813595ca673f52a056f18229cfcc002048eea7af410ec1f98268ed05dd8dd"
     },
     {
       "path": "skills/reasoning-architecture/SKILL.md",
-      "bytes": 1959,
-      "sha256": "2254f6a5be3894388f9fbe1e0aad02003d3c20f9758f9d91555524eeb708943b"
+      "bytes": 2074,
+      "sha256": "fcec1fdc8929e3e31486633dd6fd2ac1514929f2ab62be1aea49adc9ba08b9fb"
     },
     {
       "path": "skills/regression-testing/SKILL.md",
-      "bytes": 1771,
-      "sha256": "a5b5b6d0c4a951202fecd62dc7064adefbdfb82c5dd18218bb4e410ae30f3194"
+      "bytes": 1862,
+      "sha256": "43dfda081fd250d5b485351612a221fc28f53880c52c98b3ab569c1f10594f93"
     },
     {
       "path": "skills/reinforcement-learning/SKILL.md",
-      "bytes": 2024,
-      "sha256": "3c54810e0aa945f154fbb1c69a67b6f188f79b35b7faf4740b155bc3066a395d"
+      "bytes": 2128,
+      "sha256": "da5859a4e3b50c5306cd4a696d47c8c6ea8ff10c18af0e3a802ae29e06eb2200"
     },
     {
       "path": "skills/release-engineering/SKILL.md",
-      "bytes": 1489,
-      "sha256": "a59cc4891d34a2e17fb7cad8f86ed11d9d6305885015ea1ba37fe21f35a07a17"
+      "bytes": 1557,
+      "sha256": "42baaad43e8dd663d4d09b835bb1f07e231caddae7a7509c88e5109c8de22c7a"
     },
     {
       "path": "skills/remotion-engineering/SKILL.md",
-      "bytes": 1770,
-      "sha256": "f01e64b03e31f2e8dd53dcb75be5e47be9a77a76cdf4d5d621ac52260fe7ab9d"
+      "bytes": 1828,
+      "sha256": "609985e255a7e954e66f16169ff31fd4bb4135c6e8ed2b55a0957113c08dbbe9"
     },
     {
       "path": "skills/requirements-engineering/SKILL.md",
-      "bytes": 1704,
-      "sha256": "8c7082a31b953f59ffdbb5d306b51ea1122593134b2ec5b9145b4621e62593c2"
+      "bytes": 1793,
+      "sha256": "2c565ef82a61cb0f6c2b84fef18365cc464ba4b944e8312941db33e25a0eb6b7"
     },
     {
       "path": "skills/research-falsification-testing/SKILL.md",
-      "bytes": 1652,
-      "sha256": "bd5a5573a1cab62a2f84f9fa86a6bbf7b3acbd4bc9f9188895f7a55ce21024fc"
+      "bytes": 1741,
+      "sha256": "b0bd6682db43539a17a814e6acb585a615d919969c00ae042924f5b0bde52c0e"
     },
     {
       "path": "skills/research-gap-analysis/SKILL.md",
-      "bytes": 1667,
-      "sha256": "08895b3a359aa4fd4f7818a779e4c5e449a637244c97fd431fff72e9971b6b1d"
+      "bytes": 1732,
+      "sha256": "3fde899b4f9ede7de031c98adabd4e2cda827f2fa39360f61365cbf446e71712"
     },
     {
       "path": "skills/research-novelty-analysis/SKILL.md",
-      "bytes": 1679,
-      "sha256": "4e46e7ffcf38e535913598a572078cdafa1724f856d0184bf1e94a942b56389b"
+      "bytes": 1757,
+      "sha256": "f0cdc6c7f560700fa8f46c7d6b84a674c88e058eefdfe88db1bbb8a68eedbb33"
     },
     {
       "path": "skills/risk-management/SKILL.md",
-      "bytes": 1460,
-      "sha256": "f97f5893ad0dca103469d9c86755eb5caa8789c907695ccd2e9567710bc131ad"
+      "bytes": 1525,
+      "sha256": "917c8a2c864341ae76be04d6b7c73f9e6592a0a386f83f33316de96022c35201"
     },
     {
       "path": "skills/rlhf-training/SKILL.md",
-      "bytes": 1997,
-      "sha256": "302c1e01c08c91ab79481ff49c6092a35102aa7fcc881d40eb66acd34308facd"
+      "bytes": 2073,
+      "sha256": "850706fc0f6a31b780f195b4eb276f1669f02a9f547cc72848476b5919a178ca"
     },
     {
       "path": "skills/rollback-engineering/SKILL.md",
-      "bytes": 1590,
-      "sha256": "8a1f3cbcf459fa3ac1455600663263f10fbfb1cd8dd8903c5873c09bb8034d32"
+      "bytes": 1658,
+      "sha256": "51a2db09081019cdc6eda03bc11a7fec76c9d9dc02b30c791eca5ac55ab9506b"
     },
     {
       "path": "skills/root-cause-analysis/SKILL.md",
-      "bytes": 1835,
-      "sha256": "391587a5a9c6c36564419286cf116308bfde603b96c47e57fa40626d58674c30"
+      "bytes": 1916,
+      "sha256": "ae8e5b0f73899da74a38c1cd27e94b50c9cedf580b0dd5a301812b380ccfa498"
     },
     {
       "path": "skills/rust-engineering/SKILL.md",
-      "bytes": 2154,
-      "sha256": "d1d6e5f80ccbcf219973e58b0ed5872273f7aeebedf357fb9b34ac85cab94ea3"
+      "bytes": 2252,
+      "sha256": "4bc84a717abf7b17165ec59a862fcc99b64063d8574af765196437b6a665d9c3"
     },
     {
       "path": "skills/saas-business-model/SKILL.md",
-      "bytes": 1536,
-      "sha256": "c97784ce742bfd3bf7390c0571f4320432d57f8058ce494067d130dfd105a54b"
+      "bytes": 1596,
+      "sha256": "ae47bce054a210e29ca6c88d46b9a06848ffcb49b261875eb1a3c62e743641ef"
     },
     {
       "path": "skills/safe-hardware-optimization/SKILL.md",
-      "bytes": 1938,
-      "sha256": "d0b05dddedea99809aa284a015a47aac3178b18f8aeb18704b66c4322121ed99"
+      "bytes": 2015,
+      "sha256": "e3848ee7650c4d92a6343ce70013562763fafcb58aae6aeffe7006552b71203f"
     },
     {
       "path": "skills/scientific-peer-review/SKILL.md",
-      "bytes": 1709,
-      "sha256": "5eae489cd0efa3511b567626a4e1e5aabc8c9a5f96b396bf4c23e19cfe427a25"
+      "bytes": 1784,
+      "sha256": "e893e3db7a552641d3fec4d5d08932d01b589496607279b81cdbdb5e277265af"
     },
     {
       "path": "skills/scientific-reproducibility/SKILL.md",
-      "bytes": 1610,
-      "sha256": "289ca24b4dc18767818ef4e49ba1fe1ca7ae92c3eb807fd8671f4fc283b8a25c"
+      "bytes": 1691,
+      "sha256": "32035eb7fdd5032c8e45cbd62b3dd4b9bc3d16ab7f663f784ed694b5ad7cbb51"
     },
     {
       "path": "skills/scientific-research/SKILL.md",
-      "bytes": 1704,
-      "sha256": "a99194ecf9cff914c4855030feebb34aa7a917647200f650507a399470797318"
+      "bytes": 1788,
+      "sha256": "b57b4055f040dfc4ecbcc161009ab93a15722a823f57d97ab904eb555dbe1585"
     },
     {
       "path": "skills/scientific-simulation/SKILL.md",
-      "bytes": 1596,
-      "sha256": "cc51352fcae83a7d859488e69294c3d670551aa016ed9dc1b988fe229dfe3b63"
+      "bytes": 1670,
+      "sha256": "6755bb302a2536ae755aa0abacd1e4f7a36fae36f6db46bde021c07b5e14ac55"
     },
     {
       "path": "skills/scientific-validation/SKILL.md",
-      "bytes": 1613,
-      "sha256": "1a38f35e308eaea94dce76ccae455b769e58e14c106189263b4a9dbd7797e067"
+      "bytes": 1690,
+      "sha256": "4eb251074eec801a029910d6d3792a537af2e4bfa119cfcbb434aa3165b232be"
     },
     {
       "path": "skills/scientific-visualization/SKILL.md",
-      "bytes": 1737,
-      "sha256": "1fc6b2d21e7680f650a799d3d2d728b1a9e8cf78917468f79dfb8b1d5a0ca084"
+      "bytes": 1812,
+      "sha256": "98706e6ccea4bca77849145f68083514b6d443fecdaa5fe5f0f8da57a5f72477"
     },
     {
       "path": "skills/scientific-writing/SKILL.md",
-      "bytes": 1613,
-      "sha256": "210e460971bdd0bbbd7e63158b6ce90d109b1500d6059d04300fda5f949c1f6a"
+      "bytes": 1695,
+      "sha256": "08123b1384cc2b37de049afb2fb756826aa9ccd6ad1c5710a9c0445fc994c1bf"
     },
     {
       "path": "skills/scope-control/SKILL.md",
-      "bytes": 1530,
-      "sha256": "c9ac0cd10c476440f1abacc908857b3d91313646691ace2ccd838abcb034d09e"
+      "bytes": 1618,
+      "sha256": "6b7a7ff639cbbd5a33a344aaa35db7751216272558531fe55fbb8337a191fea1"
     },
     {
       "path": "skills/secrets-management/SKILL.md",
-      "bytes": 1716,
-      "sha256": "c2a5f1334a4fb5f4ed3655fc5a40214a0266d4c91c78bcda67465e8aec52db66"
+      "bytes": 1806,
+      "sha256": "f3b451d6761c5736ea04edb9762956a93b1f8ca056e7d96181b7909e99ab7e23"
     },
     {
       "path": "skills/secure-coding/SKILL.md",
-      "bytes": 1807,
-      "sha256": "6b459b05a70895e79f5e8b4999487e6732a595d417e56c7204d04eeb31fd0da9"
+      "bytes": 1897,
+      "sha256": "6309e18a8eea9e093a4a51be85830197442b42d50ab5693f41b4c5783326f07d"
     },
     {
       "path": "skills/self-correcting-ai/SKILL.md",
-      "bytes": 1950,
-      "sha256": "6a0eef89a8e571ebb2406750b781409c46b74536d6e0be7421f9293dbfa80262"
+      "bytes": 2065,
+      "sha256": "8f198bdcb7a5fcb1b3c863eef65994b215cc351d5867229070f74ddd17e6743e"
     },
     {
       "path": "skills/self-critique/SKILL.md",
-      "bytes": 1658,
-      "sha256": "3a6bd1e0346e49aefe09716d9dbe3aa476ce9dfb656aef8961ac101bdacdce6b"
+      "bytes": 1735,
+      "sha256": "6530b066ab0287e129524b000bbb65940f1f172aee042edeaa80559ce39ef165"
     },
     {
       "path": "skills/semiconductor-architecture/SKILL.md",
-      "bytes": 1792,
-      "sha256": "233d7bd706009010c3c2c81684e679be34573fedca24ad6fc3c35cee7c08d9ec"
+      "bytes": 1884,
+      "sha256": "0ee4043e13b6818875bdf75133170cc2a94db0a1066ae0a62e35554c9f0a05c1"
     },
     {
       "path": "skills/shader-programming/SKILL.md",
-      "bytes": 1875,
-      "sha256": "8b799417e3a8050e51bf3e32c921b91a7393cab161f2365af3db3c362fd99711"
+      "bytes": 1978,
+      "sha256": "7db48d30eb1e959f07edb55b79d293306f01c52188fa9365487d8f6b3e96b596"
     },
     {
       "path": "skills/skill-creator/SKILL.md",
-      "bytes": 1878,
-      "sha256": "2bf978e479c2937d6306e7e0e74459e2937a10835c89f953ccb6120ba1a767e1"
+      "bytes": 1965,
+      "sha256": "61b9fa9a82e5a93c098f6658deae62cd0512418660bea78699d29e98b7e2ab09"
     },
     {
       "path": "skills/skill-evaluation/SKILL.md",
-      "bytes": 1598,
-      "sha256": "d0d59be2e759163554aa96be09e7b53c76cf7d56c339a15e8fc96b8bd2b81bbe"
+      "bytes": 1667,
+      "sha256": "8e92d099e8b496aacbae1993b0521b2854b996f61870046f36563f8f726b59eb"
     },
     {
       "path": "skills/social-media-strategy/SKILL.md",
-      "bytes": 1407,
-      "sha256": "a0950028c69d9179dcbc21c46b4f742b7c8fb055ae9a10d8d7f841349e4b7423"
+      "bytes": 1482,
+      "sha256": "6d46b36b5e263c32c8b5c1b564ad1433a54a1b7129e968def68f3852d4823406"
     },
     {
       "path": "skills/software-architecture/SKILL.md",
-      "bytes": 2694,
-      "sha256": "380954031f804d875c1303687aa7df75373601f3240b7aa7cbffa069c94fc091"
+      "bytes": 2816,
+      "sha256": "6c785a53d788680bf30f6d5cb647e814a43a4cdf14eafb6a04a0f7588223eee4"
     },
     {
       "path": "skills/software-documentation/SKILL.md",
-      "bytes": 2172,
-      "sha256": "9a98ecc06ac4ebdf3bb8f176b42e4bb569617a4bbf444fe2e33c241a60e86b5e"
+      "bytes": 2283,
+      "sha256": "4d4da0000cd0e82374baced2055faec6590f3cd88b415e472d44b6b5a2937605"
     },
     {
       "path": "skills/sparse-computation/SKILL.md",
-      "bytes": 1877,
-      "sha256": "4901eba9e5700541bcdc22d38fd1d7bee6f94ad2fa8634da6af43a5bdc9623eb"
+      "bytes": 1958,
+      "sha256": "31e4eb53f023d14496b428dd4f6835a0c91a6b27e50cded28d1c2e9d673f7b12"
     },
     {
       "path": "skills/spreadsheet-engineering/SKILL.md",
-      "bytes": 1587,
-      "sha256": "32145a97432cec80fac9b0e158ce0ceccf1b07c71cd0ccc0ac5198ed4b06397d"
+      "bytes": 1664,
+      "sha256": "e82325ae414b5eb8c636aff09504701863c0cbf4c6351040c4f94c0d321b479f"
     },
     {
       "path": "skills/sql-engineering/SKILL.md",
-      "bytes": 2084,
-      "sha256": "85219dc21c79c36f2ada8f7f8f57928b9bbe543215d1afb24ac517b56480f2d2"
+      "bytes": 2190,
+      "sha256": "b21e616ffed4c7bd26ea4bf01b3956a929cbf92447ba06b1a4638710aa901392"
     },
     {
       "path": "skills/startup-strategy/SKILL.md",
-      "bytes": 1707,
-      "sha256": "27f36e63825efb96d62543885921b885e8b70699896644695203c0a325ea348d"
+      "bytes": 1786,
+      "sha256": "87da93d979a4e85b564e2e0ce93d7198765de9830cfabc341e1444d7444fbfd1"
     },
     {
       "path": "skills/state-space-models/SKILL.md",
-      "bytes": 2029,
-      "sha256": "6886e9cd510cf7fd2092b7c33b3cf75e3dd0ac556d1317b725bfa3fb7ec5bbd0"
+      "bytes": 2121,
+      "sha256": "b5b7b1788eba74f06ab63875572b21b0f8ac7f3d863dcea3ddf84b4c90f92839"
     },
     {
       "path": "skills/static-security-analysis/SKILL.md",
-      "bytes": 1599,
-      "sha256": "51f1a1659c1053e8fbbb992b6bf9da2d34220fa5d71ab34af6d50d7995c27246"
+      "bytes": 1673,
+      "sha256": "f917bffc1ccdabc5e7ceecaa6279cae6565a15dfae968a871ee836d2b3a98eaa"
     },
     {
       "path": "skills/statistical-analysis/SKILL.md",
-      "bytes": 1727,
-      "sha256": "c8d839510fb31584715bd979dbfe5ee681c411e6659fa2f5cc82216569fc0605"
+      "bytes": 1820,
+      "sha256": "4fa7815adff855bd5a510052b8d411bd1d7a8e7282507aac625ed353d034d05a"
     },
     {
       "path": "skills/stress-testing/SKILL.md",
-      "bytes": 1827,
-      "sha256": "692ba37f8b6c33f9669d3e0c2ce8962cdda60e8a8242408135c17ad2302d7412"
+      "bytes": 1898,
+      "sha256": "9437b121f91c735f0b740e72db4cb1e56c0721ade0703e6ef9f7716368d3bc7a"
     },
     {
       "path": "skills/supervised-fine-tuning/SKILL.md",
-      "bytes": 2059,
-      "sha256": "666743c0eb4585e2398e6d362e5057a53483cb576fde9f8174ceca10d0839b1f"
+      "bytes": 2174,
+      "sha256": "14ad551a3af73d5850a7c73d0db27c71ac6ab937bac1bb75da215bc587438b5f"
     },
     {
       "path": "skills/swarm-intelligence/SKILL.md",
-      "bytes": 1902,
-      "sha256": "f1e6ce83d5d6f09c1603fc28bd22c58953f63da8ada92da4aa75e8072553ac11"
+      "bytes": 1990,
+      "sha256": "7783f4f1da746f3f9b30b25c08033fe31c74bdee9628db2d26c2c2fbee3eef8e"
     },
     {
       "path": "skills/swift-engineering/SKILL.md",
-      "bytes": 1879,
-      "sha256": "4204e55e60de7d177c9529dec4836c99e7cdb04a6518f4c8476195c8ab99edd7"
+      "bytes": 1981,
+      "sha256": "3e309d90563b38a28f0fa3d56a9012688cd867afdd676f448e22ff24a9246930"
     },
     {
       "path": "skills/synthetic-data-generation/SKILL.md",
-      "bytes": 1926,
-      "sha256": "8310087f59a0e6f0e155b889bd07f39e98662dd1171d3ff020ee564f81ed1711"
+      "bytes": 2023,
+      "sha256": "1e2cdffeb7a3c6710cd0503946bc761123531bef1380cdbd12e8205c5bc56d17"
     },
     {
       "path": "skills/system-design/SKILL.md",
-      "bytes": 2316,
-      "sha256": "baefd64425cb3127da386ee25fa738331ead1d10cba1fdc156a718910fccfd7f"
+      "bytes": 2451,
+      "sha256": "c78919992b96b9b2a8fc22eec109eb08216d41e9d439ca951297be6d559e052a"
     },
     {
       "path": "skills/systematic-debugging/SKILL.md",
-      "bytes": 1900,
-      "sha256": "21976b6876085e0d4ad078bc2e22a6fa537f6899526c6c4b672ae8e695c8bf30"
+      "bytes": 2002,
+      "sha256": "9ac80732ac27e928afe5673ef52388119d05ab33053518e0e7ab5ffd605a3b45"
     },
     {
       "path": "skills/task-progress-tracking/SKILL.md",
-      "bytes": 1424,
-      "sha256": "6b465f04a019cb1c131cad60f67d42ff2a7e84c65176f145a467bd76dafda177"
+      "bytes": 1491,
+      "sha256": "d04fb58428b1388af58b4b940fbe2ea38477c7892431b2302a0282024b540d63"
     },
     {
       "path": "skills/tauri-engineering/SKILL.md",
-      "bytes": 1732,
-      "sha256": "bc3f84de6b30582e22b9b4c6d0567c91d00dacb0143aea137b81df387f152554"
+      "bytes": 1797,
+      "sha256": "a406556f582eee915da53e4b104fe105d07939b4fad9c770e43bf987ae6a19ad"
     },
     {
       "path": "skills/technical-content-writing/SKILL.md",
-      "bytes": 1530,
-      "sha256": "52299e1ec75370410a1a1981d47466269eca2d770e2c96a8ece4b0340ff53b55"
+      "bytes": 1608,
+      "sha256": "d653553b5cc8810c7373a130af2b28382f649b77337d7ee12ac454c25f6820c0"
     },
     {
       "path": "skills/technical-debt-analysis/SKILL.md",
-      "bytes": 2125,
-      "sha256": "e2c6433462ee56cd65dabe53b11db81b7745850fbd2f6cc10feda06c35c04c57"
+      "bytes": 2233,
+      "sha256": "ffa75d08603a02e7f979faf5427bfaf44ac6c2d96283d37c81dc6f8325025c26"
     },
     {
       "path": "skills/technical-engineering-drawing/SKILL.md",
-      "bytes": 1766,
-      "sha256": "1db1b14a600d2f6007fee81e479d6ca5189006a559c9f6a17c02befa5cb1ac8c"
+      "bytes": 1851,
+      "sha256": "7ca322095f0a29dd6972a33e3e7ecf4e086b9d602f11f9c30e6bd8a883a3ec0a"
     },
     {
       "path": "skills/technical-translation/SKILL.md",
-      "bytes": 1604,
-      "sha256": "d751156b0107f2d17f7719200f4220081abb38db52a30b54c36f70de76c1654a"
+      "bytes": 1808,
+      "sha256": "2859d5ab33bef5e480c085d1eba6c2e183c121fc9e886d3c826679cbf6389029"
     },
     {
       "path": "skills/temporal-consistency/SKILL.md",
-      "bytes": 1698,
-      "sha256": "71a62508ff6f960fa0638282bcd3ed01d71f097a2fc050392cb705a7189a4e30"
+      "bytes": 1768,
+      "sha256": "a7d0eab68b55e35a07e2f9532ceccdf0340428084cd50a13bd7d7f0926b68d3c"
     },
     {
       "path": "skills/test-driven-development/SKILL.md",
-      "bytes": 1751,
-      "sha256": "a4bf936332dffe565d9b183cafff6b47faf8679da407d525fe5fc077526fa8a4"
+      "bytes": 1823,
+      "sha256": "dd89ba8b523ef0f22da94ef8498fe8bdedd653f6250d4e24c793ce0e252dbef4"
     },
     {
       "path": "skills/text-to-speech/SKILL.md",
-      "bytes": 1707,
-      "sha256": "b11b1af3601f5a7853a3d12161f8107363aa03c125ef2ad1e439c50866ef12c4"
+      "bytes": 1769,
+      "sha256": "42e5a1ab279d30eb4257b84fe44e3c1ea09fff5814db1b86eaaf8f5c443ca331"
     },
     {
       "path": "skills/thermal-management/SKILL.md",
-      "bytes": 1769,
-      "sha256": "a0376a0813ef604a72256574547c05858b957322ef196d36ae1827e144628d45"
+      "bytes": 1848,
+      "sha256": "485eee012e6cb4b9c29267c9be66caeceab35261a69e536b2804717d4e21f1a0"
     },
     {
       "path": "skills/thermodynamics/SKILL.md",
-      "bytes": 1541,
-      "sha256": "79606a4c8cc17e78468b38e92305b9950a304dac39c799eda2afe735bc60d200"
+      "bytes": 1623,
+      "sha256": "28ac479795d54df34e5781644feba9078366f1676f5e51a79e355e3dad7cc1b6"
     },
     {
       "path": "skills/threat-modeling/SKILL.md",
-      "bytes": 1613,
-      "sha256": "f88a7f723166a9b05871bc2b8384824110ee03bf50506f1dbf24a3110d7254d1"
+      "bytes": 1686,
+      "sha256": "3a0cb21a9fc5c31803d2df795b477269c29f3866ec85d98ee5d8a69395f94bad"
     },
     {
       "path": "skills/tiktok-marketing/SKILL.md",
-      "bytes": 1407,
-      "sha256": "6d90ef2b754aa49b1e35efcec94e246bcbda5cb0c5ecc842e732256a116ce4c0"
+      "bytes": 1462,
+      "sha256": "e256bda3c95a36ad3b55112ab4cee8bb09ba19571383d409f8cd23778e7f78b6"
     },
     {
       "path": "skills/token-efficiency/SKILL.md",
-      "bytes": 1604,
-      "sha256": "0f57313f3cfa370efa2eb445905216fc57979020245c38f4124e67aa641f0fe2"
+      "bytes": 1667,
+      "sha256": "2caa0bc81548b22089a36f666008c2ef72508aac8f089bd8f0f746216b318bd7"
     },
     {
       "path": "skills/tokenizer-engineering/SKILL.md",
-      "bytes": 2035,
-      "sha256": "867199f870f9d5d49b82a9b068c392c491dc88c615ace2472d1f9a8a1fd0baff"
+      "bytes": 2126,
+      "sha256": "ebc0224788d7ec54f4dfdef1d22183ce4e0917c080b255182c2971f00746ce2d"
     },
     {
       "path": "skills/tool-output-verification/SKILL.md",
-      "bytes": 1614,
-      "sha256": "5e8a2b31746770079bbaa77511d4d4a77a88f5baf441668de6928aca474108d5"
+      "bytes": 1694,
+      "sha256": "ee577b781833c0bab6d801a90b288ca4fbedf3dd91eeded8206e9ff7daf4712c"
     },
     {
       "path": "skills/training-optimization/SKILL.md",
-      "bytes": 1977,
-      "sha256": "99ce7a6bc716f7bf7d69776ac42845e7968f954b5896c5564b9ab8651f3b0324"
+      "bytes": 2091,
+      "sha256": "a0ad02c125b4c0bfe83b10c8b47b26bddef306e5840d1428fb9938cd39c3ea2b"
     },
     {
       "path": "skills/transformer-engineering/SKILL.md",
-      "bytes": 1991,
-      "sha256": "6ac24395a30188a221f75b505300fe4ffdd8057ae110ddbb1decf2b67bfeabc6"
+      "bytes": 2115,
+      "sha256": "74cd71191025cc8332a799a539969c91aeb380e19962e929c600af4e267372d9"
     },
     {
       "path": "skills/typescript-engineering/SKILL.md",
-      "bytes": 2065,
-      "sha256": "dfdaff036550c7da6b3e6a92dc2e0d64601bf38ad4c83eb39936be334d8eff9b"
+      "bytes": 2162,
+      "sha256": "66010119767eedc32ab2abff4084b496acbf82dcb5cc94dcfbf27b2fb1cca912"
     },
     {
       "path": "skills/ui-ux-engineering/SKILL.md",
-      "bytes": 1706,
-      "sha256": "b2fc01e8e92da671039273e836d9f679e7ce72cf055c95bbacb0899f5c8ae7e0"
+      "bytes": 1786,
+      "sha256": "950f1d0b08124241a264dde602d5604ea237ee796633fae18cae02b190ddcee2"
     },
     {
       "path": "skills/uncertainty-quantification/SKILL.md",
-      "bytes": 1576,
-      "sha256": "2c3f79adad6a389c9c4335d65661b886b0f3df004058f1b08858f03846bdc06c"
+      "bytes": 1644,
+      "sha256": "9a1208728af5bf3c96c0af030ad94dd37e8e53c036940ba2463313358a3b8dc1"
     },
     {
       "path": "skills/unit-testing/SKILL.md",
-      "bytes": 1887,
-      "sha256": "3a7321f8e80089a64c7351bb0bd5becd935f39d21b4b1e249857783d9879e3b3"
+      "bytes": 1971,
+      "sha256": "b479e75aa0cc998f1e93bd93e804fa6991f407c22ad3bc3b6011233cbc1c3b97"
     },
     {
       "path": "skills/video-compositing/SKILL.md",
-      "bytes": 1645,
-      "sha256": "aa59d4b0dfa8337f7bf0149e7813214a96f24462ee8926d6284b331f9bea6b42"
+      "bytes": 1724,
+      "sha256": "5a97b4923cc9c969571f8326ec345a68e26393fc0d29923492546ce0b495631a"
     },
     {
       "path": "skills/video-generation-engineering/SKILL.md",
-      "bytes": 1961,
-      "sha256": "c2f4a8f68628f7e5df06f6658f4297f5af2e396b1fcc0d39408b4abfc7b34c43"
+      "bytes": 2041,
+      "sha256": "1761263ef7b916564e19f2b71d6905102e086a2979abf82011a82a0ccc257b4d"
     },
     {
       "path": "skills/video-pipeline-engineering/SKILL.md",
-      "bytes": 1643,
-      "sha256": "2dfe0f09f73cb670e244a6f6649bb25be92465d3efba4b95d7313cb1ad93893d"
+      "bytes": 1718,
+      "sha256": "6c7d215c77709d1ae83fa6db7edf5d87976ce3e1ccf0c2dfc6e4eb3a8fa9ba40"
     },
     {
       "path": "skills/video-quality-assessment/SKILL.md",
-      "bytes": 1650,
-      "sha256": "c01dbcec5ec0ba4f870a19e64467b975b34e745836b4f269101821e0e2bfc14c"
+      "bytes": 1721,
+      "sha256": "70a5f323e41c48d3fb71d370115f2bdb50885ee9e21ceadd12288e24f0b767a6"
     },
     {
       "path": "skills/video-rendering-optimization/SKILL.md",
-      "bytes": 1688,
-      "sha256": "2db2cfbc0a4216a21e51dc97e34b2005cf5b3a790dd91f6cd4001d2a090121dd"
+      "bytes": 1757,
+      "sha256": "8170419942613979d2b69ff627b74debccd496e2813a8354648bd8fe3e4d7d13"
     },
     {
       "path": "skills/vram-optimization/SKILL.md",
-      "bytes": 1956,
-      "sha256": "427b6cc4a0f93a8dbcb2b8d404b438394a61710a26545823dc46c6938ce7b9e1"
+      "bytes": 2040,
+      "sha256": "dedbaff31b4839f7f53b16dfd9e12882ee7901542acc2ab4b4a41ff7da7f3a45"
     },
     {
       "path": "skills/webassembly-engineering/SKILL.md",
-      "bytes": 2016,
-      "sha256": "fbb7d53ad25006599eafe751df68d78c3152b02568617748cd0e85e911e5cc03"
+      "bytes": 2103,
+      "sha256": "50b05b28e899a7217ee00c1cc163b1c669248d5ecd88dfd993b728dc5b742d6a"
     },
     {
       "path": "skills/webview2-engineering/SKILL.md",
-      "bytes": 1856,
-      "sha256": "349cce7ed26c068c3e7dbba97ee4b87bd9305ea84d4fc082d76e371cfb8f2980"
+      "bytes": 1933,
+      "sha256": "3d3744dc86ba3e20a4bdea29d0143dbc0a93f7abdd94dfc0be5fa2b207b60c18"
     },
     {
       "path": "skills/weight-analysis/SKILL.md",
-      "bytes": 1857,
-      "sha256": "58d88b1068ea2467ad4e197e3d9668151b237c6477f56a63148f735cff38a835"
+      "bytes": 1964,
+      "sha256": "ae59cca1e8b7ac0f33bee09267975d2d121a33d0e4a338388a320fea1b2d5946"
     },
     {
       "path": "skills/windows-desktop-engineering/SKILL.md",
-      "bytes": 1846,
-      "sha256": "12f0765866254163d310b2f0000fed70bd6f49e03cb9ceb66272d813778c9b3c"
+      "bytes": 1920,
+      "sha256": "33b871070039b79dcd5b8c086515a36e284f02ad97e67a9d253e2bd9f9794512"
     },
     {
       "path": "skills/windows-internals/SKILL.md",
-      "bytes": 1907,
-      "sha256": "e4d81710c8f7a90bb9b6f9044a0fee8a1f6aac53efeda4c569d000ea281bc29e"
+      "bytes": 2004,
+      "sha256": "947537d55399e1d0e98a4edfbdee2f83c587565990fd2ead24faae8e99b7b69e"
     },
     {
       "path": "skills/x-content-writing/SKILL.md",
-      "bytes": 1413,
-      "sha256": "159ff03ef76b75fbd3c056f7466738a3654bbb22045ea876f75760ae136c5578"
+      "bytes": 1450,
+      "sha256": "60dcfba556ba358008774c1a44adf9271aa92a378d4dcd57158ea44120aa5703"
     },
     {
       "path": "skills/youtube-scriptwriting/SKILL.md",
-      "bytes": 1449,
-      "sha256": "c9ca3b7ded002dbcb7bd326afbfc64e00018767804e4e7b1553235e549037bed"
+      "bytes": 1513,
+      "sha256": "716f1dc1a9d7c14817839fddb4bb96b902a6c194d7640a2c290313df1173a79c"
     },
     {
       "path": "skills/youtube-strategy/SKILL.md",
-      "bytes": 1404,
-      "sha256": "dd2e20d0437b82a48bfed59974a0feeac6ebb160e3fd92139bd205a0a7743319"
+      "bytes": 1471,
+      "sha256": "948b4c2e28e8b5f8e02e0f80555d1c01c01effda850e5beb06fd2e7a9914df87"
     },
     {
       "path": "skills/zig-engineering/SKILL.md",
-      "bytes": 1843,
-      "sha256": "f59c8c145d6ca1da712b3ea02884d20a010012fa4aa62d8e44cc0ada12c22f86"
+      "bytes": 1926,
+      "sha256": "1b2eb3302e03e3d50e129116571bbcadc5af0e0df3e008f63d47699bcacdc3ed"
     },
     {
       "path": "SKILLS-MANIFEST.json",
-      "bytes": 221210,
-      "sha256": "1269dc2b150cf7feb312426744090b9093bf24fc66ee9209b5513dd9c9fb5469"
+      "bytes": 247348,
+      "sha256": "2d41f5040d55976b1112b90c6714880b8d62b734b5431427b326adc0ff226c61"
     },
     {
       "path": "tools/build_skills.py",
-      "bytes": 10509,
-      "sha256": "795e7c07b402834766f75fe415ab09f0caa8ae243fc9fd0d27a851900a9c0163"
+      "bytes": 11038,
+      "sha256": "45d06a554011061c1b525389a9540004b1c2a6df0627a23ad115a2cad4671a6d"
+    },
+    {
+      "path": "tools/eval/baseline/heldout_cases-lexical.json",
+      "bytes": 12687,
+      "sha256": "18244583c4128484f9d7b5994e648b0935113c6cbb8ac52cc0a371fa373986eb"
+    },
+    {
+      "path": "tools/eval/baseline/trigger_cases-lexical.json",
+      "bytes": 24053,
+      "sha256": "34183767b970905aa89bc1af8452adb0972f55478d6b6aa0caf0b2b5221e5ee2"
+    },
+    {
+      "path": "tools/eval/heldout_cases.tsv",
+      "bytes": 5879,
+      "sha256": "790d17f1eeeb8a07a650814c6760b8ce1c14b5526b0fbfce4b0930577b56c62d"
+    },
+    {
+      "path": "tools/eval/README.md",
+      "bytes": 4298,
+      "sha256": "3bd482c70ce83a3872bc8003329389ee6544e446916106da785db7618b2056b2"
+    },
+    {
+      "path": "tools/eval/results/heldout_cases-claude-cli-haiku.json",
+      "bytes": 703,
+      "sha256": "86bf152790309baf3e3f2951de2ba040ba9078f2bc653c98b3db5532b425170e"
+    },
+    {
+      "path": "tools/eval/results/heldout_cases-lexical.json",
+      "bytes": 31452,
+      "sha256": "5769fc795197dee3fe591f75b835577bc4d27e2130fdde47655498545f737521"
+    },
+    {
+      "path": "tools/eval/results/trigger_cases-lexical.json",
+      "bytes": 106542,
+      "sha256": "2824cdf93d2b9b5e2493f098bacbc70211a3c09f223993fd51907e6db2437ea0"
+    },
+    {
+      "path": "tools/eval/run_trigger_eval.py",
+      "bytes": 8526,
+      "sha256": "8d106c70f6ebda7ef2680dee39979c181614059ae842defa145b97a66d0403df"
+    },
+    {
+      "path": "tools/eval/trigger_cases.tsv",
+      "bytes": 29750,
+      "sha256": "bfa00cd9aae4a63f7257fdaf2633149a05307ff66809aa95d63726ce98662691"
     },
     {
       "path": "tools/skill-src/01-software-systems.txt",
@@ -3189,13 +3284,18 @@
     },
     {
       "path": "tools/skill-src/14-content.txt",
-      "bytes": 12403,
-      "sha256": "af2e429f7a2cc8634ec6f6fe69decb9eb74b621e55e6bd0aff811eb4a686e425"
+      "bytes": 12552,
+      "sha256": "c96f9bb24d0c1d4318efdd68fa576b628724961d7ad06387b58d748db24f8c8b"
     },
     {
       "path": "tools/skill-src/15-ai-quality.txt",
       "bytes": 17880,
       "sha256": "9aa3a27f0f949827bb4a5efa4fe865a436d5f9e95244a620ae3a995541eaa91a"
+    },
+    {
+      "path": "tools/skill-src/keywords.txt",
+      "bytes": 29709,
+      "sha256": "be7fa6bd5db2b271f66a8bfd540e017e29b5773d487ab8b5e91421d4b6686c08"
     },
     {
       "path": "Validate-Skills.ps1",
@@ -3204,8 +3304,8 @@
     },
     {
       "path": "VALIDATION-REPORT.json",
-      "bytes": 1226,
-      "sha256": "5063b68c22806d592bc6cb85205b08b96fe43f1ba65cd4d02ecfd74679f49841"
+      "bytes": 1422,
+      "sha256": "378f0670ff4ea0e421ff60d2a6314b56efcad865e0972d200e7c3a2249418bc9"
     }
   ]
 }

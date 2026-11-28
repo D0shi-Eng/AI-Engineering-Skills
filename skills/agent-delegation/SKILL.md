@@ -1,6 +1,6 @@
 ---
 name: agent-delegation
-description: "Delegates work to sub-agents or other models effectively: when to delegate, writing self-contained briefs, choosing model size, parallelization, and verifying delegated results. Use when splitting a task across subagents or sessions, writing a delegation prompt, or deciding what to keep versus hand off."
+description: "Delegates work to sub-agents or other models effectively: when to delegate, writing self-contained briefs, choosing model size, parallelization, and verifying delegated results. Use when splitting a task across subagents or sessions, writing a delegation prompt, or deciding what to keep versus hand off. Keywords: delegate, subagent brief, hand off, parallel subagents, write a prompt for another agent."
 ---
 
 # Agent Delegation

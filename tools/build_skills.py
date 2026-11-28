@@ -96,7 +96,7 @@ EVIDENCE_LINE = (
 def parse_sources() -> dict[str, dict]:
     """يقرأ كل ملفات المصدر ويعيد قاموساً باسم المهارة."""
     data: dict[str, dict] = {}
-    for path in sorted(SRC.glob("*.txt")):
+    for path in sorted(SRC.glob("[0-9]*.txt")):
         current = None
         for line_no, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             line = raw.strip()
@@ -113,6 +113,14 @@ def parse_sources() -> dict[str, dict]:
                 sys.exit(f"bad line {path.name}:{line_no}: {raw}")
             value = value.strip()
             data[current][key] = value if key in {"D", "O"} else [v.strip() for v in value.split(" | ") if v.strip()]
+    # المفردات الشائعة لدى المستخدمين تُلحق بالوصف لتحسين التفعيل
+    kw_file = SRC / "keywords.txt"
+    for raw in kw_file.read_text(encoding="utf-8").splitlines():
+        if raw.strip() and not raw.startswith("#"):
+            name, _, words = raw.partition(":")
+            if name.strip() not in data:
+                sys.exit(f"keywords for unknown skill {name}")
+            data[name.strip()]["D"] += f" Keywords: {words.strip()}."
     return data
 
 
@@ -153,7 +161,7 @@ def render(name: str, category: str, s: dict) -> str:
         sys.exit(f"{name}: description must be 80-1024 chars and state when to use it")
     if len(s["S"]) < 5:
         sys.exit(f"{name}: needs at least 5 workflow steps")
-    purpose = TRIGGER.split(desc, 1)[0].strip()
+    purpose = TRIGGER.split(desc.split(" Keywords: ")[0], 1)[0].strip()
     out = ["---", f"name: {name}", f"description: {json.dumps(desc, ensure_ascii=False)}", "---", "",
            f"# {title_of(name)}", "", purpose, "", "## Workflow", ""]
     out += [f"{i}. {sentence(step)}" for i, step in enumerate(s["S"], 1)]

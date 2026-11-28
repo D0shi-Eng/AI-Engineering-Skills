@@ -1,6 +1,6 @@
 ---
 name: research-falsification-testing
-description: "Tries to falsify research claims: identifying the strongest counter-tests, adversarial cases, alternative explanations, negative controls and pre-registered failure criteria. Use when stress-testing a hypothesis or result, before trusting a surprising finding, or when asked to try to prove a claim wrong."
+description: "Tries to falsify research claims: identifying the strongest counter-tests, adversarial cases, alternative explanations, negative controls and pre-registered failure criteria. Use when stress-testing a hypothesis or result, before trusting a surprising finding, or when asked to try to prove a claim wrong. Keywords: falsify, prove wrong, counterexample, stress-test claim, challenge hypothesis."
 ---
 
 # Research Falsification Testing

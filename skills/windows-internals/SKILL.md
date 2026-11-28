@@ -1,6 +1,6 @@
 ---
 name: windows-internals
-description: "Explains and investigates Windows internals: processes, threads, handles, memory manager, registry, services, kernel objects, ETW, Sysinternals tools and WinDbg analysis. Use when diagnosing Windows behavior at a low level, analyzing crashes or hangs, inspecting processes and handles, or understanding how a Windows mechanism works."
+description: "Explains and investigates Windows internals: processes, threads, handles, memory manager, registry, services, kernel objects, ETW, Sysinternals tools and WinDbg analysis. Use when diagnosing Windows behavior at a low level, analyzing crashes or hangs, inspecting processes and handles, or understanding how a Windows mechanism works. Keywords: Windows, WinDbg, Process Monitor, Sysinternals, crash dump, BSOD, ETW, hang, registry."
 ---
 
 # Windows Internals

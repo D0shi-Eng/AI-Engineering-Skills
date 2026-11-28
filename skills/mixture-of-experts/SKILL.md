@@ -1,6 +1,6 @@
 ---
 name: mixture-of-experts
-description: "Designs and trains Mixture-of-Experts models: routers (top-k, expert choice), load-balancing losses, capacity factors, expert parallelism, and inference serving of sparse models. Use when building or fine-tuning MoE models, diagnosing expert collapse or imbalance, or estimating MoE compute and memory."
+description: "Designs and trains Mixture-of-Experts models: routers (top-k, expert choice), load-balancing losses, capacity factors, expert parallelism, and inference serving of sparse models. Use when building or fine-tuning MoE models, diagnosing expert collapse or imbalance, or estimating MoE compute and memory. Keywords: MoE, experts, router, load balancing, sparse model, expert collapse, top-k gating."
 ---
 
 # Mixture of Experts

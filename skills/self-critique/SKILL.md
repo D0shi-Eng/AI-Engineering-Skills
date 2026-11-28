@@ -1,6 +1,6 @@
 ---
 name: self-critique
-description: "Critiques and improves its own output before delivery: checking correctness, completeness, clarity and requirement fit, finding weaknesses and fixing them, with external checks where possible. Use before finalizing important answers, code, plans or documents, or when the user asks for a careful, reviewed result."
+description: "Critiques and improves its own output before delivery: checking correctness, completeness, clarity and requirement fit, finding weaknesses and fixing them, with external checks where possible. Use before finalizing important answers, code, plans or documents, or when the user asks for a careful, reviewed result. Keywords: review your answer, double-check yourself, improve before sending."
 ---
 
 # Self-Critique

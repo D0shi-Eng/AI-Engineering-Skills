@@ -1,0 +1,3545 @@
+{
+  "summary": {
+    "caseSet": "trigger_cases.tsv",
+    "backend": "lexical",
+    "model": null,
+    "cases": 310,
+    "positives": 300,
+    "top1": 0.8967,
+    "top3": 0.9433,
+    "seconds": 0.0,
+    "perCategoryTop1": {
+      "agents": 0.96,
+      "ai-models": 0.88,
+      "ai-quality": 0.9,
+      "business": 0.933,
+      "content": 0.867,
+      "hardware-os": 0.9,
+      "media": 0.95,
+      "programming-languages": 0.9,
+      "project-execution": 0.933,
+      "research-science": 0.733,
+      "security": 0.933,
+      "software-systems": 0.9,
+      "training-inference": 0.96,
+      "ui-desktop": 1.0,
+      "verification": 0.8
+    },
+    "negativesTopScoreMax": 7.623,
+    "positivesTopScoreMedian": 21.754
+  },
+  "misses": [
+    {
+      "expected": "clean-code",
+      "prompt": "This function is 300 lines with cryptic variable names, make it readable without changing behavior.",
+      "top3": [
+        "code-refactoring",
+        "clean-code",
+        "read-only-project-audit"
+      ],
+      "topScore": 18.282
+    },
+    {
+      "expected": "technical-debt-analysis",
+      "prompt": "Which parts of our repo cost us the most time? Give me a prioritized cleanup list with evidence.",
+      "top3": [
+        "task-progress-tracking",
+        "technical-debt-analysis",
+        "evidence-first-execution"
+      ],
+      "topScore": 7.088
+    },
+    {
+      "expected": "rust-engineering",
+      "prompt": "I keep getting 'borrowed value does not live long enough' in this struct; fix it idiomatically.",
+      "top3": [
+        "production-readiness-audit",
+        "real-time-dashboard",
+        "self-correcting-ai"
+      ],
+      "topScore": 7.037
+    },
+    {
+      "expected": "javascript-engineering",
+      "prompt": "My Node script has unhandled promise rejections and mixes require with import.",
+      "top3": [
+        "youtube-scriptwriting",
+        "research-novelty-analysis",
+        "bash-engineering"
+      ],
+      "topScore": 6.13
+    },
+    {
+      "expected": "llm-architecture",
+      "prompt": "Compute the parameter count and KV cache size from this model's config.json.",
+      "top3": [
+        "kv-cache-optimization",
+        "ablation-study",
+        "llama-cpp-engineering"
+      ],
+      "topScore": 17.729
+    },
+    {
+      "expected": "mechanistic-interpretability",
+      "prompt": "Find the circuit in GPT-2 responsible for indirect object identification using activation patching.",
+      "top3": [
+        "sparse-computation",
+        "error-localization",
+        "competitor-analysis"
+      ],
+      "topScore": 10.178
+    },
+    {
+      "expected": "self-correcting-ai",
+      "prompt": "Build a loop where generated code is run against tests and the model fixes its own failures.",
+      "top3": [
+        "self-critique",
+        "self-correcting-ai",
+        "real-execution-enforcement"
+      ],
+      "topScore": 13.822
+    },
+    {
+      "expected": "llm-inference-optimization",
+      "prompt": "Our vLLM endpoint has high time-to-first-token under load; tune the serving setup.",
+      "top3": [
+        "stress-testing",
+        "llm-inference-optimization",
+        "mixture-of-experts"
+      ],
+      "topScore": 16.889
+    },
+    {
+      "expected": "agent-communication",
+      "prompt": "Define the message format agents use to hand off tasks and report results.",
+      "top3": [
+        "agent-delegation",
+        "agent-communication",
+        "hierarchical-agents"
+      ],
+      "topScore": 19.095
+    },
+    {
+      "expected": "systematic-debugging",
+      "prompt": "This test fails only sometimes and I can't figure out why; find the cause before changing code.",
+      "top3": [
+        "read-only-project-audit",
+        "systematic-debugging",
+        "scope-control"
+      ],
+      "topScore": 14.587
+    },
+    {
+      "expected": "regression-testing",
+      "prompt": "Something that worked last release is broken now; find which change caused it and protect against it.",
+      "top3": [
+        "release-engineering",
+        "gap-analysis",
+        "systematic-debugging"
+      ],
+      "topScore": 10.897
+    },
+    {
+      "expected": "property-based-testing",
+      "prompt": "Use Hypothesis to test that encode then decode always returns the original input.",
+      "top3": [
+        "hypothesis-development",
+        "research-falsification-testing",
+        "statistical-analysis"
+      ],
+      "topScore": 7.461
+    },
+    {
+      "expected": "read-only-project-audit",
+      "prompt": "Inspect this repository and tell me its state, but don't modify or run anything.",
+      "top3": [
+        "real-execution-enforcement",
+        "read-only-project-audit",
+        "autonomous-task-execution"
+      ],
+      "topScore": 12.348
+    },
+    {
+      "expected": "prompt-injection-defense",
+      "prompt": "Our email assistant reads incoming emails; how do we stop injected instructions from triggering actions?",
+      "top3": [
+        "english-professional-writing",
+        "agent-architecture",
+        "prompt-injection-defense"
+      ],
+      "topScore": 12.758
+    },
+    {
+      "expected": "semiconductor-architecture",
+      "prompt": "Compare the memory hierarchy of Apple M-series and NVIDIA Blackwell for ML workloads.",
+      "top3": [
+        "nvidia-hardware-optimization",
+        "vram-optimization",
+        "embedded-systems"
+      ],
+      "topScore": 13.177
+    },
+    {
+      "expected": "hardware-software-codesign",
+      "prompt": "Which parts of this signal processing pipeline should move to the FPGA?",
+      "top3": [
+        "video-pipeline-engineering",
+        "fpga-engineering",
+        "code-refactoring"
+      ],
+      "topScore": 10.9
+    },
+    {
+      "expected": "literature-review",
+      "prompt": "Survey the research on retrieval-augmented generation from the last three years.",
+      "top3": [
+        "rag-engineering",
+        "literature-review",
+        "scientific-research"
+      ],
+      "topScore": 14.348
+    },
+    {
+      "expected": "scientific-writing",
+      "prompt": "Help me write the methods and results sections of my paper.",
+      "top3": [
+        "scientific-visualization",
+        "test-driven-development",
+        "tool-output-verification"
+      ],
+      "topScore": 8.338
+    },
+    {
+      "expected": "advanced-calculus",
+      "prompt": "Evaluate this triple integral using a change of variables to spherical coordinates.",
+      "top3": [
+        "architecture-review",
+        "change-impact-analysis",
+        "advanced-calculus"
+      ],
+      "topScore": 8.712
+    },
+    {
+      "expected": "statistical-analysis",
+      "prompt": "Is the difference between these two groups statistically significant? Which test should I use?",
+      "top3": [
+        "integration-testing",
+        "computational-physics",
+        "data-contamination-detection"
+      ],
+      "topScore": 6.006
+    },
+    {
+      "expected": "optimization-theory",
+      "prompt": "Formulate our delivery scheduling as a mixed integer program and solve it.",
+      "top3": [
+        "training-optimization",
+        "optimization-theory",
+        "video-pipeline-engineering"
+      ],
+      "topScore": 6.521
+    },
+    {
+      "expected": "quantum-mechanics",
+      "prompt": "Solve the particle in a finite potential well and find the bound states.",
+      "top3": [
+        "swarm-intelligence",
+        "computational-physics",
+        "cpu-optimization"
+      ],
+      "topScore": 7.57
+    },
+    {
+      "expected": "scientific-reproducibility",
+      "prompt": "Package my analysis so another lab can reproduce the results exactly.",
+      "top3": [
+        "scientific-validation",
+        "cross-model-orchestration",
+        "research-gap-analysis"
+      ],
+      "topScore": 12.875
+    },
+    {
+      "expected": "ablation-study",
+      "prompt": "Which components of my model actually help? Design the ablations.",
+      "top3": [
+        "design-system-engineering",
+        "operating-system-engineering",
+        "agent-tool-calling"
+      ],
+      "topScore": 8.301
+    },
+    {
+      "expected": "frame-interpolation",
+      "prompt": "Convert this 24fps clip to 60fps smoothly with RIFE.",
+      "top3": [
+        "gguf-engineering",
+        "ffmpeg-engineering",
+        "software-architecture"
+      ],
+      "topScore": 6.521
+    },
+    {
+      "expected": "change-impact-analysis",
+      "prompt": "If I rename this database column, what will break?",
+      "top3": [
+        "code-refactoring",
+        "database-engineering",
+        "integration-testing"
+      ],
+      "topScore": 7.414
+    },
+    {
+      "expected": "market-research",
+      "prompt": "How big is the market for AI tutoring in Saudi Arabia?",
+      "top3": [
+        "go-to-market-strategy",
+        "market-research",
+        "product-market-fit"
+      ],
+      "topScore": 12.393
+    },
+    {
+      "expected": "arabic-professional-writing",
+      "prompt": "اكتب خطاباً رسمياً بالعربية الفصحى لعميل حكومي نعرض فيه خدماتنا.",
+      "top3": [
+        "software-architecture",
+        "clean-architecture",
+        "clean-code"
+      ],
+      "topScore": 0.0
+    },
+    {
+      "expected": "x-content-writing",
+      "prompt": "Write a viral X thread about our new open-source tool.",
+      "top3": [
+        "intellectual-property-research",
+        "x-content-writing",
+        "project-discovery"
+      ],
+      "topScore": 10.812
+    },
+    {
+      "expected": "non-destructive-execution",
+      "prompt": "Clean up old files on this drive but make sure nothing important is lost.",
+      "top3": [
+        "clean-code",
+        "legacy-code-modernization",
+        "technical-debt-analysis"
+      ],
+      "topScore": 7.94
+    },
+    {
+      "expected": "architecture-integrity",
+      "prompt": "Add this feature without breaking our layered architecture rules.",
+      "top3": [
+        "modular-neural-architecture",
+        "architecture-integrity",
+        "modular-architecture"
+      ],
+      "topScore": 10.016
+    },
+    {
+      "expected": "none",
+      "prompt": "What's the capital of Japan?",
+      "top3": [
+        "scientific-reproducibility",
+        "electromagnetism",
+        "architecture-review"
+      ],
+      "topScore": 3.81
+    },
+    {
+      "expected": "none",
+      "prompt": "Tell me a joke about cats.",
+      "top3": [
+        "probability-theory",
+        "ablation-study",
+        "gpu-computing"
+      ],
+      "topScore": 4.28
+    },
+    {
+      "expected": "none",
+      "prompt": "What time is it in Riyadh right now?",
+      "top3": [
+        "agent-skill-discovery",
+        "real-time-dashboard",
+        "continual-learning"
+      ],
+      "topScore": 6.063
+    },
+    {
+      "expected": "none",
+      "prompt": "Translate 'good morning' to French.",
+      "top3": [
+        "technical-translation",
+        "software-architecture",
+        "clean-architecture"
+      ],
+      "topScore": 7.216
+    },
+    {
+      "expected": "none",
+      "prompt": "Who won the football match yesterday?",
+      "top3": [
+        "authorization-engineering",
+        "neural-network-engineering",
+        "software-architecture"
+      ],
+      "topScore": 7.623
+    },
+    {
+      "expected": "none",
+      "prompt": "Recommend a good movie for tonight.",
+      "top3": [
+        "software-architecture",
+        "clean-architecture",
+        "clean-code"
+      ],
+      "topScore": 0.0
+    },
+    {
+      "expected": "none",
+      "prompt": "What's 15% of 240?",
+      "top3": [
+        "scientific-reproducibility",
+        "electromagnetism",
+        "architecture-review"
+      ],
+      "topScore": 3.81
+    },
+    {
+      "expected": "none",
+      "prompt": "Say hello to my friend Ahmed.",
+      "top3": [
+        "software-architecture",
+        "clean-architecture",
+        "clean-code"
+      ],
+      "topScore": 0.0
+    },
+    {
+      "expected": "none",
+      "prompt": "How do I boil an egg?",
+      "top3": [
+        "software-architecture",
+        "clean-architecture",
+        "clean-code"
+      ],
+      "topScore": 0.0
+    },
+    {
+      "expected": "none",
+      "prompt": "What day of the week is March 3rd?",
+      "top3": [
+        "software-architecture",
+        "clean-architecture",
+        "clean-code"
+      ],
+      "topScore": 0.0
+    }
+  ],
+  "rows": [
+    {
+      "expected": "software-architecture",
+      "prompt": "We're starting a new booking platform; help me pick between a modular monolith and services and write the ADRs.",
+      "top3": [
+        "software-architecture",
+        "modular-architecture",
+        "microservices-architecture"
+      ],
+      "topScore": 19.694
+    },
+    {
+      "expected": "clean-architecture",
+      "prompt": "Our business rules are tangled with Django ORM calls everywhere; restructure it with ports and adapters.",
+      "top3": [
+        "clean-architecture",
+        "network-security",
+        "code-refactoring"
+      ],
+      "topScore": 26.387
+    },
+    {
+      "expected": "clean-code",
+      "prompt": "This function is 300 lines with cryptic variable names, make it readable without changing behavior.",
+      "top3": [
+        "code-refactoring",
+        "clean-code",
+        "read-only-project-audit"
+      ],
+      "topScore": 18.282
+    },
+    {
+      "expected": "system-design",
+      "prompt": "How would you design a URL shortener handling 50k requests per second with analytics?",
+      "top3": [
+        "system-design",
+        "load-testing",
+        "llm-benchmarking"
+      ],
+      "topScore": 14.891
+    },
+    {
+      "expected": "design-patterns",
+      "prompt": "I have a giant switch on payment provider type; which pattern should replace it?",
+      "top3": [
+        "design-patterns",
+        "typescript-engineering",
+        "code-refactoring"
+      ],
+      "topScore": 13.992
+    },
+    {
+      "expected": "domain-driven-design",
+      "prompt": "Help me find the bounded contexts and aggregates for our insurance claims domain.",
+      "top3": [
+        "domain-driven-design",
+        "adversarial-review",
+        "stress-testing"
+      ],
+      "topScore": 25.113
+    },
+    {
+      "expected": "distributed-systems",
+      "prompt": "Two nodes both think they're leader after a network partition and we get duplicate writes.",
+      "top3": [
+        "distributed-systems",
+        "graph-theory",
+        "long-horizon-planning"
+      ],
+      "topScore": 15.264
+    },
+    {
+      "expected": "event-driven-architecture",
+      "prompt": "Orders get saved but the Kafka event sometimes never gets published; how do we make it reliable?",
+      "top3": [
+        "event-driven-architecture",
+        "javascript-engineering",
+        "multi-agent-consensus"
+      ],
+      "topScore": 14.574
+    },
+    {
+      "expected": "microservices-architecture",
+      "prompt": "Should we break our monolith into services, and where should the service boundaries be?",
+      "top3": [
+        "microservices-architecture",
+        "software-architecture",
+        "modular-architecture"
+      ],
+      "topScore": 25.97
+    },
+    {
+      "expected": "modular-architecture",
+      "prompt": "I want a plugin system so third parties can add features without touching core modules.",
+      "top3": [
+        "modular-architecture",
+        "csharp-dotnet-engineering",
+        "dependency-management"
+      ],
+      "topScore": 13.902
+    },
+    {
+      "expected": "api-engineering",
+      "prompt": "Write an OpenAPI spec for our invoices endpoints with pagination and proper error responses.",
+      "top3": [
+        "api-engineering",
+        "gap-analysis",
+        "test-driven-development"
+      ],
+      "topScore": 24.232
+    },
+    {
+      "expected": "database-engineering",
+      "prompt": "This Postgres query takes 9 seconds; here's the EXPLAIN ANALYZE output, what index do I need?",
+      "top3": [
+        "database-engineering",
+        "attention-mechanisms",
+        "tool-output-verification"
+      ],
+      "topScore": 20.686
+    },
+    {
+      "expected": "dependency-management",
+      "prompt": "npm install fails with peer dependency conflicts after upgrading React; sort out the versions.",
+      "top3": [
+        "dependency-management",
+        "csharp-dotnet-engineering",
+        "react-engineering"
+      ],
+      "topScore": 23.605
+    },
+    {
+      "expected": "legacy-code-modernization",
+      "prompt": "We inherited a 15-year-old VB6-era codebase with zero tests and need to migrate it safely.",
+      "top3": [
+        "legacy-code-modernization",
+        "project-discovery",
+        "technical-debt-analysis"
+      ],
+      "topScore": 22.897
+    },
+    {
+      "expected": "code-refactoring",
+      "prompt": "Extract the validation logic from this controller into separate functions, behavior must stay identical.",
+      "top3": [
+        "code-refactoring",
+        "control-theory",
+        "scope-control"
+      ],
+      "topScore": 9.54
+    },
+    {
+      "expected": "technical-debt-analysis",
+      "prompt": "Which parts of our repo cost us the most time? Give me a prioritized cleanup list with evidence.",
+      "top3": [
+        "task-progress-tracking",
+        "technical-debt-analysis",
+        "evidence-first-execution"
+      ],
+      "topScore": 7.088
+    },
+    {
+      "expected": "concurrent-programming",
+      "prompt": "Our test randomly deadlocks when two threads update the cache; find the lock ordering issue.",
+      "top3": [
+        "concurrent-programming",
+        "systematic-debugging",
+        "stress-testing"
+      ],
+      "topScore": 11.208
+    },
+    {
+      "expected": "parallel-computing",
+      "prompt": "Speed up this CPU-bound loop over 10 million rows across all cores.",
+      "top3": [
+        "parallel-computing",
+        "cpu-optimization",
+        "video-rendering-optimization"
+      ],
+      "topScore": 13.886
+    },
+    {
+      "expected": "memory-management",
+      "prompt": "The service's RAM grows by 200MB per hour until it's OOM-killed; find the leak.",
+      "top3": [
+        "memory-management",
+        "gpu-memory-management",
+        "adversarial-review"
+      ],
+      "topScore": 21.222
+    },
+    {
+      "expected": "software-documentation",
+      "prompt": "Write a proper README and developer guide for this repo with setup commands that actually work.",
+      "top3": [
+        "software-documentation",
+        "project-discovery",
+        "real-execution-enforcement"
+      ],
+      "topScore": 26.026
+    },
+    {
+      "expected": "python-engineering",
+      "prompt": "Set up a pyproject.toml with uv, ruff, mypy and pytest for this package.",
+      "top3": [
+        "python-engineering",
+        "unit-testing",
+        "data-contamination-detection"
+      ],
+      "topScore": 36.423
+    },
+    {
+      "expected": "rust-engineering",
+      "prompt": "I keep getting 'borrowed value does not live long enough' in this struct; fix it idiomatically.",
+      "top3": [
+        "production-readiness-audit",
+        "real-time-dashboard",
+        "self-correcting-ai"
+      ],
+      "topScore": 7.037
+    },
+    {
+      "expected": "cpp-engineering",
+      "prompt": "Modernize this C++ class that uses raw new/delete and add a CMake build with sanitizers.",
+      "top3": [
+        "cpp-engineering",
+        "zig-engineering",
+        "continual-learning"
+      ],
+      "topScore": 15.438
+    },
+    {
+      "expected": "c-engineering",
+      "prompt": "This C parser segfaults on some inputs; harden it against buffer overflows.",
+      "top3": [
+        "c-engineering",
+        "zig-engineering",
+        "dynamic-security-analysis"
+      ],
+      "topScore": 22.522
+    },
+    {
+      "expected": "typescript-engineering",
+      "prompt": "Enable strict mode in tsconfig and fix the type errors without using any.",
+      "top3": [
+        "typescript-engineering",
+        "self-correcting-ai",
+        "bash-engineering"
+      ],
+      "topScore": 30.065
+    },
+    {
+      "expected": "javascript-engineering",
+      "prompt": "My Node script has unhandled promise rejections and mixes require with import.",
+      "top3": [
+        "youtube-scriptwriting",
+        "research-novelty-analysis",
+        "bash-engineering"
+      ],
+      "topScore": 6.13
+    },
+    {
+      "expected": "go-engineering",
+      "prompt": "Goroutines leak after the HTTP request is cancelled; fix the context handling.",
+      "top3": [
+        "go-engineering",
+        "memory-management",
+        "mcp-server-engineering"
+      ],
+      "topScore": 9.459
+    },
+    {
+      "expected": "csharp-dotnet-engineering",
+      "prompt": "Our ASP.NET Core API deadlocks because of .Result calls; convert it to proper async.",
+      "top3": [
+        "csharp-dotnet-engineering",
+        "agent-tool-calling",
+        "gguf-engineering"
+      ],
+      "topScore": 18.219
+    },
+    {
+      "expected": "java-engineering",
+      "prompt": "Upgrade this Spring Boot service from Java 11 to 21 and use virtual threads.",
+      "top3": [
+        "java-engineering",
+        "microservices-architecture",
+        "desktop-ipc-engineering"
+      ],
+      "topScore": 31.748
+    },
+    {
+      "expected": "kotlin-engineering",
+      "prompt": "Convert these Android callbacks to coroutines and Flow without leaking scopes.",
+      "top3": [
+        "kotlin-engineering",
+        "gguf-engineering",
+        "financial-modeling"
+      ],
+      "topScore": 21.931
+    },
+    {
+      "expected": "swift-engineering",
+      "prompt": "Fix the Sendable warnings in my SwiftUI app after enabling strict concurrency.",
+      "top3": [
+        "swift-engineering",
+        "memory-management",
+        "self-correcting-ai"
+      ],
+      "topScore": 29.938
+    },
+    {
+      "expected": "sql-engineering",
+      "prompt": "Write a query that returns each customer's latest order and running total per month.",
+      "top3": [
+        "sql-engineering",
+        "evidence-based-verification",
+        "autonomous-task-execution"
+      ],
+      "topScore": 13.804
+    },
+    {
+      "expected": "powershell-engineering",
+      "prompt": "Write a .ps1 script that cleans old log folders with WhatIf support and Pester tests.",
+      "top3": [
+        "powershell-engineering",
+        "capability-verification",
+        "legacy-code-modernization"
+      ],
+      "topScore": 17.906
+    },
+    {
+      "expected": "bash-engineering",
+      "prompt": "My shell script breaks on filenames with spaces; make it ShellCheck clean.",
+      "top3": [
+        "bash-engineering",
+        "youtube-scriptwriting",
+        "complex-task-decomposition"
+      ],
+      "topScore": 21.24
+    },
+    {
+      "expected": "cuda-programming",
+      "prompt": "Write a CUDA kernel for tiled matrix multiplication using shared memory.",
+      "top3": [
+        "cuda-programming",
+        "linear-algebra",
+        "test-driven-development"
+      ],
+      "topScore": 18.769
+    },
+    {
+      "expected": "assembly-programming",
+      "prompt": "Explain this x86-64 disassembly of my function and the calling convention it uses.",
+      "top3": [
+        "assembly-programming",
+        "agent-tool-calling",
+        "database-engineering"
+      ],
+      "topScore": 31.989
+    },
+    {
+      "expected": "webassembly-engineering",
+      "prompt": "Compile my Rust image filter to wasm and call it from JavaScript efficiently.",
+      "top3": [
+        "webassembly-engineering",
+        "javascript-engineering",
+        "rust-engineering"
+      ],
+      "topScore": 14.592
+    },
+    {
+      "expected": "shader-programming",
+      "prompt": "Write an HLSL post-processing bloom shader and explain the passes.",
+      "top3": [
+        "shader-programming",
+        "video-generation-engineering",
+        "test-driven-development"
+      ],
+      "topScore": 24.683
+    },
+    {
+      "expected": "zig-engineering",
+      "prompt": "Port this C library wrapper to Zig with proper allocators and errdefer cleanup.",
+      "top3": [
+        "zig-engineering",
+        "c-engineering",
+        "audio-generation"
+      ],
+      "topScore": 28.268
+    },
+    {
+      "expected": "lua-engineering",
+      "prompt": "Help me write my Neovim config in Lua with lazy-loaded plugins.",
+      "top3": [
+        "lua-engineering",
+        "test-driven-development",
+        "agent-tool-calling"
+      ],
+      "topScore": 22.913
+    },
+    {
+      "expected": "ai-system-architecture",
+      "prompt": "Design the architecture for a local-first AI assistant: models, retrieval, tools, guardrails and evals.",
+      "top3": [
+        "ai-system-architecture",
+        "agent-architecture",
+        "model-router-engineering"
+      ],
+      "topScore": 33.522
+    },
+    {
+      "expected": "llm-architecture",
+      "prompt": "Compute the parameter count and KV cache size from this model's config.json.",
+      "top3": [
+        "kv-cache-optimization",
+        "ablation-study",
+        "llama-cpp-engineering"
+      ],
+      "topScore": 17.729
+    },
+    {
+      "expected": "transformer-engineering",
+      "prompt": "Implement a decoder-only transformer block from scratch in PyTorch with KV caching.",
+      "top3": [
+        "transformer-engineering",
+        "kv-cache-optimization",
+        "pytorch-engineering"
+      ],
+      "topScore": 32.899
+    },
+    {
+      "expected": "attention-mechanisms",
+      "prompt": "Compare grouped-query attention with multi-head attention for long context memory.",
+      "top3": [
+        "attention-mechanisms",
+        "state-space-models",
+        "kv-cache-optimization"
+      ],
+      "topScore": 45.662
+    },
+    {
+      "expected": "neural-network-engineering",
+      "prompt": "My CNN's training loss won't go down at all; help me debug the network.",
+      "top3": [
+        "neural-network-engineering",
+        "knowledge-distillation",
+        "go-engineering"
+      ],
+      "topScore": 24.263
+    },
+    {
+      "expected": "mixture-of-experts",
+      "prompt": "Most tokens are routed to two experts in my MoE model; how do I fix the load imbalance?",
+      "top3": [
+        "mixture-of-experts",
+        "token-efficiency",
+        "tokenizer-engineering"
+      ],
+      "topScore": 28.583
+    },
+    {
+      "expected": "state-space-models",
+      "prompt": "Is Mamba a good replacement for attention for 100k-token sequences?",
+      "top3": [
+        "state-space-models",
+        "attention-mechanisms",
+        "frame-generation"
+      ],
+      "topScore": 16.814
+    },
+    {
+      "expected": "modular-neural-architecture",
+      "prompt": "Design a network where capability modules can be swapped in and out on a frozen backbone.",
+      "top3": [
+        "modular-neural-architecture",
+        "neural-network-engineering",
+        "design-patterns"
+      ],
+      "topScore": 22.576
+    },
+    {
+      "expected": "neural-routing",
+      "prompt": "Build a gating mechanism that sends easy inputs through a cheaper path with early exit.",
+      "top3": [
+        "neural-routing",
+        "startup-strategy",
+        "model-router-engineering"
+      ],
+      "topScore": 16.394
+    },
+    {
+      "expected": "sparse-computation",
+      "prompt": "Will 2:4 structured sparsity actually speed up inference on my RTX GPU?",
+      "top3": [
+        "sparse-computation",
+        "model-quantization",
+        "qlora-training"
+      ],
+      "topScore": 26.54
+    },
+    {
+      "expected": "continual-learning",
+      "prompt": "Our model must learn new product categories every month without retraining from scratch.",
+      "top3": [
+        "continual-learning",
+        "agent-task-planning",
+        "modular-neural-architecture"
+      ],
+      "topScore": 22.584
+    },
+    {
+      "expected": "catastrophic-forgetting-prevention",
+      "prompt": "After fine-tuning on legal data, the model forgot how to do general chat. How do I prevent that?",
+      "top3": [
+        "catastrophic-forgetting-prevention",
+        "supervised-fine-tuning",
+        "diffusion-model-engineering"
+      ],
+      "topScore": 26.161
+    },
+    {
+      "expected": "neural-plasticity",
+      "prompt": "My RL agent stops learning new tasks after long training; lots of dormant neurons.",
+      "top3": [
+        "neural-plasticity",
+        "reinforcement-learning",
+        "continual-learning"
+      ],
+      "topScore": 30.006
+    },
+    {
+      "expected": "neuro-symbolic-ai",
+      "prompt": "Have the LLM translate scheduling constraints into Z3 so the solver guarantees correctness.",
+      "top3": [
+        "neuro-symbolic-ai",
+        "technical-translation",
+        "instruction-compliance"
+      ],
+      "topScore": 12.132
+    },
+    {
+      "expected": "mechanistic-interpretability",
+      "prompt": "Find the circuit in GPT-2 responsible for indirect object identification using activation patching.",
+      "top3": [
+        "sparse-computation",
+        "error-localization",
+        "competitor-analysis"
+      ],
+      "topScore": 10.178
+    },
+    {
+      "expected": "activation-analysis",
+      "prompt": "Capture layer activations and find the outlier channels that break int8 quantization.",
+      "top3": [
+        "activation-analysis",
+        "model-quantization",
+        "error-localization"
+      ],
+      "topScore": 11.84
+    },
+    {
+      "expected": "weight-analysis",
+      "prompt": "Compare the fine-tuned checkpoint with the base model weights layer by layer.",
+      "top3": [
+        "weight-analysis",
+        "model-pruning",
+        "qlora-training"
+      ],
+      "topScore": 30.889
+    },
+    {
+      "expected": "knowledge-editing",
+      "prompt": "Update the model's belief about who the current CEO is without retraining, using ROME or MEMIT.",
+      "top3": [
+        "knowledge-editing",
+        "continual-learning",
+        "modular-neural-architecture"
+      ],
+      "topScore": 13.598
+    },
+    {
+      "expected": "error-localization",
+      "prompt": "Our document QA pipeline gives wrong answers; find which stage causes the errors.",
+      "top3": [
+        "error-localization",
+        "adversarial-review",
+        "agent-skill-discovery"
+      ],
+      "topScore": 29.942
+    },
+    {
+      "expected": "self-correcting-ai",
+      "prompt": "Build a loop where generated code is run against tests and the model fixes its own failures.",
+      "top3": [
+        "self-critique",
+        "self-correcting-ai",
+        "real-execution-enforcement"
+      ],
+      "topScore": 13.822
+    },
+    {
+      "expected": "reasoning-architecture",
+      "prompt": "Which approach improves accuracy on multi-step math problems: CoT, self-consistency or a verifier?",
+      "top3": [
+        "reasoning-architecture",
+        "self-correcting-ai",
+        "autonomous-task-execution"
+      ],
+      "topScore": 30.292
+    },
+    {
+      "expected": "multimodal-ai",
+      "prompt": "Extract structured data from scanned invoices using a vision-language model.",
+      "top3": [
+        "multimodal-ai",
+        "llm-pretraining",
+        "knowledge-distillation"
+      ],
+      "topScore": 10.824
+    },
+    {
+      "expected": "embedding-engineering",
+      "prompt": "Which embedding model should I use for Arabic semantic search, and how do I evaluate it?",
+      "top3": [
+        "embedding-engineering",
+        "literature-review",
+        "arabic-professional-writing"
+      ],
+      "topScore": 20.73
+    },
+    {
+      "expected": "rag-engineering",
+      "prompt": "Our chatbot over company PDFs hallucinates answers not in the documents; improve retrieval and citations.",
+      "top3": [
+        "rag-engineering",
+        "self-critique",
+        "agent-feedback-loops"
+      ],
+      "topScore": 28.456
+    },
+    {
+      "expected": "knowledge-graph-engineering",
+      "prompt": "Extract entities and relations from these articles into Neo4j and query them with Cypher.",
+      "top3": [
+        "knowledge-graph-engineering",
+        "technical-content-writing",
+        "domain-driven-design"
+      ],
+      "topScore": 20.957
+    },
+    {
+      "expected": "llm-pretraining",
+      "prompt": "Plan continued pretraining of a 1B model on 20B tokens of Arabic text.",
+      "top3": [
+        "llm-pretraining",
+        "tokenizer-engineering",
+        "token-efficiency"
+      ],
+      "topScore": 22.889
+    },
+    {
+      "expected": "supervised-fine-tuning",
+      "prompt": "Fine-tune Qwen on my instruction dataset with the right chat template and loss masking.",
+      "top3": [
+        "supervised-fine-tuning",
+        "gguf-engineering",
+        "weight-analysis"
+      ],
+      "topScore": 34.832
+    },
+    {
+      "expected": "lora-training",
+      "prompt": "Train a LoRA adapter on my dataset; what rank, alpha and target modules should I use?",
+      "top3": [
+        "lora-training",
+        "dataset-curation",
+        "supervised-fine-tuning"
+      ],
+      "topScore": 31.776
+    },
+    {
+      "expected": "qlora-training",
+      "prompt": "I only have 16GB VRAM; how do I fine-tune a 14B model with 4-bit NF4?",
+      "top3": [
+        "qlora-training",
+        "model-quantization",
+        "supervised-fine-tuning"
+      ],
+      "topScore": 32.265
+    },
+    {
+      "expected": "reinforcement-learning",
+      "prompt": "Train a PPO agent for my custom Gymnasium environment; it doesn't learn anything.",
+      "top3": [
+        "reinforcement-learning",
+        "agent-harness-engineering",
+        "agent-feedback-loops"
+      ],
+      "topScore": 24.267
+    },
+    {
+      "expected": "rlhf-training",
+      "prompt": "Set up a reward model from human preference data and optimize the policy with PPO and a KL penalty.",
+      "top3": [
+        "rlhf-training",
+        "dpo-training",
+        "reinforcement-learning"
+      ],
+      "topScore": 47.514
+    },
+    {
+      "expected": "dpo-training",
+      "prompt": "I have chosen and rejected response pairs; train with DPO and pick beta.",
+      "top3": [
+        "dpo-training",
+        "control-theory",
+        "neural-network-engineering"
+      ],
+      "topScore": 29.047
+    },
+    {
+      "expected": "grpo-training",
+      "prompt": "Use GRPO with verifiable math rewards to improve reasoning in my small model.",
+      "top3": [
+        "grpo-training",
+        "neuro-symbolic-ai",
+        "reasoning-architecture"
+      ],
+      "topScore": 34.179
+    },
+    {
+      "expected": "knowledge-distillation",
+      "prompt": "Train a small student model to imitate a large teacher's outputs.",
+      "top3": [
+        "knowledge-distillation",
+        "neural-network-engineering",
+        "llm-pretraining"
+      ],
+      "topScore": 31.617
+    },
+    {
+      "expected": "model-quantization",
+      "prompt": "Quantize this model to 4-bit with AWQ or GPTQ and measure quality loss.",
+      "top3": [
+        "model-quantization",
+        "qlora-training",
+        "sparse-computation"
+      ],
+      "topScore": 36.258
+    },
+    {
+      "expected": "model-pruning",
+      "prompt": "Prune attention heads and channels to make the model 30% smaller.",
+      "top3": [
+        "model-pruning",
+        "transformer-engineering",
+        "business-model-design"
+      ],
+      "topScore": 19.456
+    },
+    {
+      "expected": "tokenizer-engineering",
+      "prompt": "Our tokenizer splits Arabic words into too many tokens; train a better one.",
+      "top3": [
+        "tokenizer-engineering",
+        "agent-skill-discovery",
+        "agent-context-engineering"
+      ],
+      "topScore": 19.093
+    },
+    {
+      "expected": "dataset-curation",
+      "prompt": "Clean and deduplicate this scraped dataset and write a datasheet for it.",
+      "top3": [
+        "dataset-curation",
+        "clean-code",
+        "test-driven-development"
+      ],
+      "topScore": 13.874
+    },
+    {
+      "expected": "synthetic-data-generation",
+      "prompt": "Generate 10k diverse instruction examples with an LLM and filter the bad ones.",
+      "top3": [
+        "synthetic-data-generation",
+        "agent-tool-calling",
+        "agent-context-engineering"
+      ],
+      "topScore": 16.38
+    },
+    {
+      "expected": "data-contamination-detection",
+      "prompt": "Our benchmark score jumped suspiciously; check if the test set leaked into training data.",
+      "top3": [
+        "data-contamination-detection",
+        "synthetic-data-generation",
+        "secrets-management"
+      ],
+      "topScore": 23.075
+    },
+    {
+      "expected": "training-optimization",
+      "prompt": "Training runs at 30% GPU utilization; speed it up with mixed precision and better data loading.",
+      "top3": [
+        "training-optimization",
+        "pytorch-engineering",
+        "gpu-computing"
+      ],
+      "topScore": 43.591
+    },
+    {
+      "expected": "distributed-training",
+      "prompt": "Training hangs with NCCL timeout when using 4 GPUs with FSDP.",
+      "top3": [
+        "distributed-training",
+        "qlora-training",
+        "sparse-computation"
+      ],
+      "topScore": 22.362
+    },
+    {
+      "expected": "pytorch-engineering",
+      "prompt": "GPU memory keeps growing every iteration in my PyTorch training loop.",
+      "top3": [
+        "pytorch-engineering",
+        "training-optimization",
+        "gpu-memory-management"
+      ],
+      "topScore": 19.224
+    },
+    {
+      "expected": "huggingface-engineering",
+      "prompt": "Load a model from the Hub with a pinned revision and push my fine-tuned model with a model card.",
+      "top3": [
+        "huggingface-engineering",
+        "weight-analysis",
+        "mixture-of-experts"
+      ],
+      "topScore": 22.654
+    },
+    {
+      "expected": "llama-cpp-engineering",
+      "prompt": "Tune llama-server flags: -ngl, context size, flash attention for my 27B GGUF on a 16GB card.",
+      "top3": [
+        "llama-cpp-engineering",
+        "kv-cache-optimization",
+        "attention-mechanisms"
+      ],
+      "topScore": 36.129
+    },
+    {
+      "expected": "gguf-engineering",
+      "prompt": "Convert this Hugging Face checkpoint to GGUF and make Q4_K_M with an imatrix.",
+      "top3": [
+        "gguf-engineering",
+        "huggingface-engineering",
+        "model-quantization"
+      ],
+      "topScore": 37.671
+    },
+    {
+      "expected": "llm-inference-optimization",
+      "prompt": "Our vLLM endpoint has high time-to-first-token under load; tune the serving setup.",
+      "top3": [
+        "stress-testing",
+        "llm-inference-optimization",
+        "mixture-of-experts"
+      ],
+      "topScore": 16.889
+    },
+    {
+      "expected": "kv-cache-optimization",
+      "prompt": "Long contexts with 8 parallel slots run out of VRAM; reduce the KV cache memory.",
+      "top3": [
+        "kv-cache-optimization",
+        "agent-orchestration",
+        "llama-cpp-engineering"
+      ],
+      "topScore": 41.514
+    },
+    {
+      "expected": "vram-optimization",
+      "prompt": "I get CUDA out of memory; what settings let this model fit on my GPU?",
+      "top3": [
+        "vram-optimization",
+        "cuda-programming",
+        "nvidia-hardware-optimization"
+      ],
+      "topScore": 29.366
+    },
+    {
+      "expected": "llm-benchmarking",
+      "prompt": "Fairly compare three local models on our tasks and measure tokens per second.",
+      "top3": [
+        "llm-benchmarking",
+        "llama-cpp-engineering",
+        "tokenizer-engineering"
+      ],
+      "topScore": 18.986
+    },
+    {
+      "expected": "agent-architecture",
+      "prompt": "Design an AI agent that triages GitHub issues: tools, loop, stop conditions and guardrails.",
+      "top3": [
+        "agent-architecture",
+        "agent-recovery",
+        "agent-harness-engineering"
+      ],
+      "topScore": 27.231
+    },
+    {
+      "expected": "multi-agent-systems",
+      "prompt": "Should we use a planner agent with several worker agents for this research task?",
+      "top3": [
+        "multi-agent-systems",
+        "agent-evaluation",
+        "agent-reward-systems"
+      ],
+      "topScore": 27.538
+    },
+    {
+      "expected": "swarm-intelligence",
+      "prompt": "Solve this routing optimization with ant colony or particle swarm optimization.",
+      "top3": [
+        "swarm-intelligence",
+        "dpo-training",
+        "neural-routing"
+      ],
+      "topScore": 37.409
+    },
+    {
+      "expected": "agent-orchestration",
+      "prompt": "Chain these LLM steps with retries, parallel fan-out and a human approval step before sending emails.",
+      "top3": [
+        "agent-orchestration",
+        "execution-planning",
+        "reasoning-architecture"
+      ],
+      "topScore": 39.607
+    },
+    {
+      "expected": "hierarchical-agents",
+      "prompt": "Build a manager agent that splits a big coding task among sub-agents and integrates results.",
+      "top3": [
+        "hierarchical-agents",
+        "agent-delegation",
+        "agent-evaluation"
+      ],
+      "topScore": 22.554
+    },
+    {
+      "expected": "agent-delegation",
+      "prompt": "Write a self-contained brief I can hand to a subagent to research this library migration.",
+      "top3": [
+        "agent-delegation",
+        "test-driven-development",
+        "scientific-research"
+      ],
+      "topScore": 30.675
+    },
+    {
+      "expected": "agent-task-planning",
+      "prompt": "My agent jumps into coding without a plan; make it decompose and re-plan when steps fail.",
+      "top3": [
+        "agent-task-planning",
+        "execution-planning",
+        "long-horizon-planning"
+      ],
+      "topScore": 46.926
+    },
+    {
+      "expected": "agent-tool-calling",
+      "prompt": "The model keeps calling the wrong tool with bad arguments; improve my tool schemas.",
+      "top3": [
+        "agent-tool-calling",
+        "agent-feedback-loops",
+        "tool-output-verification"
+      ],
+      "topScore": 40.054
+    },
+    {
+      "expected": "agent-skill-discovery",
+      "prompt": "With 200 skills installed, Claude picks the wrong one; how should skill descriptions be written?",
+      "top3": [
+        "agent-skill-discovery",
+        "skill-evaluation",
+        "skill-creator"
+      ],
+      "topScore": 33.352
+    },
+    {
+      "expected": "agent-memory-engineering",
+      "prompt": "My assistant forgets user preferences between sessions; design long-term memory.",
+      "top3": [
+        "agent-memory-engineering",
+        "ai-system-architecture",
+        "agent-architecture"
+      ],
+      "topScore": 22.303
+    },
+    {
+      "expected": "agent-context-engineering",
+      "prompt": "The agent loses track after 100 steps because the context fills with logs; fix context assembly.",
+      "top3": [
+        "agent-context-engineering",
+        "long-horizon-planning",
+        "agent-task-planning"
+      ],
+      "topScore": 29.868
+    },
+    {
+      "expected": "agent-state-management",
+      "prompt": "Make my agent resume exactly where it stopped after a crash without redoing side effects.",
+      "top3": [
+        "agent-state-management",
+        "agent-permission-management",
+        "knowledge-editing"
+      ],
+      "topScore": 15.074
+    },
+    {
+      "expected": "agent-communication",
+      "prompt": "Define the message format agents use to hand off tasks and report results.",
+      "top3": [
+        "agent-delegation",
+        "agent-communication",
+        "hierarchical-agents"
+      ],
+      "topScore": 19.095
+    },
+    {
+      "expected": "agent-verification",
+      "prompt": "The agent says 'done' but the feature doesn't work; add verification before it reports completion.",
+      "top3": [
+        "agent-verification",
+        "project-completion-verification",
+        "scope-control"
+      ],
+      "topScore": 22.381
+    },
+    {
+      "expected": "agent-recovery",
+      "prompt": "My agent gets stuck repeating the same failing command; add loop detection and fallbacks.",
+      "top3": [
+        "agent-recovery",
+        "agent-architecture",
+        "agent-harness-engineering"
+      ],
+      "topScore": 24.931
+    },
+    {
+      "expected": "agent-feedback-loops",
+      "prompt": "Turn the agent's past failures into improvements with a regression suite.",
+      "top3": [
+        "agent-feedback-loops",
+        "agent-recovery",
+        "agent-evaluation"
+      ],
+      "topScore": 17.625
+    },
+    {
+      "expected": "agent-reward-systems",
+      "prompt": "Design a rubric and judge to score agent trajectories without being gamed.",
+      "top3": [
+        "agent-reward-systems",
+        "agent-evaluation",
+        "agent-task-planning"
+      ],
+      "topScore": 15.168
+    },
+    {
+      "expected": "agent-evaluation",
+      "prompt": "Build a benchmark to measure our coding agent's success rate across versions.",
+      "top3": [
+        "agent-evaluation",
+        "agent-harness-engineering",
+        "release-engineering"
+      ],
+      "topScore": 23.704
+    },
+    {
+      "expected": "agent-sandboxing",
+      "prompt": "Agents run shell commands from untrusted repos; isolate them in containers with no network.",
+      "top3": [
+        "agent-sandboxing",
+        "real-execution-enforcement",
+        "project-discovery"
+      ],
+      "topScore": 25.825
+    },
+    {
+      "expected": "agent-permission-management",
+      "prompt": "Which agent actions should require my approval, and how do I configure allow and deny rules?",
+      "top3": [
+        "agent-permission-management",
+        "agent-orchestration",
+        "static-security-analysis"
+      ],
+      "topScore": 35.378
+    },
+    {
+      "expected": "mcp-server-engineering",
+      "prompt": "Build an MCP server in TypeScript that exposes our ticketing API as tools.",
+      "top3": [
+        "mcp-server-engineering",
+        "mcp-client-engineering",
+        "ai-security-audit"
+      ],
+      "topScore": 21.954
+    },
+    {
+      "expected": "mcp-client-engineering",
+      "prompt": "Integrate MCP servers into my own agent app with tool discovery and user consent.",
+      "top3": [
+        "mcp-client-engineering",
+        "ai-security-audit",
+        "mcp-server-engineering"
+      ],
+      "topScore": 32.768
+    },
+    {
+      "expected": "agent-harness-engineering",
+      "prompt": "Build a custom coding agent runtime with a tool registry, hooks and context compaction.",
+      "top3": [
+        "agent-harness-engineering",
+        "agent-context-engineering",
+        "long-horizon-planning"
+      ],
+      "topScore": 40.448
+    },
+    {
+      "expected": "model-router-engineering",
+      "prompt": "Route simple questions to a local model and hard ones to Claude to cut costs.",
+      "top3": [
+        "model-router-engineering",
+        "mcp-server-engineering",
+        "llama-cpp-engineering"
+      ],
+      "topScore": 22.745
+    },
+    {
+      "expected": "cross-model-orchestration",
+      "prompt": "Use one model to draft and a different provider's model to check the output; prompts behave differently.",
+      "top3": [
+        "cross-model-orchestration",
+        "llm-benchmarking",
+        "knowledge-distillation"
+      ],
+      "topScore": 29.922
+    },
+    {
+      "expected": "systematic-debugging",
+      "prompt": "This test fails only sometimes and I can't figure out why; find the cause before changing code.",
+      "top3": [
+        "read-only-project-audit",
+        "systematic-debugging",
+        "scope-control"
+      ],
+      "topScore": 14.587
+    },
+    {
+      "expected": "root-cause-analysis",
+      "prompt": "Write the postmortem for yesterday's 2-hour outage with timeline and corrective actions.",
+      "top3": [
+        "root-cause-analysis",
+        "incident-management",
+        "skill-creator"
+      ],
+      "topScore": 23.002
+    },
+    {
+      "expected": "test-driven-development",
+      "prompt": "Implement this discount feature test-first: red, green, refactor.",
+      "top3": [
+        "test-driven-development",
+        "rollback-engineering",
+        "execution-planning"
+      ],
+      "topScore": 23.832
+    },
+    {
+      "expected": "unit-testing",
+      "prompt": "Add unit tests for this date parsing function including edge cases.",
+      "top3": [
+        "unit-testing",
+        "property-based-testing",
+        "business-model-design"
+      ],
+      "topScore": 21.051
+    },
+    {
+      "expected": "integration-testing",
+      "prompt": "Test our repository layer against a real Postgres using Testcontainers.",
+      "top3": [
+        "integration-testing",
+        "design-patterns",
+        "mock-detection"
+      ],
+      "topScore": 11.367
+    },
+    {
+      "expected": "end-to-end-testing",
+      "prompt": "Write Playwright tests for the signup and checkout flows that aren't flaky.",
+      "top3": [
+        "end-to-end-testing",
+        "test-driven-development",
+        "statistical-analysis"
+      ],
+      "topScore": 16.463
+    },
+    {
+      "expected": "regression-testing",
+      "prompt": "Something that worked last release is broken now; find which change caused it and protect against it.",
+      "top3": [
+        "release-engineering",
+        "gap-analysis",
+        "systematic-debugging"
+      ],
+      "topScore": 10.897
+    },
+    {
+      "expected": "stress-testing",
+      "prompt": "I authorize you to push our staging server past its limits to find the breaking point.",
+      "top3": [
+        "stress-testing",
+        "nextjs-engineering",
+        "mcp-server-engineering"
+      ],
+      "topScore": 16.935
+    },
+    {
+      "expected": "load-testing",
+      "prompt": "Write a k6 script to verify the API meets p95 under 300ms at 2000 requests per second.",
+      "top3": [
+        "load-testing",
+        "software-documentation",
+        "capability-verification"
+      ],
+      "topScore": 25.542
+    },
+    {
+      "expected": "fault-injection",
+      "prompt": "Inject latency and dropped connections into the payment service to test retries and fallbacks.",
+      "top3": [
+        "fault-injection",
+        "load-testing",
+        "microservices-architecture"
+      ],
+      "topScore": 29.345
+    },
+    {
+      "expected": "property-based-testing",
+      "prompt": "Use Hypothesis to test that encode then decode always returns the original input.",
+      "top3": [
+        "hypothesis-development",
+        "research-falsification-testing",
+        "statistical-analysis"
+      ],
+      "topScore": 7.461
+    },
+    {
+      "expected": "performance-profiling",
+      "prompt": "The page export takes 40 seconds; profile it and find the hotspot.",
+      "top3": [
+        "performance-profiling",
+        "frontend-design",
+        "adversarial-review"
+      ],
+      "topScore": 9.587
+    },
+    {
+      "expected": "code-review",
+      "prompt": "Review this pull request for bugs and security issues before I merge it.",
+      "top3": [
+        "code-review",
+        "project-discovery",
+        "architecture-review"
+      ],
+      "topScore": 25.648
+    },
+    {
+      "expected": "architecture-review",
+      "prompt": "Assess whether our current system architecture can scale to 10x users.",
+      "top3": [
+        "architecture-review",
+        "system-design",
+        "architecture-integrity"
+      ],
+      "topScore": 12.879
+    },
+    {
+      "expected": "read-only-project-audit",
+      "prompt": "Inspect this repository and tell me its state, but don't modify or run anything.",
+      "top3": [
+        "real-execution-enforcement",
+        "read-only-project-audit",
+        "autonomous-task-execution"
+      ],
+      "topScore": 12.348
+    },
+    {
+      "expected": "gap-analysis",
+      "prompt": "Compare our implementation against this spec and list what's missing or partial.",
+      "top3": [
+        "gap-analysis",
+        "task-progress-tracking",
+        "architecture-review"
+      ],
+      "topScore": 30.856
+    },
+    {
+      "expected": "dead-code-detection",
+      "prompt": "Find unused functions, files and dependencies we can safely delete.",
+      "top3": [
+        "dead-code-detection",
+        "filesystem-engineering",
+        "non-destructive-execution"
+      ],
+      "topScore": 24.204
+    },
+    {
+      "expected": "mock-detection",
+      "prompt": "Check whether this AI-generated feature actually calls the real API or just returns fake data.",
+      "top3": [
+        "mock-detection",
+        "capability-verification",
+        "citation-verification"
+      ],
+      "topScore": 23.255
+    },
+    {
+      "expected": "evidence-based-verification",
+      "prompt": "Prove that the backup job actually works; show me evidence, not assumptions.",
+      "top3": [
+        "evidence-based-verification",
+        "evidence-first-execution",
+        "citation-verification"
+      ],
+      "topScore": 23.092
+    },
+    {
+      "expected": "production-readiness-audit",
+      "prompt": "We launch next week; is this service ready for production?",
+      "top3": [
+        "production-readiness-audit",
+        "microservices-architecture",
+        "go-to-market-strategy"
+      ],
+      "topScore": 24.216
+    },
+    {
+      "expected": "secure-coding",
+      "prompt": "Write the file upload handler securely: validation, path traversal, size limits.",
+      "top3": [
+        "secure-coding",
+        "filesystem-engineering",
+        "graph-theory"
+      ],
+      "topScore": 18.147
+    },
+    {
+      "expected": "application-security",
+      "prompt": "Set up a security program for our web app with SAST, dependency scanning and triage.",
+      "top3": [
+        "application-security",
+        "static-security-analysis",
+        "owasp-security-audit"
+      ],
+      "topScore": 20.263
+    },
+    {
+      "expected": "threat-modeling",
+      "prompt": "Threat model our new login and password reset flow with STRIDE.",
+      "top3": [
+        "threat-modeling",
+        "authentication-engineering",
+        "neural-plasticity"
+      ],
+      "topScore": 16.907
+    },
+    {
+      "expected": "owasp-security-audit",
+      "prompt": "Audit our web app against the OWASP Top 10; we own it and it's in staging.",
+      "top3": [
+        "owasp-security-audit",
+        "ai-security-audit",
+        "api-security"
+      ],
+      "topScore": 39.147
+    },
+    {
+      "expected": "dependency-security-audit",
+      "prompt": "Scan our dependencies for CVEs and generate an SBOM.",
+      "top3": [
+        "dependency-security-audit",
+        "dynamic-security-analysis",
+        "dead-code-detection"
+      ],
+      "topScore": 10.234
+    },
+    {
+      "expected": "secrets-management",
+      "prompt": "I accidentally committed an AWS key to git; what do I do and how do I prevent it?",
+      "top3": [
+        "secrets-management",
+        "video-compositing",
+        "regression-testing"
+      ],
+      "topScore": 10.073
+    },
+    {
+      "expected": "authentication-engineering",
+      "prompt": "Implement login with passkeys and OIDC, and store passwords properly.",
+      "top3": [
+        "authentication-engineering",
+        "secrets-management",
+        "agent-memory-engineering"
+      ],
+      "topScore": 26.772
+    },
+    {
+      "expected": "authorization-engineering",
+      "prompt": "Users can see other tenants' invoices by changing the ID in the URL; fix access control.",
+      "top3": [
+        "authorization-engineering",
+        "self-correcting-ai",
+        "code-refactoring"
+      ],
+      "topScore": 11.846
+    },
+    {
+      "expected": "cryptography-engineering",
+      "prompt": "Encrypt user files at rest with AES-GCM and manage the keys properly.",
+      "top3": [
+        "cryptography-engineering",
+        "api-engineering",
+        "secure-coding"
+      ],
+      "topScore": 25.184
+    },
+    {
+      "expected": "api-security",
+      "prompt": "Protect our public API from abuse, mass assignment and broken object level authorization.",
+      "top3": [
+        "api-security",
+        "authorization-engineering",
+        "frontend-backend-integration"
+      ],
+      "topScore": 30.948
+    },
+    {
+      "expected": "network-security",
+      "prompt": "Harden my home lab server: firewall rules, exposed ports and TLS.",
+      "top3": [
+        "network-security",
+        "clean-architecture",
+        "static-security-analysis"
+      ],
+      "topScore": 39.58
+    },
+    {
+      "expected": "static-security-analysis",
+      "prompt": "Set up Semgrep with custom rules and reduce the false positives.",
+      "top3": [
+        "static-security-analysis",
+        "agent-permission-management",
+        "instruction-compliance"
+      ],
+      "topScore": 30.66
+    },
+    {
+      "expected": "dynamic-security-analysis",
+      "prompt": "Run an authenticated ZAP scan against our staging app and verify the findings.",
+      "top3": [
+        "dynamic-security-analysis",
+        "product-usability-audit",
+        "owasp-security-audit"
+      ],
+      "topScore": 22.958
+    },
+    {
+      "expected": "prompt-injection-defense",
+      "prompt": "Our email assistant reads incoming emails; how do we stop injected instructions from triggering actions?",
+      "top3": [
+        "english-professional-writing",
+        "agent-architecture",
+        "prompt-injection-defense"
+      ],
+      "topScore": 12.758
+    },
+    {
+      "expected": "ai-security-audit",
+      "prompt": "Audit our LLM app and its MCP integrations for security risks.",
+      "top3": [
+        "ai-security-audit",
+        "owasp-security-audit",
+        "mcp-server-engineering"
+      ],
+      "topScore": 23.921
+    },
+    {
+      "expected": "windows-internals",
+      "prompt": "Use Process Monitor and WinDbg to find why this Windows process hangs.",
+      "top3": [
+        "windows-internals",
+        "process-management",
+        "root-cause-analysis"
+      ],
+      "topScore": 25.555
+    },
+    {
+      "expected": "linux-internals",
+      "prompt": "Use strace and perf to see why this Linux process is slow.",
+      "top3": [
+        "linux-internals",
+        "root-cause-analysis",
+        "bash-engineering"
+      ],
+      "topScore": 22.522
+    },
+    {
+      "expected": "operating-system-engineering",
+      "prompt": "I'm writing a hobby kernel; help me implement the page allocator and scheduler.",
+      "top3": [
+        "operating-system-engineering",
+        "cuda-programming",
+        "zig-engineering"
+      ],
+      "topScore": 14.693
+    },
+    {
+      "expected": "windows-desktop-engineering",
+      "prompt": "Build a WinUI 3 app with MVVM, dark mode and MSIX packaging.",
+      "top3": [
+        "windows-desktop-engineering",
+        "frontend-design",
+        "startup-strategy"
+      ],
+      "topScore": 20.846
+    },
+    {
+      "expected": "process-management",
+      "prompt": "Launch child processes with memory limits and make sure none are orphaned on shutdown.",
+      "top3": [
+        "process-management",
+        "windows-internals",
+        "production-readiness-audit"
+      ],
+      "topScore": 21.943
+    },
+    {
+      "expected": "filesystem-engineering",
+      "prompt": "Write files atomically so a crash never leaves a half-written config.",
+      "top3": [
+        "filesystem-engineering",
+        "skill-creator",
+        "test-driven-development"
+      ],
+      "topScore": 8.037
+    },
+    {
+      "expected": "gpu-computing",
+      "prompt": "Should I move this NumPy computation to the GPU with CuPy?",
+      "top3": [
+        "gpu-computing",
+        "parallel-computing",
+        "code-refactoring"
+      ],
+      "topScore": 19.443
+    },
+    {
+      "expected": "nvidia-hardware-optimization",
+      "prompt": "PyTorch doesn't recognize my RTX 5060 Ti; check driver and CUDA compatibility.",
+      "top3": [
+        "nvidia-hardware-optimization",
+        "pytorch-engineering",
+        "driver-diagnostics"
+      ],
+      "topScore": 20.755
+    },
+    {
+      "expected": "cpu-optimization",
+      "prompt": "Make this hot loop cache-friendly and vectorized.",
+      "top3": [
+        "cpu-optimization",
+        "kv-cache-optimization",
+        "thermal-management"
+      ],
+      "topScore": 18.442
+    },
+    {
+      "expected": "gpu-memory-management",
+      "prompt": "GPU memory fragmentation causes OOM even though enough memory seems free.",
+      "top3": [
+        "gpu-memory-management",
+        "memory-management",
+        "vram-optimization"
+      ],
+      "topScore": 31.2
+    },
+    {
+      "expected": "hardware-diagnostics",
+      "prompt": "My PC randomly reboots under load; is it hardware?",
+      "top3": [
+        "hardware-diagnostics",
+        "stress-testing",
+        "safe-hardware-optimization"
+      ],
+      "topScore": 18.033
+    },
+    {
+      "expected": "thermal-management",
+      "prompt": "My GPU hits 85 degrees during long training runs; keep it within safe temperatures.",
+      "top3": [
+        "thermal-management",
+        "training-optimization",
+        "llm-pretraining"
+      ],
+      "topScore": 18.869
+    },
+    {
+      "expected": "driver-diagnostics",
+      "prompt": "After the latest GPU driver update I get blue screens; diagnose and roll back safely.",
+      "top3": [
+        "driver-diagnostics",
+        "nvidia-hardware-optimization",
+        "rollback-engineering"
+      ],
+      "topScore": 29.349
+    },
+    {
+      "expected": "embedded-systems",
+      "prompt": "Write ESP32 firmware that reads an I2C sensor and sleeps to save power.",
+      "top3": [
+        "embedded-systems",
+        "token-efficiency",
+        "filesystem-engineering"
+      ],
+      "topScore": 27.459
+    },
+    {
+      "expected": "fpga-engineering",
+      "prompt": "My Vivado design fails timing at 200MHz; fix the critical path.",
+      "top3": [
+        "fpga-engineering",
+        "digital-logic-design",
+        "self-correcting-ai"
+      ],
+      "topScore": 13.728
+    },
+    {
+      "expected": "digital-logic-design",
+      "prompt": "Design a finite state machine for a traffic light controller in Verilog.",
+      "top3": [
+        "digital-logic-design",
+        "agent-state-management",
+        "control-theory"
+      ],
+      "topScore": 17.532
+    },
+    {
+      "expected": "pcb-engineering",
+      "prompt": "Review my KiCad board layout for decoupling and prepare Gerbers for fabrication.",
+      "top3": [
+        "pcb-engineering",
+        "code-refactoring",
+        "architecture-review"
+      ],
+      "topScore": 21.804
+    },
+    {
+      "expected": "semiconductor-architecture",
+      "prompt": "Compare the memory hierarchy of Apple M-series and NVIDIA Blackwell for ML workloads.",
+      "top3": [
+        "nvidia-hardware-optimization",
+        "vram-optimization",
+        "embedded-systems"
+      ],
+      "topScore": 13.177
+    },
+    {
+      "expected": "hardware-software-codesign",
+      "prompt": "Which parts of this signal processing pipeline should move to the FPGA?",
+      "top3": [
+        "video-pipeline-engineering",
+        "fpga-engineering",
+        "code-refactoring"
+      ],
+      "topScore": 10.9
+    },
+    {
+      "expected": "safe-hardware-optimization",
+      "prompt": "Make my PC faster; should I enable XMP or undervolt? Keep it safe.",
+      "top3": [
+        "safe-hardware-optimization",
+        "model-pruning",
+        "hardware-diagnostics"
+      ],
+      "topScore": 24.037
+    },
+    {
+      "expected": "scientific-research",
+      "prompt": "Turn my idea about sleep and memory into a proper research project plan.",
+      "top3": [
+        "scientific-research",
+        "research-novelty-analysis",
+        "operating-system-engineering"
+      ],
+      "topScore": 15.083
+    },
+    {
+      "expected": "literature-review",
+      "prompt": "Survey the research on retrieval-augmented generation from the last three years.",
+      "top3": [
+        "rag-engineering",
+        "literature-review",
+        "scientific-research"
+      ],
+      "topScore": 14.348
+    },
+    {
+      "expected": "research-novelty-analysis",
+      "prompt": "Has anyone already published this idea for adaptive LoRA routing?",
+      "top3": [
+        "research-novelty-analysis",
+        "lora-training",
+        "neural-routing"
+      ],
+      "topScore": 12.045
+    },
+    {
+      "expected": "research-gap-analysis",
+      "prompt": "What open problems remain in Arabic speech recognition research?",
+      "top3": [
+        "research-gap-analysis",
+        "text-to-speech",
+        "intellectual-property-research"
+      ],
+      "topScore": 13.467
+    },
+    {
+      "expected": "hypothesis-development",
+      "prompt": "Turn my hunch that code review reduces bugs into testable hypotheses.",
+      "top3": [
+        "hypothesis-development",
+        "code-review",
+        "clean-code"
+      ],
+      "topScore": 9.411
+    },
+    {
+      "expected": "experimental-design",
+      "prompt": "Design an A/B test for the new onboarding flow with enough statistical power.",
+      "top3": [
+        "experimental-design",
+        "statistical-analysis",
+        "project-discovery"
+      ],
+      "topScore": 12.296
+    },
+    {
+      "expected": "scientific-validation",
+      "prompt": "Check whether this paper's result actually holds by reproducing the analysis.",
+      "top3": [
+        "scientific-validation",
+        "scientific-reproducibility",
+        "capability-verification"
+      ],
+      "topScore": 22.242
+    },
+    {
+      "expected": "scientific-peer-review",
+      "prompt": "Review this manuscript as a reviewer for a machine learning conference.",
+      "top3": [
+        "scientific-peer-review",
+        "digital-logic-design",
+        "continual-learning"
+      ],
+      "topScore": 15.623
+    },
+    {
+      "expected": "scientific-writing",
+      "prompt": "Help me write the methods and results sections of my paper.",
+      "top3": [
+        "scientific-visualization",
+        "test-driven-development",
+        "tool-output-verification"
+      ],
+      "topScore": 8.338
+    },
+    {
+      "expected": "citation-verification",
+      "prompt": "Check that these 40 references exist and actually support the claims.",
+      "top3": [
+        "citation-verification",
+        "capability-verification",
+        "tool-output-verification"
+      ],
+      "topScore": 20.913
+    },
+    {
+      "expected": "mathematical-modeling",
+      "prompt": "Build a mathematical model of how an epidemic spreads in a city.",
+      "top3": [
+        "mathematical-modeling",
+        "startup-strategy",
+        "zig-engineering"
+      ],
+      "topScore": 11.767
+    },
+    {
+      "expected": "linear-algebra",
+      "prompt": "Explain SVD and use it to solve this least squares problem.",
+      "top3": [
+        "linear-algebra",
+        "agent-permission-management",
+        "database-engineering"
+      ],
+      "topScore": 7.994
+    },
+    {
+      "expected": "advanced-calculus",
+      "prompt": "Evaluate this triple integral using a change of variables to spherical coordinates.",
+      "top3": [
+        "architecture-review",
+        "change-impact-analysis",
+        "advanced-calculus"
+      ],
+      "topScore": 8.712
+    },
+    {
+      "expected": "probability-theory",
+      "prompt": "What's the probability that at least two of 30 people share a birthday? Show the derivation.",
+      "top3": [
+        "probability-theory",
+        "scientific-reproducibility",
+        "agent-permission-management"
+      ],
+      "topScore": 10.189
+    },
+    {
+      "expected": "statistical-analysis",
+      "prompt": "Is the difference between these two groups statistically significant? Which test should I use?",
+      "top3": [
+        "integration-testing",
+        "computational-physics",
+        "data-contamination-detection"
+      ],
+      "topScore": 6.006
+    },
+    {
+      "expected": "optimization-theory",
+      "prompt": "Formulate our delivery scheduling as a mixed integer program and solve it.",
+      "top3": [
+        "training-optimization",
+        "optimization-theory",
+        "video-pipeline-engineering"
+      ],
+      "topScore": 6.521
+    },
+    {
+      "expected": "information-theory",
+      "prompt": "Compute the mutual information between these two variables and explain KL divergence.",
+      "top3": [
+        "information-theory",
+        "rlhf-training",
+        "shader-programming"
+      ],
+      "topScore": 21.803
+    },
+    {
+      "expected": "graph-theory",
+      "prompt": "Find the shortest path and detect communities in this social network graph.",
+      "top3": [
+        "graph-theory",
+        "social-media-strategy",
+        "secure-coding"
+      ],
+      "topScore": 21.754
+    },
+    {
+      "expected": "numerical-methods",
+      "prompt": "My ODE solver blows up; is the system stiff and which method should I use?",
+      "top3": [
+        "numerical-methods",
+        "mathematical-modeling",
+        "ablation-study"
+      ],
+      "topScore": 17.052
+    },
+    {
+      "expected": "computational-physics",
+      "prompt": "Simulate an N-body gravitational system and check energy conservation.",
+      "top3": [
+        "computational-physics",
+        "thermodynamics",
+        "mathematical-modeling"
+      ],
+      "topScore": 10.359
+    },
+    {
+      "expected": "quantum-mechanics",
+      "prompt": "Solve the particle in a finite potential well and find the bound states.",
+      "top3": [
+        "swarm-intelligence",
+        "computational-physics",
+        "cpu-optimization"
+      ],
+      "topScore": 7.57
+    },
+    {
+      "expected": "electromagnetism",
+      "prompt": "Compute the electric field of a charged ring along its axis.",
+      "top3": [
+        "electromagnetism",
+        "ablation-study",
+        "gpu-computing"
+      ],
+      "topScore": 15.234
+    },
+    {
+      "expected": "thermodynamics",
+      "prompt": "Calculate the efficiency of this Rankine cycle with the given temperatures.",
+      "top3": [
+        "thermodynamics",
+        "sparse-computation",
+        "thermal-management"
+      ],
+      "topScore": 10.055
+    },
+    {
+      "expected": "control-theory",
+      "prompt": "Tune a PID controller for this motor and check the stability margins.",
+      "top3": [
+        "control-theory",
+        "supervised-fine-tuning",
+        "property-based-testing"
+      ],
+      "topScore": 21.022
+    },
+    {
+      "expected": "scientific-simulation",
+      "prompt": "Run a parameter sweep of my simulation and quantify the uncertainty.",
+      "top3": [
+        "scientific-simulation",
+        "computational-physics",
+        "fpga-engineering"
+      ],
+      "topScore": 19.658
+    },
+    {
+      "expected": "scientific-visualization",
+      "prompt": "Make publication-quality figures with error bars and a colorblind-safe colormap.",
+      "top3": [
+        "scientific-visualization",
+        "uncertainty-quantification",
+        "rust-engineering"
+      ],
+      "topScore": 15.931
+    },
+    {
+      "expected": "technical-engineering-drawing",
+      "prompt": "Create an engineering drawing of this bracket with dimensions and GD&T tolerances.",
+      "top3": [
+        "technical-engineering-drawing",
+        "neural-network-engineering",
+        "software-documentation"
+      ],
+      "topScore": 32.173
+    },
+    {
+      "expected": "scientific-reproducibility",
+      "prompt": "Package my analysis so another lab can reproduce the results exactly.",
+      "top3": [
+        "scientific-validation",
+        "cross-model-orchestration",
+        "research-gap-analysis"
+      ],
+      "topScore": 12.875
+    },
+    {
+      "expected": "ablation-study",
+      "prompt": "Which components of my model actually help? Design the ablations.",
+      "top3": [
+        "design-system-engineering",
+        "operating-system-engineering",
+        "agent-tool-calling"
+      ],
+      "topScore": 8.301
+    },
+    {
+      "expected": "research-falsification-testing",
+      "prompt": "Try your hardest to prove my claim wrong before I publish it.",
+      "top3": [
+        "research-falsification-testing",
+        "evidence-based-verification",
+        "project-discovery"
+      ],
+      "topScore": 24.748
+    },
+    {
+      "expected": "ui-ux-engineering",
+      "prompt": "Design the user flow for onboarding with loading, empty and error states.",
+      "top3": [
+        "ui-ux-engineering",
+        "product-usability-audit",
+        "clean-code"
+      ],
+      "topScore": 22.091
+    },
+    {
+      "expected": "frontend-design",
+      "prompt": "Make this landing page look professional and modern, not like a generic template.",
+      "top3": [
+        "frontend-design",
+        "arabic-professional-writing",
+        "english-professional-writing"
+      ],
+      "topScore": 31.13
+    },
+    {
+      "expected": "design-system-engineering",
+      "prompt": "Create design tokens and a component library in Storybook for our products.",
+      "top3": [
+        "design-system-engineering",
+        "software-architecture",
+        "ablation-study"
+      ],
+      "topScore": 33.643
+    },
+    {
+      "expected": "react-engineering",
+      "prompt": "My React component re-renders constantly; fix the hooks and state.",
+      "top3": [
+        "react-engineering",
+        "remotion-engineering",
+        "self-correcting-ai"
+      ],
+      "topScore": 20.995
+    },
+    {
+      "expected": "nextjs-engineering",
+      "prompt": "Hydration errors and stale cache in our Next.js App Router project.",
+      "top3": [
+        "nextjs-engineering",
+        "tool-output-verification",
+        "kv-cache-optimization"
+      ],
+      "topScore": 27.179
+    },
+    {
+      "expected": "tauri-engineering",
+      "prompt": "Expose a Rust function to the frontend in Tauri 2 and set the capabilities.",
+      "top3": [
+        "tauri-engineering",
+        "rust-engineering",
+        "sql-engineering"
+      ],
+      "topScore": 32.929
+    },
+    {
+      "expected": "electron-engineering",
+      "prompt": "Secure our Electron app's IPC with contextIsolation and a preload script.",
+      "top3": [
+        "electron-engineering",
+        "application-security",
+        "desktop-ipc-engineering"
+      ],
+      "topScore": 33.746
+    },
+    {
+      "expected": "webview2-engineering",
+      "prompt": "Embed WebView2 in our WPF app and pass messages between C# and JavaScript.",
+      "top3": [
+        "webview2-engineering",
+        "csharp-dotnet-engineering",
+        "windows-desktop-engineering"
+      ],
+      "topScore": 25.572
+    },
+    {
+      "expected": "desktop-ipc-engineering",
+      "prompt": "Connect the desktop UI to a background service over named pipes securely.",
+      "top3": [
+        "desktop-ipc-engineering",
+        "mcp-client-engineering",
+        "windows-desktop-engineering"
+      ],
+      "topScore": 34.119
+    },
+    {
+      "expected": "frontend-backend-integration",
+      "prompt": "Wire the React app to our API with typed clients and proper error handling.",
+      "top3": [
+        "frontend-backend-integration",
+        "mcp-server-engineering",
+        "react-engineering"
+      ],
+      "topScore": 22.265
+    },
+    {
+      "expected": "real-time-dashboard",
+      "prompt": "Build a live dashboard that streams metrics over WebSocket without freezing.",
+      "top3": [
+        "real-time-dashboard",
+        "continual-learning",
+        "read-only-project-audit"
+      ],
+      "topScore": 28.32
+    },
+    {
+      "expected": "accessibility-engineering",
+      "prompt": "Make our app accessible: keyboard navigation, screen readers and WCAG AA.",
+      "top3": [
+        "accessibility-engineering",
+        "video-compositing",
+        "windows-desktop-engineering"
+      ],
+      "topScore": 36.418
+    },
+    {
+      "expected": "animation-engineering",
+      "prompt": "Add smooth page transition animations that respect reduced motion.",
+      "top3": [
+        "animation-engineering",
+        "temporal-consistency",
+        "frontend-design"
+      ],
+      "topScore": 18.491
+    },
+    {
+      "expected": "desktop-installer-engineering",
+      "prompt": "Create a signed MSI installer for our app that upgrades without losing user data.",
+      "top3": [
+        "desktop-installer-engineering",
+        "context-compression",
+        "product-usability-audit"
+      ],
+      "topScore": 22.657
+    },
+    {
+      "expected": "product-usability-audit",
+      "prompt": "Walk through our app as a new user and report the usability problems.",
+      "top3": [
+        "product-usability-audit",
+        "ui-ux-engineering",
+        "scientific-peer-review"
+      ],
+      "topScore": 19.899
+    },
+    {
+      "expected": "video-generation-engineering",
+      "prompt": "Generate a 10-second product video from text with an AI model on my GPU.",
+      "top3": [
+        "video-generation-engineering",
+        "multimodal-ai",
+        "frame-generation"
+      ],
+      "topScore": 18.442
+    },
+    {
+      "expected": "image-generation-engineering",
+      "prompt": "Set up a ComfyUI workflow with Flux and ControlNet to make product images.",
+      "top3": [
+        "image-generation-engineering",
+        "ci-cd-engineering",
+        "skill-creator"
+      ],
+      "topScore": 24.978
+    },
+    {
+      "expected": "diffusion-model-engineering",
+      "prompt": "Which sampler and guidance scale give the best quality versus speed for my diffusion model?",
+      "top3": [
+        "diffusion-model-engineering",
+        "model-quantization",
+        "neural-routing"
+      ],
+      "topScore": 28.464
+    },
+    {
+      "expected": "video-pipeline-engineering",
+      "prompt": "Automate our video production: ingest, transcode, add subtitles and export for each platform.",
+      "top3": [
+        "video-pipeline-engineering",
+        "ffmpeg-engineering",
+        "remotion-engineering"
+      ],
+      "topScore": 28.099
+    },
+    {
+      "expected": "frame-generation",
+      "prompt": "Generate keyframes for an animated sequence conditioned on poses.",
+      "top3": [
+        "frame-generation",
+        "motion-graphics",
+        "animation-engineering"
+      ],
+      "topScore": 21.421
+    },
+    {
+      "expected": "frame-interpolation",
+      "prompt": "Convert this 24fps clip to 60fps smoothly with RIFE.",
+      "top3": [
+        "gguf-engineering",
+        "ffmpeg-engineering",
+        "software-architecture"
+      ],
+      "topScore": 6.521
+    },
+    {
+      "expected": "character-consistency",
+      "prompt": "Keep the same character looking identical across 20 generated scenes.",
+      "top3": [
+        "character-consistency",
+        "temporal-consistency",
+        "agent-delegation"
+      ],
+      "topScore": 24.288
+    },
+    {
+      "expected": "temporal-consistency",
+      "prompt": "My stylized AI video flickers between frames; make it coherent.",
+      "top3": [
+        "temporal-consistency",
+        "frame-generation",
+        "video-generation-engineering"
+      ],
+      "topScore": 23.953
+    },
+    {
+      "expected": "remotion-engineering",
+      "prompt": "Create templated videos in Remotion with React and render them.",
+      "top3": [
+        "remotion-engineering",
+        "react-engineering",
+        "video-rendering-optimization"
+      ],
+      "topScore": 28.4
+    },
+    {
+      "expected": "ffmpeg-engineering",
+      "prompt": "Use ffmpeg to compress this video, burn in subtitles and keep the audio.",
+      "top3": [
+        "ffmpeg-engineering",
+        "audio-video-synchronization",
+        "video-compositing"
+      ],
+      "topScore": 23.778
+    },
+    {
+      "expected": "video-rendering-optimization",
+      "prompt": "Our renders take hours; speed them up with NVENC and proxies.",
+      "top3": [
+        "video-rendering-optimization",
+        "training-optimization",
+        "anti-hallucination"
+      ],
+      "topScore": 18.461
+    },
+    {
+      "expected": "video-compositing",
+      "prompt": "Key out the green screen and composite the person over a new background.",
+      "top3": [
+        "video-compositing",
+        "continual-learning",
+        "project-discovery"
+      ],
+      "topScore": 18.306
+    },
+    {
+      "expected": "motion-graphics",
+      "prompt": "Create an animated logo intro and kinetic typography for our video.",
+      "top3": [
+        "motion-graphics",
+        "brand-identity-design",
+        "remotion-engineering"
+      ],
+      "topScore": 32.635
+    },
+    {
+      "expected": "character-animation",
+      "prompt": "Rig this 3D character and clean up the motion capture data.",
+      "top3": [
+        "character-animation",
+        "character-consistency",
+        "clean-code"
+      ],
+      "topScore": 15.045
+    },
+    {
+      "expected": "audio-generation",
+      "prompt": "Generate sound effects and normalize the loudness for our game.",
+      "top3": [
+        "audio-generation",
+        "frame-generation",
+        "change-impact-analysis"
+      ],
+      "topScore": 22.822
+    },
+    {
+      "expected": "music-generation",
+      "prompt": "Create royalty-free background music for my YouTube video with AI.",
+      "top3": [
+        "music-generation",
+        "youtube-strategy",
+        "youtube-scriptwriting"
+      ],
+      "topScore": 17.602
+    },
+    {
+      "expected": "text-to-speech",
+      "prompt": "Generate an Arabic narration voiceover with correct pronunciation.",
+      "top3": [
+        "text-to-speech",
+        "pdf-engineering",
+        "arabic-professional-writing"
+      ],
+      "topScore": 17.813
+    },
+    {
+      "expected": "audio-video-synchronization",
+      "prompt": "The audio drifts out of sync toward the end of this recording.",
+      "top3": [
+        "audio-video-synchronization",
+        "audio-generation",
+        "end-to-end-testing"
+      ],
+      "topScore": 20.729
+    },
+    {
+      "expected": "cinematic-storyboarding",
+      "prompt": "Create a storyboard and shot list for this 60-second commercial script.",
+      "top3": [
+        "cinematic-storyboarding",
+        "task-progress-tracking",
+        "youtube-scriptwriting"
+      ],
+      "topScore": 19.157
+    },
+    {
+      "expected": "video-quality-assessment",
+      "prompt": "Compare these encodes with VMAF and tell me which is better.",
+      "top3": [
+        "video-quality-assessment",
+        "llm-benchmarking",
+        "competitor-analysis"
+      ],
+      "topScore": 19.503
+    },
+    {
+      "expected": "project-discovery",
+      "prompt": "I just cloned this unfamiliar repo; figure out how it's structured and how to run it.",
+      "top3": [
+        "project-discovery",
+        "read-only-project-audit",
+        "kv-cache-optimization"
+      ],
+      "topScore": 25.848
+    },
+    {
+      "expected": "requirements-engineering",
+      "prompt": "Turn this vague feature request into clear requirements with acceptance criteria.",
+      "top3": [
+        "requirements-engineering",
+        "agent-verification",
+        "complex-task-decomposition"
+      ],
+      "topScore": 28.695
+    },
+    {
+      "expected": "complex-task-decomposition",
+      "prompt": "Break this huge migration project into smaller verifiable tasks.",
+      "top3": [
+        "complex-task-decomposition",
+        "execution-planning",
+        "read-only-project-audit"
+      ],
+      "topScore": 8.21
+    },
+    {
+      "expected": "execution-planning",
+      "prompt": "Give me a step-by-step plan with checkpoints and rollback points before we start.",
+      "top3": [
+        "execution-planning",
+        "autonomous-task-execution",
+        "agent-task-planning"
+      ],
+      "topScore": 36.276
+    },
+    {
+      "expected": "autonomous-task-execution",
+      "prompt": "Complete this whole task end to end without stopping, and report honestly.",
+      "top3": [
+        "autonomous-task-execution",
+        "end-to-end-testing",
+        "scientific-research"
+      ],
+      "topScore": 37.092
+    },
+    {
+      "expected": "task-progress-tracking",
+      "prompt": "Keep track of what's done, in progress and blocked across these 30 tasks.",
+      "top3": [
+        "task-progress-tracking",
+        "agent-context-engineering",
+        "agent-verification"
+      ],
+      "topScore": 21.731
+    },
+    {
+      "expected": "risk-management",
+      "prompt": "What could go wrong with this project? Build a risk register.",
+      "top3": [
+        "risk-management",
+        "read-only-project-audit",
+        "project-discovery"
+      ],
+      "topScore": 28.627
+    },
+    {
+      "expected": "change-impact-analysis",
+      "prompt": "If I rename this database column, what will break?",
+      "top3": [
+        "code-refactoring",
+        "database-engineering",
+        "integration-testing"
+      ],
+      "topScore": 7.414
+    },
+    {
+      "expected": "rollback-engineering",
+      "prompt": "How do we roll back if the deployment and database migration go wrong?",
+      "top3": [
+        "rollback-engineering",
+        "database-engineering",
+        "risk-management"
+      ],
+      "topScore": 14.801
+    },
+    {
+      "expected": "release-engineering",
+      "prompt": "Prepare release v2.1: version bump, changelog, tag and signed artifacts.",
+      "top3": [
+        "release-engineering",
+        "dependency-management",
+        "huggingface-engineering"
+      ],
+      "topScore": 26.46
+    },
+    {
+      "expected": "ci-cd-engineering",
+      "prompt": "Set up GitHub Actions to build, test and deploy with approvals for production.",
+      "top3": [
+        "ci-cd-engineering",
+        "agent-permission-management",
+        "data-contamination-detection"
+      ],
+      "topScore": 34.669
+    },
+    {
+      "expected": "devops-engineering",
+      "prompt": "Write Terraform and Dockerfiles to provision our environments.",
+      "top3": [
+        "devops-engineering",
+        "test-driven-development",
+        "integration-testing"
+      ],
+      "topScore": 8.019
+    },
+    {
+      "expected": "observability-engineering",
+      "prompt": "Add OpenTelemetry tracing, dashboards and SLO alerts to our services.",
+      "top3": [
+        "observability-engineering",
+        "real-time-dashboard",
+        "linux-internals"
+      ],
+      "topScore": 25.473
+    },
+    {
+      "expected": "incident-management",
+      "prompt": "Production is down right now; coordinate the response.",
+      "top3": [
+        "incident-management",
+        "production-readiness-audit",
+        "agent-skill-discovery"
+      ],
+      "topScore": 17.229
+    },
+    {
+      "expected": "project-completion-verification",
+      "prompt": "Is this project really finished? Verify every requirement before we hand it over.",
+      "top3": [
+        "project-completion-verification",
+        "instruction-compliance",
+        "self-critique"
+      ],
+      "topScore": 13.8
+    },
+    {
+      "expected": "startup-strategy",
+      "prompt": "I'm founding a startup; what should we focus on first?",
+      "top3": [
+        "startup-strategy",
+        "evidence-first-execution",
+        "test-driven-development"
+      ],
+      "topScore": 20.176
+    },
+    {
+      "expected": "market-research",
+      "prompt": "How big is the market for AI tutoring in Saudi Arabia?",
+      "top3": [
+        "go-to-market-strategy",
+        "market-research",
+        "product-market-fit"
+      ],
+      "topScore": 12.393
+    },
+    {
+      "expected": "competitor-analysis",
+      "prompt": "Compare us with our three main competitors on features and pricing.",
+      "top3": [
+        "competitor-analysis",
+        "electron-engineering",
+        "product-roadmap"
+      ],
+      "topScore": 17.148
+    },
+    {
+      "expected": "product-market-fit",
+      "prompt": "Do we have product-market fit? Here are our retention numbers.",
+      "top3": [
+        "product-market-fit",
+        "market-research",
+        "go-to-market-strategy"
+      ],
+      "topScore": 24.687
+    },
+    {
+      "expected": "business-model-design",
+      "prompt": "Design the business model for a marketplace connecting tutors and students.",
+      "top3": [
+        "business-model-design",
+        "domain-driven-design",
+        "clean-architecture"
+      ],
+      "topScore": 12.601
+    },
+    {
+      "expected": "monetization-strategy",
+      "prompt": "How should our free app make money without hurting growth?",
+      "top3": [
+        "monetization-strategy",
+        "memory-management",
+        "growth-marketing"
+      ],
+      "topScore": 12.648
+    },
+    {
+      "expected": "saas-business-model",
+      "prompt": "Calculate our MRR, churn, NRR and CAC payback from this data.",
+      "top3": [
+        "saas-business-model",
+        "technical-debt-analysis",
+        "synthetic-data-generation"
+      ],
+      "topScore": 25.608
+    },
+    {
+      "expected": "pricing-strategy",
+      "prompt": "How much should we charge for each tier of our subscription?",
+      "top3": [
+        "pricing-strategy",
+        "monetization-strategy",
+        "evidence-based-verification"
+      ],
+      "topScore": 10.464
+    },
+    {
+      "expected": "investor-pitch",
+      "prompt": "Build our seed round pitch deck story and prepare for investor questions.",
+      "top3": [
+        "investor-pitch",
+        "presentation-design",
+        "startup-strategy"
+      ],
+      "topScore": 30.261
+    },
+    {
+      "expected": "financial-modeling",
+      "prompt": "Build a three-year financial model with runway and scenarios.",
+      "top3": [
+        "financial-modeling",
+        "saas-business-model",
+        "citation-verification"
+      ],
+      "topScore": 17.76
+    },
+    {
+      "expected": "product-roadmap",
+      "prompt": "Prioritize our backlog and build a roadmap for the next two quarters.",
+      "top3": [
+        "product-roadmap",
+        "startup-strategy",
+        "zig-engineering"
+      ],
+      "topScore": 36.231
+    },
+    {
+      "expected": "customer-discovery",
+      "prompt": "Write interview questions to validate the problem with potential customers.",
+      "top3": [
+        "customer-discovery",
+        "test-driven-development",
+        "scientific-validation"
+      ],
+      "topScore": 25.071
+    },
+    {
+      "expected": "growth-marketing",
+      "prompt": "Our signups are flat; design growth experiments across the funnel.",
+      "top3": [
+        "growth-marketing",
+        "design-system-engineering",
+        "experimental-design"
+      ],
+      "topScore": 16.829
+    },
+    {
+      "expected": "go-to-market-strategy",
+      "prompt": "Plan the launch of our product in the Saudi market: ICP, channels and messaging.",
+      "top3": [
+        "go-to-market-strategy",
+        "product-market-fit",
+        "market-research"
+      ],
+      "topScore": 30.936
+    },
+    {
+      "expected": "intellectual-property-research",
+      "prompt": "Is my invention already patented, and is our brand name trademarked?",
+      "top3": [
+        "intellectual-property-research",
+        "brand-identity-design",
+        "tiktok-marketing"
+      ],
+      "topScore": 13.511
+    },
+    {
+      "expected": "technical-content-writing",
+      "prompt": "Write a tutorial blog post explaining how to deploy with Docker.",
+      "top3": [
+        "technical-content-writing",
+        "test-driven-development",
+        "ci-cd-engineering"
+      ],
+      "topScore": 17.794
+    },
+    {
+      "expected": "arabic-professional-writing",
+      "prompt": "اكتب خطاباً رسمياً بالعربية الفصحى لعميل حكومي نعرض فيه خدماتنا.",
+      "top3": [
+        "software-architecture",
+        "clean-architecture",
+        "clean-code"
+      ],
+      "topScore": 0.0
+    },
+    {
+      "expected": "english-professional-writing",
+      "prompt": "Polish this email to a client so it's concise and professional.",
+      "top3": [
+        "english-professional-writing",
+        "skill-creator",
+        "mcp-client-engineering"
+      ],
+      "topScore": 15.441
+    },
+    {
+      "expected": "technical-translation",
+      "prompt": "Translate our API documentation from English to Arabic with consistent terminology.",
+      "top3": [
+        "technical-translation",
+        "arabic-professional-writing",
+        "english-professional-writing"
+      ],
+      "topScore": 24.128
+    },
+    {
+      "expected": "social-media-strategy",
+      "prompt": "Build a social media strategy and content calendar for our brand.",
+      "top3": [
+        "social-media-strategy",
+        "startup-strategy",
+        "youtube-strategy"
+      ],
+      "topScore": 36.688
+    },
+    {
+      "expected": "x-content-writing",
+      "prompt": "Write a viral X thread about our new open-source tool.",
+      "top3": [
+        "intellectual-property-research",
+        "x-content-writing",
+        "project-discovery"
+      ],
+      "topScore": 10.812
+    },
+    {
+      "expected": "youtube-strategy",
+      "prompt": "How do I grow my YouTube channel about programming?",
+      "top3": [
+        "youtube-strategy",
+        "youtube-scriptwriting",
+        "information-theory"
+      ],
+      "topScore": 23.359
+    },
+    {
+      "expected": "youtube-scriptwriting",
+      "prompt": "Write a script for a 10-minute YouTube video with a strong hook.",
+      "top3": [
+        "youtube-scriptwriting",
+        "youtube-strategy",
+        "owasp-security-audit"
+      ],
+      "topScore": 18.971
+    },
+    {
+      "expected": "tiktok-marketing",
+      "prompt": "Plan TikTok videos to market our app to young users.",
+      "top3": [
+        "tiktok-marketing",
+        "go-to-market-strategy",
+        "market-research"
+      ],
+      "topScore": 14.857
+    },
+    {
+      "expected": "children-content-design",
+      "prompt": "Create an educational story for 6-year-olds about honesty.",
+      "top3": [
+        "children-content-design",
+        "citation-verification",
+        "software-documentation"
+      ],
+      "topScore": 8.944
+    },
+    {
+      "expected": "digital-product-creation",
+      "prompt": "Create an ebook and templates pack I can sell online.",
+      "top3": [
+        "digital-product-creation",
+        "cpp-engineering",
+        "webassembly-engineering"
+      ],
+      "topScore": 25.852
+    },
+    {
+      "expected": "pdf-engineering",
+      "prompt": "Generate a PDF report from HTML with correct Arabic text rendering.",
+      "top3": [
+        "pdf-engineering",
+        "arabic-professional-writing",
+        "video-generation-engineering"
+      ],
+      "topScore": 33.517
+    },
+    {
+      "expected": "presentation-design",
+      "prompt": "Design a slide deck for my conference talk.",
+      "top3": [
+        "presentation-design",
+        "investor-pitch",
+        "design-system-engineering"
+      ],
+      "topScore": 20.888
+    },
+    {
+      "expected": "spreadsheet-engineering",
+      "prompt": "Build an Excel tracker with XLOOKUP, validation and a pivot summary.",
+      "top3": [
+        "spreadsheet-engineering",
+        "startup-strategy",
+        "zig-engineering"
+      ],
+      "topScore": 24.029
+    },
+    {
+      "expected": "brand-identity-design",
+      "prompt": "Create a brand identity with logo direction, colors and Arabic and Latin fonts.",
+      "top3": [
+        "brand-identity-design",
+        "motion-graphics",
+        "arabic-professional-writing"
+      ],
+      "topScore": 32.45
+    },
+    {
+      "expected": "anti-hallucination",
+      "prompt": "Answer accurately and don't make up any references, APIs or numbers.",
+      "top3": [
+        "anti-hallucination",
+        "scope-control",
+        "citation-verification"
+      ],
+      "topScore": 20.321
+    },
+    {
+      "expected": "evidence-first-execution",
+      "prompt": "Before changing anything, check the actual state and back every result with output.",
+      "top3": [
+        "evidence-first-execution",
+        "read-only-project-audit",
+        "real-execution-enforcement"
+      ],
+      "topScore": 35.422
+    },
+    {
+      "expected": "instruction-compliance",
+      "prompt": "Follow every one of these 12 formatting and content requirements exactly.",
+      "top3": [
+        "instruction-compliance",
+        "x-content-writing",
+        "technical-translation"
+      ],
+      "topScore": 16.085
+    },
+    {
+      "expected": "scope-control",
+      "prompt": "Only fix this one bug; don't refactor or touch anything else.",
+      "top3": [
+        "scope-control",
+        "systematic-debugging",
+        "read-only-project-audit"
+      ],
+      "topScore": 24.702
+    },
+    {
+      "expected": "non-destructive-execution",
+      "prompt": "Clean up old files on this drive but make sure nothing important is lost.",
+      "top3": [
+        "clean-code",
+        "legacy-code-modernization",
+        "technical-debt-analysis"
+      ],
+      "topScore": 7.94
+    },
+    {
+      "expected": "self-critique",
+      "prompt": "Review your own answer carefully and fix weaknesses before giving it to me.",
+      "top3": [
+        "self-critique",
+        "self-correcting-ai",
+        "code-review"
+      ],
+      "topScore": 20.384
+    },
+    {
+      "expected": "adversarial-review",
+      "prompt": "Try to break my design; find every way it can fail.",
+      "top3": [
+        "adversarial-review",
+        "architecture-integrity",
+        "research-falsification-testing"
+      ],
+      "topScore": 13.082
+    },
+    {
+      "expected": "multi-agent-consensus",
+      "prompt": "Get several independent opinions on this decision and tell me where they disagree.",
+      "top3": [
+        "multi-agent-consensus",
+        "design-patterns",
+        "decision-analysis"
+      ],
+      "topScore": 17.185
+    },
+    {
+      "expected": "tool-output-verification",
+      "prompt": "Double-check the command output before claiming the deployment succeeded.",
+      "top3": [
+        "tool-output-verification",
+        "self-critique",
+        "evidence-first-execution"
+      ],
+      "topScore": 19.956
+    },
+    {
+      "expected": "context-compression",
+      "prompt": "Summarize this long session so we can continue later without losing details.",
+      "top3": [
+        "context-compression",
+        "long-horizon-planning",
+        "autonomous-task-execution"
+      ],
+      "topScore": 34.0
+    },
+    {
+      "expected": "token-efficiency",
+      "prompt": "Do this with as few tokens as possible; avoid reading whole files.",
+      "top3": [
+        "token-efficiency",
+        "tokenizer-engineering",
+        "design-system-engineering"
+      ],
+      "topScore": 5.888
+    },
+    {
+      "expected": "long-horizon-planning",
+      "prompt": "This task will take many sessions; keep a durable plan and progress log.",
+      "top3": [
+        "long-horizon-planning",
+        "agent-task-planning",
+        "task-progress-tracking"
+      ],
+      "topScore": 29.419
+    },
+    {
+      "expected": "decision-analysis",
+      "prompt": "Should we use PostgreSQL or MongoDB? Compare options and recommend.",
+      "top3": [
+        "decision-analysis",
+        "sql-engineering",
+        "competitor-analysis"
+      ],
+      "topScore": 13.179
+    },
+    {
+      "expected": "uncertainty-quantification",
+      "prompt": "Give me the estimate with confidence intervals and say how sure you are.",
+      "top3": [
+        "uncertainty-quantification",
+        "statistical-analysis",
+        "agent-architecture"
+      ],
+      "topScore": 17.709
+    },
+    {
+      "expected": "capability-verification",
+      "prompt": "Can this library actually do streaming? Verify before we depend on it.",
+      "top3": [
+        "capability-verification",
+        "tool-output-verification",
+        "anti-hallucination"
+      ],
+      "topScore": 11.413
+    },
+    {
+      "expected": "real-execution-enforcement",
+      "prompt": "Actually run the tests; don't simulate or pretend the output.",
+      "top3": [
+        "real-execution-enforcement",
+        "anti-hallucination",
+        "architecture-integrity"
+      ],
+      "topScore": 26.991
+    },
+    {
+      "expected": "architecture-integrity",
+      "prompt": "Add this feature without breaking our layered architecture rules.",
+      "top3": [
+        "modular-neural-architecture",
+        "architecture-integrity",
+        "modular-architecture"
+      ],
+      "topScore": 10.016
+    },
+    {
+      "expected": "continuous-improvement",
+      "prompt": "Let's run a retrospective and improve our process based on the last incidents.",
+      "top3": [
+        "continuous-improvement",
+        "agent-feedback-loops",
+        "agent-reward-systems"
+      ],
+      "topScore": 14.099
+    },
+    {
+      "expected": "skill-evaluation",
+      "prompt": "Test whether my Claude skill triggers correctly and actually improves results.",
+      "top3": [
+        "skill-evaluation",
+        "skill-creator",
+        "agent-skill-discovery"
+      ],
+      "topScore": 26.578
+    },
+    {
+      "expected": "skill-creator",
+      "prompt": "Create a new Claude skill from my deployment workflow.",
+      "top3": [
+        "skill-creator",
+        "skill-evaluation",
+        "agent-skill-discovery"
+      ],
+      "topScore": 21.974
+    },
+    {
+      "expected": "none",
+      "prompt": "What's the capital of Japan?",
+      "top3": [
+        "scientific-reproducibility",
+        "electromagnetism",
+        "architecture-review"
+      ],
+      "topScore": 3.81
+    },
+    {
+      "expected": "none",
+      "prompt": "Tell me a joke about cats.",
+      "top3": [
+        "probability-theory",
+        "ablation-study",
+        "gpu-computing"
+      ],
+      "topScore": 4.28
+    },
+    {
+      "expected": "none",
+      "prompt": "What time is it in Riyadh right now?",
+      "top3": [
+        "agent-skill-discovery",
+        "real-time-dashboard",
+        "continual-learning"
+      ],
+      "topScore": 6.063
+    },
+    {
+      "expected": "none",
+      "prompt": "Translate 'good morning' to French.",
+      "top3": [
+        "technical-translation",
+        "software-architecture",
+        "clean-architecture"
+      ],
+      "topScore": 7.216
+    },
+    {
+      "expected": "none",
+      "prompt": "Who won the football match yesterday?",
+      "top3": [
+        "authorization-engineering",
+        "neural-network-engineering",
+        "software-architecture"
+      ],
+      "topScore": 7.623
+    },
+    {
+      "expected": "none",
+      "prompt": "Recommend a good movie for tonight.",
+      "top3": [
+        "software-architecture",
+        "clean-architecture",
+        "clean-code"
+      ],
+      "topScore": 0.0
+    },
+    {
+      "expected": "none",
+      "prompt": "What's 15% of 240?",
+      "top3": [
+        "scientific-reproducibility",
+        "electromagnetism",
+        "architecture-review"
+      ],
+      "topScore": 3.81
+    },
+    {
+      "expected": "none",
+      "prompt": "Say hello to my friend Ahmed.",
+      "top3": [
+        "software-architecture",
+        "clean-architecture",
+        "clean-code"
+      ],
+      "topScore": 0.0
+    },
+    {
+      "expected": "none",
+      "prompt": "How do I boil an egg?",
+      "top3": [
+        "software-architecture",
+        "clean-architecture",
+        "clean-code"
+      ],
+      "topScore": 0.0
+    },
+    {
+      "expected": "none",
+      "prompt": "What day of the week is March 3rd?",
+      "top3": [
+        "software-architecture",
+        "clean-architecture",
+        "clean-code"
+      ],
+      "topScore": 0.0
+    }
+  ]
+}

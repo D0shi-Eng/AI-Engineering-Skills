@@ -1,6 +1,6 @@
 ---
 name: accessibility-engineering
-description: "Makes software accessible to WCAG 2.2 AA: semantic structure, keyboard navigation, focus management, ARIA, contrast, screen reader testing, captions and accessible forms. Use when building or auditing UIs for accessibility, fixing accessibility issues, or preparing compliance reports."
+description: "Makes software accessible to WCAG 2.2 AA: semantic structure, keyboard navigation, focus management, ARIA, contrast, screen reader testing, captions and accessible forms. Use when building or auditing UIs for accessibility, fixing accessibility issues, or preparing compliance reports. Keywords: accessibility, a11y, screen reader, WCAG, keyboard navigation, contrast."
 ---
 
 # Accessibility Engineering

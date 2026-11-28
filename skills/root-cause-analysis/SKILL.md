@@ -1,6 +1,6 @@
 ---
 name: root-cause-analysis
-description: "Performs root cause analysis of incidents and defects: timeline reconstruction, 5 Whys, fishbone, fault trees, contributing factors and corrective actions, in a blameless format. Use when analyzing an outage, production incident, recurring defect or process failure, or writing a postmortem."
+description: "Performs root cause analysis of incidents and defects: timeline reconstruction, 5 Whys, fishbone, fault trees, contributing factors and corrective actions, in a blameless format. Use when analyzing an outage, production incident, recurring defect or process failure, or writing a postmortem. Keywords: postmortem, outage, incident analysis, 5 whys, RCA, why did it happen."
 ---
 
 # Root Cause Analysis

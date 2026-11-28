@@ -1,6 +1,6 @@
 ---
 name: cuda-programming
-description: "Writes and optimizes CUDA kernels: thread/block/grid design, memory hierarchy (global, shared, registers), coalescing, occupancy, streams, warp-level primitives, Triton, and profiling with Nsight. Use when writing custom GPU kernels, porting CPU code to CUDA, fixing CUDA errors, or optimizing GPU kernel performance."
+description: "Writes and optimizes CUDA kernels: thread/block/grid design, memory hierarchy (global, shared, registers), coalescing, occupancy, streams, warp-level primitives, Triton, and profiling with Nsight. Use when writing custom GPU kernels, porting CPU code to CUDA, fixing CUDA errors, or optimizing GPU kernel performance. Keywords: CUDA, GPU kernel, nvcc, shared memory, threads blocks, Triton, Nsight, kernel optimization."
 ---
 
 # CUDA Programming

@@ -1,6 +1,6 @@
 ---
 name: application-security
-description: "Secures applications across the lifecycle: threat-informed design, secure SDLC, security requirements, SAST/DAST/SCA integration, security testing and vulnerability management. Use when establishing application security for a project, reviewing an app's security posture, or integrating security into CI/CD."
+description: "Secures applications across the lifecycle: threat-informed design, secure SDLC, security requirements, SAST/DAST/SCA integration, security testing and vulnerability management. Use when establishing application security for a project, reviewing an app's security posture, or integrating security into CI/CD. Keywords: AppSec, security program, SAST, DAST, SCA, secure SDLC."
 ---
 
 # Application Security

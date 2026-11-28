@@ -1,6 +1,6 @@
 ---
 name: neuro-symbolic-ai
-description: "Combines neural models with symbolic reasoning: LLMs with solvers, logic engines, program synthesis, knowledge graphs, constraint checking and verifiable reasoning pipelines. Use when tasks need exact logic, math, planning or rule compliance beyond what a neural model does reliably, or when designing systems where an LLM generates code or formal specs that a symbolic engine checks."
+description: "Combines neural models with symbolic reasoning: LLMs with solvers, logic engines, program synthesis, knowledge graphs, constraint checking and verifiable reasoning pipelines. Use when tasks need exact logic, math, planning or rule compliance beyond what a neural model does reliably, or when designing systems where an LLM generates code or formal specs that a symbolic engine checks. Keywords: solver, Z3, SMT, logic engine, Prolog, symbolic reasoning, formal verification with LLM, constraints."
 ---
 
 # Neuro-Symbolic AI

@@ -1,6 +1,6 @@
 ---
 name: scientific-writing
-description: "Writes scientific papers and reports: structure (IMRaD), precise claims, figures and tables, methods detail, related work, abstracts and revision for clarity. Use when drafting or improving a research paper, thesis chapter, technical report or abstract."
+description: "Writes scientific papers and reports: structure (IMRaD), precise claims, figures and tables, methods detail, related work, abstracts and revision for clarity. Use when drafting or improving a research paper, thesis chapter, technical report or abstract. Keywords: paper, manuscript, abstract, methods section, thesis, academic writing."
 ---
 
 # Scientific Writing

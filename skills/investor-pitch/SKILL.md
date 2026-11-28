@@ -1,6 +1,6 @@
 ---
 name: investor-pitch
-description: "Builds investor pitches: narrative, problem, solution, market, traction, business model, competition, team, financials and ask, with a pitch deck and Q&A preparation. Use when preparing a pitch deck, pitching to investors, or refining a fundraising story."
+description: "Builds investor pitches: narrative, problem, solution, market, traction, business model, competition, team, financials and ask, with a pitch deck and Q&A preparation. Use when preparing a pitch deck, pitching to investors, or refining a fundraising story. Keywords: pitch deck, investors, fundraising, VC, seed round."
 ---
 
 # Investor Pitch

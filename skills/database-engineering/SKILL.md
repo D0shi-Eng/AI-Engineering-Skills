@@ -1,6 +1,6 @@
 ---
 name: database-engineering
-description: "Designs and optimizes databases: schema modeling, normalization, indexing, query plans, transactions and isolation, migrations, partitioning and replication for SQL and NoSQL stores. Use when designing a schema, fixing slow queries, choosing a database, writing safe migrations, or diagnosing locking, deadlocks or data integrity issues."
+description: "Designs and optimizes databases: schema modeling, normalization, indexing, query plans, transactions and isolation, migrations, partitioning and replication for SQL and NoSQL stores. Use when designing a schema, fixing slow queries, choosing a database, writing safe migrations, or diagnosing locking, deadlocks or data integrity issues. Keywords: database, schema, index, slow query, Postgres, MySQL, migration, EXPLAIN, deadlock, normalization, tables."
 ---
 
 # Database Engineering

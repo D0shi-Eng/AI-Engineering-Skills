@@ -1,6 +1,6 @@
 ---
 name: agent-verification
-description: "Verifies agent work before it is reported done: artifact checks, tests, diffs, independent verifiers, acceptance criteria and evidence capture. Use when an agent claims completion, building verification into agent loops, or auditing whether an agent's results are real."
+description: "Verifies agent work before it is reported done: artifact checks, tests, diffs, independent verifiers, acceptance criteria and evidence capture. Use when an agent claims completion, building verification into agent loops, or auditing whether an agent's results are real. Keywords: verify agent work, claims done, check before completion, acceptance criteria."
 ---
 
 # Agent Verification

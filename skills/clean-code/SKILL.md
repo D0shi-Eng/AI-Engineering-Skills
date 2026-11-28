@@ -1,6 +1,6 @@
 ---
 name: clean-code
-description: "Writes and reviews code for readability and maintainability: naming, small focused functions, clear control flow, error handling, and removal of duplication and dead code. Use when the user asks to clean up, simplify, make code more readable or maintainable, review code style, or write new code to a professional standard."
+description: "Writes and reviews code for readability and maintainability: naming, small focused functions, clear control flow, error handling, and removal of duplication and dead code. Use when the user asks to clean up, simplify, make code more readable or maintainable, review code style, or write new code to a professional standard. Keywords: readable, messy code, naming, long function, simplify, tidy, maintainable, code smell, cleanup, style."
 ---
 
 # Clean Code

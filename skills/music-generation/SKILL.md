@@ -1,6 +1,6 @@
 ---
 name: music-generation
-description: "Generates and arranges music with AI and composition tools: style, structure, tempo and key, stems, mixing, mastering and licensing of AI music models. Use when creating background music or songs with AI, arranging generated music, or preparing music for videos."
+description: "Generates and arranges music with AI and composition tools: style, structure, tempo and key, stems, mixing, mastering and licensing of AI music models. Use when creating background music or songs with AI, arranging generated music, or preparing music for videos. Keywords: music, song, soundtrack, background music, compose, instrumental."
 ---
 
 # Music Generation

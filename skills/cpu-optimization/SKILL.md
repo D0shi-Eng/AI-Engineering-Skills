@@ -1,6 +1,6 @@
 ---
 name: cpu-optimization
-description: "Optimizes CPU-bound code: profiling, cache-friendly data layouts, vectorization (SIMD), branch prediction, threading, compiler flags and memory access patterns. Use when code is CPU-bound, improving hot loops, or tuning compiler and threading settings for performance."
+description: "Optimizes CPU-bound code: profiling, cache-friendly data layouts, vectorization (SIMD), branch prediction, threading, compiler flags and memory access patterns. Use when code is CPU-bound, improving hot loops, or tuning compiler and threading settings for performance. Keywords: CPU, cache misses, vectorization, SIMD, branch prediction, compiler flags, hot loop."
 ---
 
 # CPU Optimization

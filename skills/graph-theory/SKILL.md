@@ -1,6 +1,6 @@
 ---
 name: graph-theory
-description: "Solves graph problems: graph modeling, traversal, shortest paths, flows, matching, connectivity, coloring, spectral methods and algorithm complexity, with NetworkX or custom code. Use when modeling relations as graphs, choosing graph algorithms, or proving graph properties."
+description: "Solves graph problems: graph modeling, traversal, shortest paths, flows, matching, connectivity, coloring, spectral methods and algorithm complexity, with NetworkX or custom code. Use when modeling relations as graphs, choosing graph algorithms, or proving graph properties. Keywords: graph, network, shortest path, nodes and edges, communities, NetworkX."
 ---
 
 # Graph Theory

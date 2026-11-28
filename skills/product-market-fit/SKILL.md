@@ -1,6 +1,6 @@
 ---
 name: product-market-fit
-description: "Assesses and pursues product-market fit: retention cohorts, engagement, Sean Ellis survey, qualitative signals, segment focus and iteration toward fit. Use when evaluating whether a product has PMF, deciding to pivot or persevere, or designing PMF experiments."
+description: "Assesses and pursues product-market fit: retention cohorts, engagement, Sean Ellis survey, qualitative signals, segment focus and iteration toward fit. Use when evaluating whether a product has PMF, deciding to pivot or persevere, or designing PMF experiments. Keywords: PMF, product-market fit, retention, do customers need it."
 ---
 
 # Product-Market Fit

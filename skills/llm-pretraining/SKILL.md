@@ -1,6 +1,6 @@
 ---
 name: llm-pretraining
-description: "Plans and runs LLM pretraining: data mixture and tokenization, compute-optimal sizing, architecture config, learning-rate schedules, stability (loss spikes), checkpointing and evaluation during training. Use when pretraining or continued-pretraining a language model from scratch or on new domains, sizing a training run, or debugging pretraining instability."
+description: "Plans and runs LLM pretraining: data mixture and tokenization, compute-optimal sizing, architecture config, learning-rate schedules, stability (loss spikes), checkpointing and evaluation during training. Use when pretraining or continued-pretraining a language model from scratch or on new domains, sizing a training run, or debugging pretraining instability. Keywords: pretraining, train from scratch, continued pretraining, corpus, tokens, base model."
 ---
 
 # LLM Pretraining

@@ -1,6 +1,6 @@
 ---
 name: integration-testing
-description: "Tests integration between components: databases, APIs, queues, file systems and third-party services, with Testcontainers, test databases, contract tests and controlled fixtures. Use when verifying that modules work together, testing database or API layers against real dependencies, or setting up integration test environments."
+description: "Tests integration between components: databases, APIs, queues, file systems and third-party services, with Testcontainers, test databases, contract tests and controlled fixtures. Use when verifying that modules work together, testing database or API layers against real dependencies, or setting up integration test environments. Keywords: integration tests, Testcontainers, real database tests, API tests, components together."
 ---
 
 # Integration Testing

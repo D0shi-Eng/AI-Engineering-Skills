@@ -1,6 +1,6 @@
 ---
 name: audio-generation
-description: "Generates and processes audio with AI and DSP: sound effects, ambient audio, voice processing, audio models, sample rates and formats, loudness normalization and cleanup. Use when creating sound effects or audio with AI, processing audio files, or building audio pipelines."
+description: "Generates and processes audio with AI and DSP: sound effects, ambient audio, voice processing, audio models, sample rates and formats, loudness normalization and cleanup. Use when creating sound effects or audio with AI, processing audio files, or building audio pipelines. Keywords: sound effects, audio, SFX, loudness, audio cleanup."
 ---
 
 # Audio Generation

@@ -1,6 +1,6 @@
 ---
 name: adversarial-review
-description: "Reviews work adversarially: actively trying to break code, plans or claims through edge cases, failure scenarios, attack paths and counterarguments, then reporting confirmed weaknesses. Use when high confidence is needed, before shipping critical changes, or when asked to find what is wrong with something."
+description: "Reviews work adversarially: actively trying to break code, plans or claims through edge cases, failure scenarios, attack paths and counterarguments, then reporting confirmed weaknesses. Use when high confidence is needed, before shipping critical changes, or when asked to find what is wrong with something. Keywords: break it, find flaws, devil's advocate, attack the design, failure modes."
 ---
 
 # Adversarial Review

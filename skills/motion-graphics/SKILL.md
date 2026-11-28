@@ -1,6 +1,6 @@
 ---
 name: motion-graphics
-description: "Creates motion graphics: animated typography, shapes, transitions, infographics, logo animations, timing and easing, in After Effects, Remotion, Lottie, Rive or Blender. Use when designing animated titles, explainer graphics, intros, or animated data visuals."
+description: "Creates motion graphics: animated typography, shapes, transitions, infographics, logo animations, timing and easing, in After Effects, Remotion, Lottie, Rive or Blender. Use when designing animated titles, explainer graphics, intros, or animated data visuals. Keywords: motion graphics, animated text, logo animation, intro, kinetic typography."
 ---
 
 # Motion Graphics

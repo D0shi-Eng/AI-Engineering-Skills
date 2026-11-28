@@ -1,6 +1,6 @@
 ---
 name: scientific-reproducibility
-description: "Makes research reproducible: environment capture, version control, data provenance, seeds, pipelines, containers, documentation and independent re-execution. Use when preparing code and data for others to reproduce, auditing a study's reproducibility, or reproducing someone else's results."
+description: "Makes research reproducible: environment capture, version control, data provenance, seeds, pipelines, containers, documentation and independent re-execution. Use when preparing code and data for others to reproduce, auditing a study's reproducibility, or reproducing someone else's results. Keywords: reproducible, reproducibility, environment, replicate, share analysis."
 ---
 
 # Scientific Reproducibility

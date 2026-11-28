@@ -1,6 +1,6 @@
 ---
 name: tauri-engineering
-description: "Builds desktop apps with Tauri 2: Rust backend, web frontend, commands and events, capabilities and permissions, plugins, sidecars, packaging, auto-update and security configuration. Use when creating or debugging Tauri apps, exposing Rust functions to the frontend, configuring permissions, or bundling a Tauri app for Windows."
+description: "Builds desktop apps with Tauri 2: Rust backend, web frontend, commands and events, capabilities and permissions, plugins, sidecars, packaging, auto-update and security configuration. Use when creating or debugging Tauri apps, exposing Rust functions to the frontend, configuring permissions, or bundling a Tauri app for Windows. Keywords: Tauri, Rust desktop app, tauri commands, capabilities."
 ---
 
 # Tauri Engineering

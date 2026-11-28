@@ -1,6 +1,6 @@
 ---
 name: quantum-mechanics
-description: "Solves and explains quantum mechanics: Schrödinger equation, operators, eigenstates, spin, perturbation theory, entanglement, measurement and computational methods, including quantum computing basics. Use when solving quantum problems, explaining quantum concepts, or simulating quantum systems."
+description: "Solves and explains quantum mechanics: Schrödinger equation, operators, eigenstates, spin, perturbation theory, entanglement, measurement and computational methods, including quantum computing basics. Use when solving quantum problems, explaining quantum concepts, or simulating quantum systems. Keywords: quantum, Schrödinger, wavefunction, spin, qubit, potential well."
 ---
 
 # Quantum Mechanics

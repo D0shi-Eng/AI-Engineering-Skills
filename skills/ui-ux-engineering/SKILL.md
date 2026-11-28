@@ -1,6 +1,6 @@
 ---
 name: ui-ux-engineering
-description: "Designs and implements user interfaces with strong UX: user flows, information architecture, interaction design, states (loading, empty, error), feedback, forms and usability heuristics. Use when designing screens or flows, improving the usability of an app, or turning requirements into an interface."
+description: "Designs and implements user interfaces with strong UX: user flows, information architecture, interaction design, states (loading, empty, error), feedback, forms and usability heuristics. Use when designing screens or flows, improving the usability of an app, or turning requirements into an interface. Keywords: UX, user flow, usability, screens, forms, user experience, wireframe."
 ---
 
 # UI UX Engineering

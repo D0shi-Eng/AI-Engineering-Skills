@@ -1,6 +1,6 @@
 ---
 name: english-professional-writing
-description: "Writes clear professional English: concise business and technical writing, plain language, structure, tone, emails, reports, proposals and editing for clarity. Use when writing or editing English emails, reports, proposals, documentation or announcements."
+description: "Writes clear professional English: concise business and technical writing, plain language, structure, tone, emails, reports, proposals and editing for clarity. Use when writing or editing English emails, reports, proposals, documentation or announcements. Keywords: English writing, email, polish text, proofread, rewrite, business writing."
 ---
 
 # English Professional Writing

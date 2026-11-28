@@ -1,6 +1,6 @@
 ---
 name: scientific-research
-description: "Conducts scientific research end to end: question framing, background review, hypotheses, methods, data collection, analysis, interpretation and reporting with reproducibility. Use when planning or executing a research project, turning an idea into a study, or structuring an investigation rigorously."
+description: "Conducts scientific research end to end: question framing, background review, hypotheses, methods, data collection, analysis, interpretation and reporting with reproducibility. Use when planning or executing a research project, turning an idea into a study, or structuring an investigation rigorously. Keywords: research project, research plan, study, investigation, scientific method."
 ---
 
 # Scientific Research

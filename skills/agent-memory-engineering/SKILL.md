@@ -1,6 +1,6 @@
 ---
 name: agent-memory-engineering
-description: "Engineers agent memory: working, episodic, semantic and procedural memory, what to store, retrieval, summarization, staleness, conflicts and privacy. Use when an agent needs to remember across steps or sessions, designing a memory store, or fixing agents that forget, repeat themselves or recall outdated facts."
+description: "Engineers agent memory: working, episodic, semantic and procedural memory, what to store, retrieval, summarization, staleness, conflicts and privacy. Use when an agent needs to remember across steps or sessions, designing a memory store, or fixing agents that forget, repeat themselves or recall outdated facts. Keywords: agent memory, remember, forgets, long-term memory, preferences, recall, sessions."
 ---
 
 # Agent Memory Engineering

@@ -1,6 +1,6 @@
 ---
 name: neural-plasticity
-description: "Studies and engineers plasticity in neural networks: loss of plasticity in long training, dormant neurons, reset and perturbation methods, and plasticity-stability trade-offs; also biologically inspired learning rules. Use when a model stops learning on new data, analyzing dead or dormant units, or researching adaptive learning mechanisms."
+description: "Studies and engineers plasticity in neural networks: loss of plasticity in long training, dormant neurons, reset and perturbation methods, and plasticity-stability trade-offs; also biologically inspired learning rules. Use when a model stops learning on new data, analyzing dead or dormant units, or researching adaptive learning mechanisms. Keywords: plasticity, dormant neurons, stops learning, dead units, loss of plasticity."
 ---
 
 # Neural Plasticity

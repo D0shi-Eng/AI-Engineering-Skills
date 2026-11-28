@@ -1,6 +1,6 @@
 ---
 name: experimental-design
-description: "Designs experiments: controls, randomization, blinding, sample size and power, factorial designs, confounder control, measurement validity and analysis plans, including ML experiments. Use when planning an experiment or A/B test, designing ML comparisons, or reviewing whether an experiment can support its conclusions."
+description: "Designs experiments: controls, randomization, blinding, sample size and power, factorial designs, confounder control, measurement validity and analysis plans, including ML experiments. Use when planning an experiment or A/B test, designing ML comparisons, or reviewing whether an experiment can support its conclusions. Keywords: experiment, A/B test, control group, sample size, power, randomization."
 ---
 
 # Experimental Design

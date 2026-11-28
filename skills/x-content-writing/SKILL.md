@@ -1,6 +1,6 @@
 ---
 name: x-content-writing
-description: "Writes content for X (Twitter): hooks, threads, concise posts, formatting, tone, engagement tactics and Arabic/English audiences, within platform norms and limits. Use when writing tweets or threads, building an X presence, or repurposing content for X."
+description: "Writes content for X (Twitter): hooks, threads, concise posts, formatting, tone, engagement tactics and Arabic/English audiences, within platform norms and limits. Use when writing tweets or threads, building an X presence, or repurposing content for X. Keywords: X, Twitter, tweet, thread."
 ---
 
 # X Content Writing

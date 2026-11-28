@@ -1,6 +1,6 @@
 ---
 name: decision-analysis
-description: "Analyzes decisions: options, criteria, weighting, trade-offs, expected value, risks, reversibility and recommendation with rationale. Use when choosing between technical or business options, comparing tools or approaches, or when the user asks for a recommendation."
+description: "Analyzes decisions: options, criteria, weighting, trade-offs, expected value, risks, reversibility and recommendation with rationale. Use when choosing between technical or business options, comparing tools or approaches, or when the user asks for a recommendation. Keywords: decide, compare options, which should I choose, recommendation, trade-offs."
 ---
 
 # Decision Analysis

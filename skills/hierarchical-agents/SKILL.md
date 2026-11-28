@@ -1,6 +1,6 @@
 ---
 name: hierarchical-agents
-description: "Designs hierarchical agent systems: supervisors decomposing goals, sub-agents with isolated context, result summarization upward, escalation and depth/budget limits. Use when large tasks need a manager agent with sub-agents, structuring delegation layers, or controlling cost and coherence in deep agent hierarchies."
+description: "Designs hierarchical agent systems: supervisors decomposing goals, sub-agents with isolated context, result summarization upward, escalation and depth/budget limits. Use when large tasks need a manager agent with sub-agents, structuring delegation layers, or controlling cost and coherence in deep agent hierarchies. Keywords: manager agent, supervisor, sub-agents, delegate subtasks, hierarchy."
 ---
 
 # Hierarchical Agents

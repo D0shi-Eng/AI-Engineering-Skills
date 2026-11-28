@@ -1,6 +1,6 @@
 ---
 name: api-engineering
-description: "Designs, implements and evolves APIs (REST, gRPC, GraphQL, WebSocket): resource modeling, OpenAPI/proto contracts, errors, pagination, versioning, idempotency and documentation. Use when designing a new API, reviewing endpoints, writing an OpenAPI spec, choosing REST vs gRPC vs GraphQL, or making breaking-change-safe updates."
+description: "Designs, implements and evolves APIs (REST, gRPC, GraphQL, WebSocket): resource modeling, OpenAPI/proto contracts, errors, pagination, versioning, idempotency and documentation. Use when designing a new API, reviewing endpoints, writing an OpenAPI spec, choosing REST vs gRPC vs GraphQL, or making breaking-change-safe updates. Keywords: REST, gRPC, GraphQL, endpoint, OpenAPI, Swagger, pagination, versioning, API design, HTTP status codes."
 ---
 
 # API Engineering

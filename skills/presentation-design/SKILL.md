@@ -1,6 +1,6 @@
 ---
 name: presentation-design
-description: "Designs presentations: narrative structure, slide layouts, visual hierarchy, data visualization, speaker notes and design consistency for decks in PowerPoint, Google Slides or HTML. Use when creating or improving presentations, pitch decks or talks."
+description: "Designs presentations: narrative structure, slide layouts, visual hierarchy, data visualization, speaker notes and design consistency for decks in PowerPoint, Google Slides or HTML. Use when creating or improving presentations, pitch decks or talks. Keywords: slides, deck, presentation, PowerPoint, talk."
 ---
 
 # Presentation Design

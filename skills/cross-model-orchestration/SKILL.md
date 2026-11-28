@@ -1,6 +1,6 @@
 ---
 name: cross-model-orchestration
-description: "Coordinates several different models in one system: strengths-based assignment, prompt portability, output format normalization, cross-model verification and consistent evaluation. Use when combining models from different providers or local and cloud models, using one model to check another, or migrating prompts between models."
+description: "Coordinates several different models in one system: strengths-based assignment, prompt portability, output format normalization, cross-model verification and consistent evaluation. Use when combining models from different providers or local and cloud models, using one model to check another, or migrating prompts between models. Keywords: multiple models, different providers, model checks another, prompt portability."
 ---
 
 # Cross-Model Orchestration

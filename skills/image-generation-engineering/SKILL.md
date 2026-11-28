@@ -1,6 +1,6 @@
 ---
 name: image-generation-engineering
-description: "Generates and edits images with AI: diffusion models (SDXL, Flux), prompting, negative prompts, ControlNet, inpainting, LoRAs, upscaling and batch workflows in ComfyUI or diffusers. Use when creating images with AI, building image generation workflows, or improving consistency and quality of generated images."
+description: "Generates and edits images with AI: diffusion models (SDXL, Flux), prompting, negative prompts, ControlNet, inpainting, LoRAs, upscaling and batch workflows in ComfyUI or diffusers. Use when creating images with AI, building image generation workflows, or improving consistency and quality of generated images. Keywords: AI images, Stable Diffusion, Flux, ComfyUI, generate images, inpainting."
 ---
 
 # Image Generation Engineering

@@ -1,6 +1,6 @@
 ---
 name: evidence-based-verification
-description: "Verifies claims with direct evidence: running commands, reading outputs, checking files, hashes and logs, and labeling each claim as observed, inferred or unverified. Use when confirming that something works, before reporting results, or when asked to prove a claim."
+description: "Verifies claims with direct evidence: running commands, reading outputs, checking files, hashes and logs, and labeling each claim as observed, inferred or unverified. Use when confirming that something works, before reporting results, or when asked to prove a claim. Keywords: prove, evidence, verify claim, confirm it works, show output."
 ---
 
 # Evidence-Based Verification

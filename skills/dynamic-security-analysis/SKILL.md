@@ -1,6 +1,6 @@
 ---
 name: dynamic-security-analysis
-description: "Tests running applications for vulnerabilities in authorized environments: DAST scanners (ZAP), fuzzing, authenticated scans, runtime instrumentation and safe exploitation proofs. Use when testing a running web app or API for security issues, fuzzing inputs, or validating static findings at runtime."
+description: "Tests running applications for vulnerabilities in authorized environments: DAST scanners (ZAP), fuzzing, authenticated scans, runtime instrumentation and safe exploitation proofs. Use when testing a running web app or API for security issues, fuzzing inputs, or validating static findings at runtime. Keywords: DAST, ZAP, Burp, fuzzing, runtime scan, scan running app."
 ---
 
 # Dynamic Security Analysis

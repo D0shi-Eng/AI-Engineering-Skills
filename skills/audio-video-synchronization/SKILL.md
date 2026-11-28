@@ -1,6 +1,6 @@
 ---
 name: audio-video-synchronization
-description: "Synchronizes audio with video: offset detection, frame rate and sample rate handling, drift correction, lip sync alignment and muxing with FFmpeg or editing tools. Use when audio and video are out of sync, aligning separately recorded audio, or fixing drift in long recordings."
+description: "Synchronizes audio with video: offset detection, frame rate and sample rate handling, drift correction, lip sync alignment and muxing with FFmpeg or editing tools. Use when audio and video are out of sync, aligning separately recorded audio, or fixing drift in long recordings. Keywords: audio sync, out of sync, lip sync offset, drift."
 ---
 
 # Audio-Video Synchronization

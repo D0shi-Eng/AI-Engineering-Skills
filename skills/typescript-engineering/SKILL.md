@@ -1,6 +1,6 @@
 ---
 name: typescript-engineering
-description: "Writes strongly typed TypeScript: strict compiler settings, type modeling with unions and generics, type narrowing, module resolution, tsconfig, and runtime validation at boundaries (zod/valibot). Use when writing or reviewing TypeScript, fixing type errors, designing type-safe APIs, configuring tsconfig, or migrating JavaScript to TypeScript."
+description: "Writes strongly typed TypeScript: strict compiler settings, type modeling with unions and generics, type narrowing, module resolution, tsconfig, and runtime validation at boundaries (zod/valibot). Use when writing or reviewing TypeScript, fixing type errors, designing type-safe APIs, configuring tsconfig, or migrating JavaScript to TypeScript. Keywords: TypeScript, tsconfig, types, type errors, generics, strict mode, zod, any, interfaces."
 ---
 
 # TypeScript Engineering

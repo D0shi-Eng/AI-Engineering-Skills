@@ -1,6 +1,6 @@
 ---
 name: technical-debt-analysis
-description: "Identifies, measures and prioritizes technical debt: code smells, hotspots (churn x complexity), outdated dependencies, missing tests, architectural erosion. Use when the user asks what to clean up first, needs a debt inventory or remediation plan, wants to justify refactoring time to stakeholders, or assesses codebase health."
+description: "Identifies, measures and prioritizes technical debt: code smells, hotspots (churn x complexity), outdated dependencies, missing tests, architectural erosion. Use when the user asks what to clean up first, needs a debt inventory or remediation plan, wants to justify refactoring time to stakeholders, or assesses codebase health. Keywords: tech debt, cleanup priorities, hotspots, code health, what to fix first, churn, maintenance cost."
 ---
 
 # Technical Debt Analysis

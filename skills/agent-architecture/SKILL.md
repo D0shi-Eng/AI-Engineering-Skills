@@ -1,6 +1,6 @@
 ---
 name: agent-architecture
-description: "Designs LLM agent architectures: the agent loop, tool interfaces, memory, planning, state, stop conditions, guardrails and observability, choosing between workflows and autonomous agents. Use when building an AI agent or agentic feature, deciding how much autonomy to give, or reviewing an agent design for reliability and safety."
+description: "Designs LLM agent architectures: the agent loop, tool interfaces, memory, planning, state, stop conditions, guardrails and observability, choosing between workflows and autonomous agents. Use when building an AI agent or agentic feature, deciding how much autonomy to give, or reviewing an agent design for reliability and safety. Keywords: AI agent, agentic, autonomous assistant, agent loop, tools, agent design."
 ---
 
 # Agent Architecture

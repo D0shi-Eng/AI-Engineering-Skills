@@ -1,6 +1,6 @@
 ---
 name: safe-hardware-optimization
-description: "Improves hardware performance without risking damage or data loss: settings audits, driver and firmware hygiene, power plans, cooling, memory profiles and reversible tuning with strict approval and rollback. Use when the user wants to make their PC or workstation faster or more stable, considers overclocking or undervolting, or asks for safe system tuning."
+description: "Improves hardware performance without risking damage or data loss: settings audits, driver and firmware hygiene, power plans, cooling, memory profiles and reversible tuning with strict approval and rollback. Use when the user wants to make their PC or workstation faster or more stable, considers overclocking or undervolting, or asks for safe system tuning. Keywords: make PC faster, overclock, undervolt, XMP, tune PC, BIOS settings."
 ---
 
 # Safe Hardware Optimization

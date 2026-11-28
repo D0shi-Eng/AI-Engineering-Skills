@@ -1,6 +1,6 @@
 ---
 name: c-engineering
-description: "Writes robust C: memory ownership conventions, bounds-checked buffers, error handling, portable builds, POSIX/Win32 APIs, and defenses against undefined behavior and memory-safety bugs. Use when writing or reviewing C code, embedded or systems C, fixing segfaults or buffer overflows, or hardening a C codebase."
+description: "Writes robust C: memory ownership conventions, bounds-checked buffers, error handling, portable builds, POSIX/Win32 APIs, and defenses against undefined behavior and memory-safety bugs. Use when writing or reviewing C code, embedded or systems C, fixing segfaults or buffer overflows, or hardening a C codebase. Keywords: C language, segfault, buffer overflow, malloc, pointers, embedded C, POSIX, gcc, memory safety."
 ---
 
 # C Engineering

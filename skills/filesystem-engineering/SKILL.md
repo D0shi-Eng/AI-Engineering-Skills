@@ -1,6 +1,6 @@
 ---
 name: filesystem-engineering
-description: "Works with file systems and file I/O: NTFS, ext4, APFS semantics, permissions and ACLs, atomic writes, file locking, path handling, long paths, symlinks and junctions, and I/O performance. Use when building code that reads and writes files safely, debugging permission or path issues, or designing storage layouts."
+description: "Works with file systems and file I/O: NTFS, ext4, APFS semantics, permissions and ACLs, atomic writes, file locking, path handling, long paths, symlinks and junctions, and I/O performance. Use when building code that reads and writes files safely, debugging permission or path issues, or designing storage layouts. Keywords: files, file system, atomic write, paths, permissions, symlinks, junctions, NTFS."
 ---
 
 # Filesystem Engineering

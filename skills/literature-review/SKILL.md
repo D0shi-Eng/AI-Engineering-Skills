@@ -1,6 +1,6 @@
 ---
 name: literature-review
-description: "Conducts literature reviews: search strategy across databases (Semantic Scholar, arXiv, Google Scholar, PubMed), screening, extraction, synthesis, gap identification and accurate citations. Use when surveying research on a topic, writing related-work sections, or building an evidence map."
+description: "Conducts literature reviews: search strategy across databases (Semantic Scholar, arXiv, Google Scholar, PubMed), screening, extraction, synthesis, gap identification and accurate citations. Use when surveying research on a topic, writing related-work sections, or building an evidence map. Keywords: literature review, survey papers, related work, research overview, state of the art."
 ---
 
 # Literature Review

@@ -1,6 +1,6 @@
 ---
 name: nextjs-engineering
-description: "Builds Next.js applications with the App Router: server and client components, data fetching and caching, routing, server actions, middleware, metadata, rendering strategies and deployment. Use when building or debugging Next.js apps, choosing rendering strategies, or fixing caching and hydration issues."
+description: "Builds Next.js applications with the App Router: server and client components, data fetching and caching, routing, server actions, middleware, metadata, rendering strategies and deployment. Use when building or debugging Next.js apps, choosing rendering strategies, or fixing caching and hydration issues. Keywords: Next.js, App Router, server components, SSR, hydration, Vercel."
 ---
 
 # Next.js Engineering

@@ -1,6 +1,6 @@
 ---
 name: arabic-professional-writing
-description: "Writes professional Modern Standard Arabic: clear structure, correct grammar and spelling, appropriate register, Arabic punctuation, consistent technical terminology and natural phrasing rather than literal translation. Use when writing or editing Arabic reports, emails, proposals, documentation, announcements or business content."
+description: "Writes professional Modern Standard Arabic: clear structure, correct grammar and spelling, appropriate register, Arabic punctuation, consistent technical terminology and natural phrasing rather than literal translation. Use when writing or editing Arabic reports, emails, proposals, documentation, announcements or business content. Keywords: Arabic, عربي, اكتب, خطاب, رسالة رسمية, تقرير, فصحى."
 ---
 
 # Arabic Professional Writing

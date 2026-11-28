@@ -1,6 +1,6 @@
 ---
 name: electron-engineering
-description: "Builds secure Electron apps: main and renderer processes, preload scripts and contextBridge, IPC, security settings, packaging (electron-builder/forge), auto-update and performance. Use when creating or debugging Electron apps, securing IPC, or packaging Electron applications."
+description: "Builds secure Electron apps: main and renderer processes, preload scripts and contextBridge, IPC, security settings, packaging (electron-builder/forge), auto-update and performance. Use when creating or debugging Electron apps, securing IPC, or packaging Electron applications. Keywords: Electron, desktop app with web, IPC, preload, electron-builder."
 ---
 
 # Electron Engineering

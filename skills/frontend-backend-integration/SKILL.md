@@ -1,6 +1,6 @@
 ---
 name: frontend-backend-integration
-description: "Connects frontends to backends reliably: API clients, typed contracts, auth flows, error handling, loading states, caching, real-time updates and CORS. Use when wiring a UI to an API, fixing integration bugs, or generating typed clients from API specs."
+description: "Connects frontends to backends reliably: API clients, typed contracts, auth flows, error handling, loading states, caching, real-time updates and CORS. Use when wiring a UI to an API, fixing integration bugs, or generating typed clients from API specs. Keywords: connect frontend to API, API client, fetch, CORS, typed client."
 ---
 
 # Frontend-Backend Integration

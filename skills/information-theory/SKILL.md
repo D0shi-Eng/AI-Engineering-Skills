@@ -1,6 +1,6 @@
 ---
 name: information-theory
-description: "Applies information theory: entropy, mutual information, KL divergence, coding, channel capacity, compression bounds and their uses in ML and communications. Use when computing or explaining information measures, analyzing compression or coding, or using information-theoretic ideas in ML."
+description: "Applies information theory: entropy, mutual information, KL divergence, coding, channel capacity, compression bounds and their uses in ML and communications. Use when computing or explaining information measures, analyzing compression or coding, or using information-theoretic ideas in ML. Keywords: entropy, mutual information, KL divergence, bits, compression, channel capacity."
 ---
 
 # Information Theory

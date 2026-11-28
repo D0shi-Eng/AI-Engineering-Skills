@@ -1,6 +1,6 @@
 ---
 name: authentication-engineering
-description: "Implements authentication: password storage (Argon2id/bcrypt), sessions and cookies, OAuth 2.0/OIDC, passkeys/WebAuthn, MFA, token lifetimes, account recovery and brute-force protection. Use when building login, signup, SSO or token-based auth, reviewing auth security, or fixing session issues."
+description: "Implements authentication: password storage (Argon2id/bcrypt), sessions and cookies, OAuth 2.0/OIDC, passkeys/WebAuthn, MFA, token lifetimes, account recovery and brute-force protection. Use when building login, signup, SSO or token-based auth, reviewing auth security, or fixing session issues. Keywords: login, sign in, auth, OAuth, OIDC, SSO, passkeys, MFA, passwords, sessions."
 ---
 
 # Authentication Engineering

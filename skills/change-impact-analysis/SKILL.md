@@ -1,6 +1,6 @@
 ---
 name: change-impact-analysis
-description: "Analyzes the impact of a proposed change: affected code, dependencies, data, APIs, users, tests and operations, with risk rating and verification plan. Use before modifying shared code, APIs, schemas or configuration, or when estimating what a change might break."
+description: "Analyzes the impact of a proposed change: affected code, dependencies, data, APIs, users, tests and operations, with risk rating and verification plan. Use before modifying shared code, APIs, schemas or configuration, or when estimating what a change might break. Keywords: impact, what will break, affected, ripple effects, change consequences."
 ---
 
 # Change Impact Analysis

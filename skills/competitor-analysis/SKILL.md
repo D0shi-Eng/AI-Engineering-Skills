@@ -1,6 +1,6 @@
 ---
 name: competitor-analysis
-description: "Analyzes competitors: direct and indirect alternatives, features, pricing, positioning, strengths and weaknesses, and differentiation opportunities. Use when evaluating the competitive landscape, positioning a product, or responding to a competitor."
+description: "Analyzes competitors: direct and indirect alternatives, features, pricing, positioning, strengths and weaknesses, and differentiation opportunities. Use when evaluating the competitive landscape, positioning a product, or responding to a competitor. Keywords: competitors, competition, compare with rivals, alternatives."
 ---
 
 # Competitor Analysis

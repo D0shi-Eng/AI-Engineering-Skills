@@ -1,6 +1,6 @@
 ---
 name: ablation-study
-description: "Designs and runs ablation studies: removing or replacing one component at a time under matched conditions, controlling parameter count and compute, multiple seeds and interaction analysis. Use when determining which components of a model or system cause its performance, or validating claims about a method's parts."
+description: "Designs and runs ablation studies: removing or replacing one component at a time under matched conditions, controlling parameter count and compute, multiple seeds and interaction analysis. Use when determining which components of a model or system cause its performance, or validating claims about a method's parts. Keywords: ablation, which component helps, remove component, contribution of parts."
 ---
 
 # Ablation Study

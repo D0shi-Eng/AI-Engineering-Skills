@@ -1,6 +1,6 @@
 ---
 name: assembly-programming
-description: "Reads and writes assembly for x86-64 and ARM64: calling conventions, registers, SIMD, inline assembly, and analysis of compiler output. Use when reading disassembly, understanding compiler-generated code, writing performance-critical or low-level routines, or debugging crashes at the instruction level."
+description: "Reads and writes assembly for x86-64 and ARM64: calling conventions, registers, SIMD, inline assembly, and analysis of compiler output. Use when reading disassembly, understanding compiler-generated code, writing performance-critical or low-level routines, or debugging crashes at the instruction level. Keywords: assembly, disassembly, x86, ARM, registers, calling convention, asm, machine code, compiler output."
 ---
 
 # Assembly Programming

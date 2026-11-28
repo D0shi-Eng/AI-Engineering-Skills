@@ -1,6 +1,6 @@
 ---
 name: growth-marketing
-description: "Drives growth with experiments: funnel analysis (AARRR), acquisition channels, activation, retention, referral, A/B testing and metrics. Use when growing users or revenue, designing growth experiments, or analyzing funnel performance."
+description: "Drives growth with experiments: funnel analysis (AARRR), acquisition channels, activation, retention, referral, A/B testing and metrics. Use when growing users or revenue, designing growth experiments, or analyzing funnel performance. Keywords: growth, acquisition, funnel, conversion, experiments, signups."
 ---
 
 # Growth Marketing

@@ -1,6 +1,6 @@
 ---
 name: test-driven-development
-description: "Practices test-driven development: write a failing test, write the minimal code to pass, refactor, repeat; with test naming, granularity and design feedback. Use when implementing a feature or bugfix test-first, when the user asks for TDD, or when designing code that must be testable."
+description: "Practices test-driven development: write a failing test, write the minimal code to pass, refactor, repeat; with test naming, granularity and design feedback. Use when implementing a feature or bugfix test-first, when the user asks for TDD, or when designing code that must be testable. Keywords: TDD, test first, red green refactor, write tests before code."
 ---
 
 # Test Driven Development

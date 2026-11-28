@@ -1,6 +1,6 @@
 ---
 name: llama-cpp-engineering
-description: "Builds, configures and tunes llama.cpp and llama-server: CUDA/Vulkan builds, GPU layer offload, context and batch sizes, KV-cache types, flash attention, speculative decoding, the OpenAI-compatible API and benchmarking with llama-bench. Use when running local GGUF models, tuning llama-server performance or VRAM use, building llama.cpp with GPU support, or debugging local inference issues."
+description: "Builds, configures and tunes llama.cpp and llama-server: CUDA/Vulkan builds, GPU layer offload, context and batch sizes, KV-cache types, flash attention, speculative decoding, the OpenAI-compatible API and benchmarking with llama-bench. Use when running local GGUF models, tuning llama-server performance or VRAM use, building llama.cpp with GPU support, or debugging local inference issues. Keywords: llama.cpp, llama-server, local model, -ngl, context size, tokens per second, local LLM."
 ---
 
 # llama.cpp Engineering

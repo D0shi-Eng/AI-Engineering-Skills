@@ -1,6 +1,6 @@
 ---
 name: anti-hallucination
-description: "Prevents fabricated content: grounding answers in sources and tool results, verifying names, APIs, paths and citations before stating them, and saying 'not verified' or 'I don't know' when evidence is missing. Use when accuracy matters, when citing facts, APIs, library functions, file paths, numbers or references, or when the user asks for reliable, non-fabricated answers."
+description: "Prevents fabricated content: grounding answers in sources and tool results, verifying names, APIs, paths and citations before stating them, and saying 'not verified' or 'I don't know' when evidence is missing. Use when accuracy matters, when citing facts, APIs, library functions, file paths, numbers or references, or when the user asks for reliable, non-fabricated answers. Keywords: accurate, don't make things up, no fabrication, hallucination, factual, verify facts."
 ---
 
 # Anti-Hallucination

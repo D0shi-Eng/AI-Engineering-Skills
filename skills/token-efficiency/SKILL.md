@@ -1,6 +1,6 @@
 ---
 name: token-efficiency
-description: "Uses tokens efficiently: targeted reads and searches, concise outputs, avoiding redundant tool calls and repetition, batching independent operations and choosing the right model and context size. Use when working on large codebases or long tasks, when cost or context limits matter, or when the user asks for efficiency."
+description: "Uses tokens efficiently: targeted reads and searches, concise outputs, avoiding redundant tool calls and repetition, batching independent operations and choosing the right model and context size. Use when working on large codebases or long tasks, when cost or context limits matter, or when the user asks for efficiency. Keywords: fewer tokens, efficient, save tokens, concise, cost."
 ---
 
 # Token Efficiency

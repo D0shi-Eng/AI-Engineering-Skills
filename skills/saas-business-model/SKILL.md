@@ -1,6 +1,6 @@
 ---
 name: saas-business-model
-description: "Analyzes and builds SaaS businesses: MRR/ARR, churn, net revenue retention, CAC payback, LTV, cohorts, pricing tiers and SaaS financial metrics. Use when planning or evaluating a SaaS product, computing SaaS metrics, or improving retention and growth economics."
+description: "Analyzes and builds SaaS businesses: MRR/ARR, churn, net revenue retention, CAC payback, LTV, cohorts, pricing tiers and SaaS financial metrics. Use when planning or evaluating a SaaS product, computing SaaS metrics, or improving retention and growth economics. Keywords: SaaS, MRR, ARR, churn, subscription metrics, NRR."
 ---
 
 # SaaS Business Model

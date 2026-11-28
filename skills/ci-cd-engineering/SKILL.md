@@ -1,6 +1,6 @@
 ---
 name: ci-cd-engineering
-description: "Builds CI/CD pipelines: GitHub Actions, GitLab CI, Azure Pipelines; build, test, lint and security stages, caching, secrets, environments, approvals and deployment automation. Use when setting up or fixing CI/CD, speeding up pipelines, or automating deployments."
+description: "Builds CI/CD pipelines: GitHub Actions, GitLab CI, Azure Pipelines; build, test, lint and security stages, caching, secrets, environments, approvals and deployment automation. Use when setting up or fixing CI/CD, speeding up pipelines, or automating deployments. Keywords: CI, CD, GitHub Actions, pipeline, workflow, build automation, deploy automation."
 ---
 
 # CI/CD Engineering

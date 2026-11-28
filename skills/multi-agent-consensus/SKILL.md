@@ -1,6 +1,6 @@
 ---
 name: multi-agent-consensus
-description: "Reaches reliable conclusions by combining multiple independent judgments: independent sampling or agents, voting, disagreement analysis, and escalation when consensus is weak. Use when a decision or answer is high-stakes or uncertain and independent perspectives or repeated samples can reduce error."
+description: "Reaches reliable conclusions by combining multiple independent judgments: independent sampling or agents, voting, disagreement analysis, and escalation when consensus is weak. Use when a decision or answer is high-stakes or uncertain and independent perspectives or repeated samples can reduce error. Keywords: multiple opinions, consensus, vote, independent answers, disagreement."
 ---
 
 # Multi-Agent Consensus

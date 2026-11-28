@@ -1,6 +1,6 @@
 ---
 name: performance-profiling
-description: "Profiles performance of CPU, memory, I/O and GPU: sampling and instrumenting profilers, flame graphs, benchmarks, and hotspot analysis across languages (perf, py-spy, dotnet-trace, async-profiler, Chrome DevTools, Nsight). Use when code is slow, latency is high, resource usage is excessive, or before optimizing anything."
+description: "Profiles performance of CPU, memory, I/O and GPU: sampling and instrumenting profilers, flame graphs, benchmarks, and hotspot analysis across languages (perf, py-spy, dotnet-trace, async-profiler, Chrome DevTools, Nsight). Use when code is slow, latency is high, resource usage is excessive, or before optimizing anything. Keywords: slow, profile, profiler, flame graph, hotspot, performance, takes too long, latency."
 ---
 
 # Performance Profiling

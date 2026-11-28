@@ -1,6 +1,6 @@
 ---
 name: video-pipeline-engineering
-description: "Designs video processing pipelines: ingest, transcode, edit, effects, AI stages, rendering, encoding and delivery, with job orchestration, caching and quality checks. Use when automating video production or processing workflows end to end, or building scalable video pipelines."
+description: "Designs video processing pipelines: ingest, transcode, edit, effects, AI stages, rendering, encoding and delivery, with job orchestration, caching and quality checks. Use when automating video production or processing workflows end to end, or building scalable video pipelines. Keywords: video workflow, automate video, transcode pipeline, batch video."
 ---
 
 # Video Pipeline Engineering

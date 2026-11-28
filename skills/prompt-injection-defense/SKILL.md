@@ -1,6 +1,6 @@
 ---
 name: prompt-injection-defense
-description: "Defends LLM applications against direct and indirect prompt injection: input/output separation, privilege separation, tool permissioning, content isolation, detection and adversarial testing. Use when building LLM features that process untrusted text, documents, web pages or tool outputs, or when assessing an AI app's injection resistance."
+description: "Defends LLM applications against direct and indirect prompt injection: input/output separation, privilege separation, tool permissioning, content isolation, detection and adversarial testing. Use when building LLM features that process untrusted text, documents, web pages or tool outputs, or when assessing an AI app's injection resistance. Keywords: prompt injection, jailbreak, malicious instructions, untrusted content, injected text, exfiltration."
 ---
 
 # Prompt Injection Defense

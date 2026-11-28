@@ -1,6 +1,6 @@
 ---
 name: mock-detection
-description: "Detects fake, stubbed or simulated implementations presented as real: hardcoded responses, placeholder logic, mocked services in production paths, and tests that only test mocks. Use when verifying that a feature is truly implemented, auditing AI-generated code, or checking whether results come from real execution."
+description: "Detects fake, stubbed or simulated implementations presented as real: hardcoded responses, placeholder logic, mocked services in production paths, and tests that only test mocks. Use when verifying that a feature is truly implemented, auditing AI-generated code, or checking whether results come from real execution. Keywords: fake implementation, hardcoded, placeholder, stub, simulated, not real."
 ---
 
 # Mock Detection

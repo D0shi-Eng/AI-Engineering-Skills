@@ -1,6 +1,6 @@
 ---
 name: dataset-curation
-description: "Builds high-quality training and evaluation datasets: sourcing, licensing, cleaning, deduplication (exact and near-dup with MinHash), filtering, labeling, balancing, splits and datasheets. Use when preparing data for training or evaluation, cleaning a noisy dataset, removing duplicates, or documenting dataset provenance."
+description: "Builds high-quality training and evaluation datasets: sourcing, licensing, cleaning, deduplication (exact and near-dup with MinHash), filtering, labeling, balancing, splits and datasheets. Use when preparing data for training or evaluation, cleaning a noisy dataset, removing duplicates, or documenting dataset provenance. Keywords: dataset, data cleaning, deduplicate, filtering, labeling, training data quality, datasheet."
 ---
 
 # Dataset Curation

@@ -1,6 +1,6 @@
 ---
 name: spreadsheet-engineering
-description: "Builds robust spreadsheets in Excel and Google Sheets: structure, formulas (XLOOKUP, dynamic arrays), data validation, pivot tables, charts, Power Query, documentation and error checking. Use when building or fixing spreadsheets, writing complex formulas, automating data processing in Excel, or creating trackers and models."
+description: "Builds robust spreadsheets in Excel and Google Sheets: structure, formulas (XLOOKUP, dynamic arrays), data validation, pivot tables, charts, Power Query, documentation and error checking. Use when building or fixing spreadsheets, writing complex formulas, automating data processing in Excel, or creating trackers and models. Keywords: Excel, spreadsheet, formulas, Google Sheets, pivot table, XLOOKUP."
 ---
 
 # Spreadsheet Engineering

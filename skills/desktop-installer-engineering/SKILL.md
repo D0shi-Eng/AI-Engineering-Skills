@@ -1,6 +1,6 @@
 ---
 name: desktop-installer-engineering
-description: "Builds installers for desktop apps: MSIX, MSI (WiX), NSIS, Inno Setup, DMG/pkg, AppImage; code signing, per-user vs per-machine installs, upgrades, uninstall cleanup and silent installs. Use when packaging a desktop application for distribution, fixing installer or update problems, or signing binaries."
+description: "Builds installers for desktop apps: MSIX, MSI (WiX), NSIS, Inno Setup, DMG/pkg, AppImage; code signing, per-user vs per-machine installs, upgrades, uninstall cleanup and silent installs. Use when packaging a desktop application for distribution, fixing installer or update problems, or signing binaries. Keywords: installer, MSI, setup.exe, NSIS, code signing, packaging app."
 ---
 
 # Desktop Installer Engineering

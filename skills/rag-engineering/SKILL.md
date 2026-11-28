@@ -1,6 +1,6 @@
 ---
 name: rag-engineering
-description: "Builds retrieval-augmented generation systems: ingestion and parsing, chunking, hybrid retrieval, reranking, prompt assembly with citations, freshness, and evaluation of retrieval and answer faithfulness. Use when grounding an LLM in documents or a knowledge base, fixing RAG answers that hallucinate or miss information, or evaluating a RAG pipeline."
+description: "Builds retrieval-augmented generation systems: ingestion and parsing, chunking, hybrid retrieval, reranking, prompt assembly with citations, freshness, and evaluation of retrieval and answer faithfulness. Use when grounding an LLM in documents or a knowledge base, fixing RAG answers that hallucinate or miss information, or evaluating a RAG pipeline. Keywords: RAG, retrieval, chatbot over documents, knowledge base, citations, grounding, PDFs, chunking, hallucinated answers."
 ---
 
 # RAG Engineering

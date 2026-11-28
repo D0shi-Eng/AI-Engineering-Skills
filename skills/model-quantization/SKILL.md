@@ -1,6 +1,6 @@
 ---
 name: model-quantization
-description: "Quantizes models for efficient inference: PTQ and QAT, weight-only vs activation quantization, GPTQ, AWQ, bitsandbytes, GGUF k-quants and imatrix, FP8, and quality evaluation after quantization. Use when shrinking a model to fit VRAM or speed up inference, choosing a quantization format or bit width, or measuring quality loss from quantization."
+description: "Quantizes models for efficient inference: PTQ and QAT, weight-only vs activation quantization, GPTQ, AWQ, bitsandbytes, GGUF k-quants and imatrix, FP8, and quality evaluation after quantization. Use when shrinking a model to fit VRAM or speed up inference, choosing a quantization format or bit width, or measuring quality loss from quantization. Keywords: quantize, quantization, 4-bit, 8-bit, GPTQ, AWQ, int8, FP8, smaller model file."
 ---
 
 # Model Quantization

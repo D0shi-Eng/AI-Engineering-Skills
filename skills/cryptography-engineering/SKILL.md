@@ -1,6 +1,6 @@
 ---
 name: cryptography-engineering
-description: "Applies cryptography correctly: algorithm selection, authenticated encryption (AES-GCM, ChaCha20-Poly1305), key management, hashing, signatures, TLS, random numbers and misuse avoidance using vetted libraries. Use when encrypting data, signing or verifying, managing keys, or reviewing crypto code."
+description: "Applies cryptography correctly: algorithm selection, authenticated encryption (AES-GCM, ChaCha20-Poly1305), key management, hashing, signatures, TLS, random numbers and misuse avoidance using vetted libraries. Use when encrypting data, signing or verifying, managing keys, or reviewing crypto code. Keywords: encryption, encrypt, decrypt, AES, keys, signing, hashing, TLS, crypto."
 ---
 
 # Cryptography Engineering

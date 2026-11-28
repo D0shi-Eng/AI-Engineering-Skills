@@ -1,6 +1,6 @@
 ---
 name: rlhf-training
-description: "Implements RLHF for language models: preference data collection, reward model training, PPO-based policy optimization with KL control, and evaluation for helpfulness, harmlessness and reward hacking. Use when aligning an LLM with human preferences via a reward model, building a preference pipeline, or diagnosing reward hacking or KL blow-up."
+description: "Implements RLHF for language models: preference data collection, reward model training, PPO-based policy optimization with KL control, and evaluation for helpfulness, harmlessness and reward hacking. Use when aligning an LLM with human preferences via a reward model, building a preference pipeline, or diagnosing reward hacking or KL blow-up. Keywords: RLHF, reward model, human preferences, PPO alignment, KL penalty."
 ---
 
 # RLHF Training

@@ -1,6 +1,6 @@
 ---
 name: monetization-strategy
-description: "Designs monetization: revenue models (subscription, usage, transactional, ads, freemium), packaging, paywalls, conversion and expansion revenue. Use when deciding how a product should make money, designing free vs paid tiers, or improving conversion."
+description: "Designs monetization: revenue models (subscription, usage, transactional, ads, freemium), packaging, paywalls, conversion and expansion revenue. Use when deciding how a product should make money, designing free vs paid tiers, or improving conversion. Keywords: monetize, revenue, freemium, paywall, ads, make money from app."
 ---
 
 # Monetization Strategy

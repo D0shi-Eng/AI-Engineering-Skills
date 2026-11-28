@@ -1,6 +1,6 @@
 ---
 name: grpo-training
-description: "Trains reasoning models with Group Relative Policy Optimization: verifiable rewards, group sampling, advantage normalization, KL settings and reward design for math or code tasks, using TRL, verl or OpenRLHF. Use when doing RL on LLMs with programmatic rewards, improving reasoning on checkable tasks, or debugging GRPO training dynamics."
+description: "Trains reasoning models with Group Relative Policy Optimization: verifiable rewards, group sampling, advantage normalization, KL settings and reward design for math or code tasks, using TRL, verl or OpenRLHF. Use when doing RL on LLMs with programmatic rewards, improving reasoning on checkable tasks, or debugging GRPO training dynamics. Keywords: GRPO, verifiable rewards, group RL, reasoning RL, math rewards, unit test rewards."
 ---
 
 # GRPO Training

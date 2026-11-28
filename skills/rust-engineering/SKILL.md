@@ -1,6 +1,6 @@
 ---
 name: rust-engineering
-description: "Writes idiomatic, safe and fast Rust: ownership and borrowing, lifetimes, traits and generics, error handling with Result, async with tokio, cargo workspaces, unsafe boundaries and FFI. Use when writing or reviewing Rust, fixing borrow-checker or lifetime errors, designing crate APIs, or optimizing Rust performance."
+description: "Writes idiomatic, safe and fast Rust: ownership and borrowing, lifetimes, traits and generics, error handling with Result, async with tokio, cargo workspaces, unsafe boundaries and FFI. Use when writing or reviewing Rust, fixing borrow-checker or lifetime errors, designing crate APIs, or optimizing Rust performance. Keywords: Rust, cargo, borrow checker, lifetimes, ownership, tokio, clippy, crate, unsafe, trait."
 ---
 
 # Rust Engineering

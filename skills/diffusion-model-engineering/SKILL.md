@@ -1,6 +1,6 @@
 ---
 name: diffusion-model-engineering
-description: "Engineers diffusion models: noise schedules, samplers, guidance (CFG), latent spaces and VAEs, conditioning, training and fine-tuning (LoRA, DreamBooth), and inference optimization. Use when training, fine-tuning or optimizing diffusion models, or understanding sampler and scheduler behavior."
+description: "Engineers diffusion models: noise schedules, samplers, guidance (CFG), latent spaces and VAEs, conditioning, training and fine-tuning (LoRA, DreamBooth), and inference optimization. Use when training, fine-tuning or optimizing diffusion models, or understanding sampler and scheduler behavior. Keywords: diffusion, sampler, scheduler, CFG, guidance scale, DreamBooth."
 ---
 
 # Diffusion Model Engineering

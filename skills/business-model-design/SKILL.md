@@ -1,6 +1,6 @@
 ---
 name: business-model-design
-description: "Designs business models: value proposition, customer segments, channels, revenue streams, cost structure, unit economics and the Business Model Canvas. Use when designing or evaluating how a business creates and captures value, or comparing business model options."
+description: "Designs business models: value proposition, customer segments, channels, revenue streams, cost structure, unit economics and the Business Model Canvas. Use when designing or evaluating how a business creates and captures value, or comparing business model options. Keywords: business model, how to make money, canvas, unit economics, marketplace."
 ---
 
 # Business Model Design

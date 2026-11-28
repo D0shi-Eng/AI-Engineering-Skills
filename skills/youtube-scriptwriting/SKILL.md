@@ -1,6 +1,6 @@
 ---
 name: youtube-scriptwriting
-description: "Writes YouTube video scripts: hooks, structure, retention techniques, pacing, B-roll notes, calls to action and voiceover-ready text in Arabic or English. Use when scripting YouTube videos, explainers or tutorials, or improving viewer retention through better scripts."
+description: "Writes YouTube video scripts: hooks, structure, retention techniques, pacing, B-roll notes, calls to action and voiceover-ready text in Arabic or English. Use when scripting YouTube videos, explainers or tutorials, or improving viewer retention through better scripts. Keywords: video script, YouTube script, hook, voiceover script."
 ---
 
 # YouTube Scriptwriting

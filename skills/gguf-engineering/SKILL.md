@@ -1,6 +1,6 @@
 ---
 name: gguf-engineering
-description: "Creates and inspects GGUF model files: conversion from Hugging Face with convert_hf_to_gguf, quantization types and imatrix, metadata (chat template, rope, tokenizer), splitting and validation. Use when converting models to GGUF, choosing a GGUF quant type, fixing GGUF metadata or template issues, or verifying GGUF files."
+description: "Creates and inspects GGUF model files: conversion from Hugging Face with convert_hf_to_gguf, quantization types and imatrix, metadata (chat template, rope, tokenizer), splitting and validation. Use when converting models to GGUF, choosing a GGUF quant type, fixing GGUF metadata or template issues, or verifying GGUF files. Keywords: GGUF, convert to GGUF, Q4_K_M, imatrix, quant types, gguf metadata."
 ---
 
 # GGUF Engineering

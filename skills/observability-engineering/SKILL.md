@@ -1,6 +1,6 @@
 ---
 name: observability-engineering
-description: "Builds observability: structured logs, metrics, distributed traces with OpenTelemetry, dashboards, SLOs, alerting and debugging with telemetry. Use when instrumenting services, setting up monitoring and alerts, defining SLOs, or diagnosing issues with logs and traces."
+description: "Builds observability: structured logs, metrics, distributed traces with OpenTelemetry, dashboards, SLOs, alerting and debugging with telemetry. Use when instrumenting services, setting up monitoring and alerts, defining SLOs, or diagnosing issues with logs and traces. Keywords: monitoring, logging, tracing, OpenTelemetry, metrics, alerts, Grafana."
 ---
 
 # Observability Engineering

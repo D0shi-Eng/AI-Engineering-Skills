@@ -1,6 +1,6 @@
 ---
 name: hardware-diagnostics
-description: "Diagnoses hardware problems safely: system information, SMART disk health, memory tests, GPU/CPU stability symptoms, event logs, sensors and component isolation. Use when a computer crashes, freezes, reboots, has disk errors or performance drops that may be hardware-related."
+description: "Diagnoses hardware problems safely: system information, SMART disk health, memory tests, GPU/CPU stability symptoms, event logs, sensors and component isolation. Use when a computer crashes, freezes, reboots, has disk errors or performance drops that may be hardware-related. Keywords: hardware problem, PC reboots, freezes, SMART, RAM test, diagnose computer."
 ---
 
 # Hardware Diagnostics

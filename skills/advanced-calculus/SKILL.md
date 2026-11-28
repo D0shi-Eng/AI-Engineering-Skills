@@ -1,6 +1,6 @@
 ---
 name: advanced-calculus
-description: "Solves and explains advanced calculus: multivariable calculus, vector calculus, series, limits, integrals, differential equations and rigorous proofs. Use when solving calculus problems, deriving results, checking proofs, or explaining concepts in analysis and vector calculus."
+description: "Solves and explains advanced calculus: multivariable calculus, vector calculus, series, limits, integrals, differential equations and rigorous proofs. Use when solving calculus problems, deriving results, checking proofs, or explaining concepts in analysis and vector calculus. Keywords: integral, derivative, limits, series, multivariable, vector calculus."
 ---
 
 # Advanced Calculus

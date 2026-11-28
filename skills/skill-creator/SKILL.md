@@ -1,6 +1,6 @@
 ---
 name: skill-creator
-description: "Creates high-quality Claude Agent Skills: SKILL.md with precise frontmatter (name, description with what and when), concise procedural instructions, progressive disclosure via reference files and scripts, and testing. Use when creating a new skill, converting a workflow into a skill, or improving an existing skill's structure and description."
+description: "Creates high-quality Claude Agent Skills: SKILL.md with precise frontmatter (name, description with what and when), concise procedural instructions, progressive disclosure via reference files and scripts, and testing. Use when creating a new skill, converting a workflow into a skill, or improving an existing skill's structure and description. Keywords: create skill, new skill, SKILL.md, write a skill, package workflow as skill."
 ---
 
 # Skill Creator

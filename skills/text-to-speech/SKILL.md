@@ -1,6 +1,6 @@
 ---
 name: text-to-speech
-description: "Produces speech with TTS: voice selection, SSML or prompts for prosody, pronunciation including Arabic, voice cloning with consent, long-form narration and audio post-processing. Use when generating narration or voiceovers, building TTS features, or fixing pronunciation and naturalness."
+description: "Produces speech with TTS: voice selection, SSML or prompts for prosody, pronunciation including Arabic, voice cloning with consent, long-form narration and audio post-processing. Use when generating narration or voiceovers, building TTS features, or fixing pronunciation and naturalness. Keywords: TTS, voiceover, narration, speech synthesis, voice."
 ---
 
 # Text-To-Speech

@@ -1,6 +1,6 @@
 ---
 name: webview2-engineering
-description: "Integrates Microsoft Edge WebView2 into Windows apps (Win32, WPF, WinForms, WinUI): runtime distribution, environment and user data folders, host objects, web messages, navigation control and security. Use when embedding web content in Windows apps, communicating between native code and WebView2, or troubleshooting WebView2 runtime issues."
+description: "Integrates Microsoft Edge WebView2 into Windows apps (Win32, WPF, WinForms, WinUI): runtime distribution, environment and user data folders, host objects, web messages, navigation control and security. Use when embedding web content in Windows apps, communicating between native code and WebView2, or troubleshooting WebView2 runtime issues. Keywords: WebView2, embed browser, Edge WebView, web content in Windows app."
 ---
 
 # WebView2 Engineering

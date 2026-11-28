@@ -1,6 +1,6 @@
 ---
 name: agent-harness-engineering
-description: "Builds agent harnesses: the runtime around a model including the loop, tool registry, permissions, context management, hooks, logging, sandboxing and evaluation integration. Use when building a custom agent runtime or coding agent, adding hooks and tools to a harness, or improving reliability of an existing harness."
+description: "Builds agent harnesses: the runtime around a model including the loop, tool registry, permissions, context management, hooks, logging, sandboxing and evaluation integration. Use when building a custom agent runtime or coding agent, adding hooks and tools to a harness, or improving reliability of an existing harness. Keywords: agent runtime, harness, coding agent, tool registry, hooks, agent framework."
 ---
 
 # Agent Harness Engineering

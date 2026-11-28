@@ -1,6 +1,6 @@
 ---
 name: windows-desktop-engineering
-description: "Builds Windows desktop applications: WinUI 3, WPF, WinForms, Win32, Windows App SDK, MSIX packaging, high-DPI, accessibility, file associations, tray and notifications. Use when building or fixing native Windows desktop apps, choosing a Windows UI framework, or packaging and distributing a Windows application."
+description: "Builds Windows desktop applications: WinUI 3, WPF, WinForms, Win32, Windows App SDK, MSIX packaging, high-DPI, accessibility, file associations, tray and notifications. Use when building or fixing native Windows desktop apps, choosing a Windows UI framework, or packaging and distributing a Windows application. Keywords: Windows app, WPF, WinUI, WinForms, desktop app, tray app, MSIX."
 ---
 
 # Windows Desktop Engineering

@@ -1,6 +1,6 @@
 ---
 name: transformer-engineering
-description: "Implements and modifies transformer models in code: attention blocks, feed-forward layers, normalization, embeddings, masking, caching, and numerical stability. Use when building a transformer from scratch, modifying an existing model implementation, debugging shape or NaN issues, or porting a model between frameworks."
+description: "Implements and modifies transformer models in code: attention blocks, feed-forward layers, normalization, embeddings, masking, caching, and numerical stability. Use when building a transformer from scratch, modifying an existing model implementation, debugging shape or NaN issues, or porting a model between frameworks. Keywords: transformer, implement from scratch, attention block, masking, NaN loss, KV caching, nanoGPT, PyTorch model code."
 ---
 
 # Transformer Engineering

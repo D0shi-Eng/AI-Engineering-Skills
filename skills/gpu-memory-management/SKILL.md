@@ -1,6 +1,6 @@
 ---
 name: gpu-memory-management
-description: "Manages GPU memory in applications: allocation strategies, caching allocators, fragmentation, pinned memory, unified memory, memory pools, leak detection and multi-process sharing. Use when GPU memory usage grows, fragmentation causes OOM, or optimizing memory transfer and allocation behavior."
+description: "Manages GPU memory in applications: allocation strategies, caching allocators, fragmentation, pinned memory, unified memory, memory pools, leak detection and multi-process sharing. Use when GPU memory usage grows, fragmentation causes OOM, or optimizing memory transfer and allocation behavior. Keywords: GPU memory, fragmentation, pinned memory, memory pool, VRAM leak."
 ---
 
 # GPU Memory Management

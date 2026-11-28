@@ -1,6 +1,6 @@
 ---
 name: agent-state-management
-description: "Manages agent state: explicit state machines, checkpoints, persistence, resumability, concurrency control and state consistency across tools and sessions. Use when agents must pause and resume, survive crashes, coordinate shared state, or when state bugs cause agents to repeat or skip work."
+description: "Manages agent state: explicit state machines, checkpoints, persistence, resumability, concurrency control and state consistency across tools and sessions. Use when agents must pause and resume, survive crashes, coordinate shared state, or when state bugs cause agents to repeat or skip work. Keywords: resume, crash recovery, checkpoint, state machine, persistence, idempotent steps."
 ---
 
 # Agent State Management

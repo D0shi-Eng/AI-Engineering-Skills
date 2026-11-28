@@ -1,6 +1,6 @@
 ---
 name: nvidia-hardware-optimization
-description: "Optimizes workloads on NVIDIA GPUs including GeForce RTX (e.g., RTX 50-series): driver and CUDA compatibility, tensor cores and precisions (FP16, BF16, FP8, FP4), power and thermal limits, nvidia-smi monitoring and safe settings. Use when tuning AI or compute workloads on NVIDIA GPUs, checking driver/CUDA compatibility, or monitoring GPU power, clocks and temperature."
+description: "Optimizes workloads on NVIDIA GPUs including GeForce RTX (e.g., RTX 50-series): driver and CUDA compatibility, tensor cores and precisions (FP16, BF16, FP8, FP4), power and thermal limits, nvidia-smi monitoring and safe settings. Use when tuning AI or compute workloads on NVIDIA GPUs, checking driver/CUDA compatibility, or monitoring GPU power, clocks and temperature. Keywords: NVIDIA, RTX, driver, CUDA version, nvidia-smi, GPU settings, Blackwell."
 ---
 
 # NVIDIA Hardware Optimization

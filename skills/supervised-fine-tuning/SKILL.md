@@ -1,6 +1,6 @@
 ---
 name: supervised-fine-tuning
-description: "Runs supervised fine-tuning (SFT/instruction tuning) of LLMs: dataset formatting with chat templates, loss masking, hyperparameters, evaluation and overfitting control using TRL, Axolotl, Unsloth or LLaMA-Factory. Use when fine-tuning a model on instructions, conversations or domain tasks, preparing SFT data, or diagnosing a fine-tune that performs poorly."
+description: "Runs supervised fine-tuning (SFT/instruction tuning) of LLMs: dataset formatting with chat templates, loss masking, hyperparameters, evaluation and overfitting control using TRL, Axolotl, Unsloth or LLaMA-Factory. Use when fine-tuning a model on instructions, conversations or domain tasks, preparing SFT data, or diagnosing a fine-tune that performs poorly. Keywords: fine-tune, fine-tuning, SFT, instruction tuning, train on my data, chat template, conversations dataset."
 ---
 
 # Supervised Fine-Tuning

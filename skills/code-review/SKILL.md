@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: "Reviews code changes for correctness, security, performance, maintainability, tests and adherence to project conventions, producing prioritized, actionable findings. Use when reviewing a pull request, diff or file, before merging, or when the user asks for feedback on code."
+description: "Reviews code changes for correctness, security, performance, maintainability, tests and adherence to project conventions, producing prioritized, actionable findings. Use when reviewing a pull request, diff or file, before merging, or when the user asks for feedback on code. Keywords: review, PR, pull request, diff, feedback on code, look over, before merge."
 ---
 
 # Code Review

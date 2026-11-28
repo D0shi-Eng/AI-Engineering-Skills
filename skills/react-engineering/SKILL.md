@@ -1,6 +1,6 @@
 ---
 name: react-engineering
-description: "Builds React applications: components and hooks, state management, data fetching (TanStack Query), rendering performance, forms, testing with React Testing Library and modern React features. Use when writing or reviewing React code, fixing re-render or state bugs, or structuring a React app."
+description: "Builds React applications: components and hooks, state management, data fetching (TanStack Query), rendering performance, forms, testing with React Testing Library and modern React features. Use when writing or reviewing React code, fixing re-render or state bugs, or structuring a React app. Keywords: React, hooks, components, re-render, state, JSX, useEffect."
 ---
 
 # React Engineering

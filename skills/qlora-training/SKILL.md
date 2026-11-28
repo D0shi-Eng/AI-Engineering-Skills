@@ -1,6 +1,6 @@
 ---
 name: qlora-training
-description: "Fine-tunes large models on limited VRAM with QLoRA: 4-bit NF4 base weights, double quantization, paged optimizers, gradient checkpointing and adapter training via bitsandbytes and PEFT/Unsloth. Use when the model does not fit in VRAM for LoRA in 16-bit, planning fine-tuning on a single consumer GPU, or debugging QLoRA speed or quality issues."
+description: "Fine-tunes large models on limited VRAM with QLoRA: 4-bit NF4 base weights, double quantization, paged optimizers, gradient checkpointing and adapter training via bitsandbytes and PEFT/Unsloth. Use when the model does not fit in VRAM for LoRA in 16-bit, planning fine-tuning on a single consumer GPU, or debugging QLoRA speed or quality issues. Keywords: QLoRA, 4-bit fine-tuning, NF4, bitsandbytes, limited VRAM, consumer GPU training."
 ---
 
 # QLoRA Training

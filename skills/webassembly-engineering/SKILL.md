@@ -1,6 +1,6 @@
 ---
 name: webassembly-engineering
-description: "Builds WebAssembly modules from Rust, C/C++, Go or AssemblyScript: toolchains (wasm-pack, Emscripten, wasi-sdk), JS interop, WASI and the component model, memory and performance. Use when compiling code to Wasm, embedding Wasm in web or server runtimes (wasmtime, wasmer), or optimizing Wasm size and speed."
+description: "Builds WebAssembly modules from Rust, C/C++, Go or AssemblyScript: toolchains (wasm-pack, Emscripten, wasi-sdk), JS interop, WASI and the component model, memory and performance. Use when compiling code to Wasm, embedding Wasm in web or server runtimes (wasmtime, wasmer), or optimizing Wasm size and speed. Keywords: WebAssembly, wasm, WASI, wasm-bindgen, Emscripten, run in browser, wasmtime."
 ---
 
 # WebAssembly Engineering

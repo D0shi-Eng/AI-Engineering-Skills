@@ -1,6 +1,6 @@
 ---
 name: evidence-first-execution
-description: "Works evidence first: inspect the actual state (files, logs, command output) before deciding, act on observed facts, and back every reported result with captured evidence. Use when working on code, systems or data where assumptions are risky, or when the user demands proof for results."
+description: "Works evidence first: inspect the actual state (files, logs, command output) before deciding, act on observed facts, and back every reported result with captured evidence. Use when working on code, systems or data where assumptions are risky, or when the user demands proof for results. Keywords: check first, evidence, look before acting, observe state, back with output."
 ---
 
 # Evidence-First Execution

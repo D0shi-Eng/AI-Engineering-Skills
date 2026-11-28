@@ -1,6 +1,6 @@
 ---
 name: multi-agent-systems
-description: "Designs systems of multiple cooperating LLM agents: roles, communication topology, shared state, coordination protocols, conflict resolution and evaluation versus single-agent baselines. Use when a task may benefit from several specialized agents, designing planner/worker or debate setups, or diagnosing multi-agent systems that are costly or inconsistent."
+description: "Designs systems of multiple cooperating LLM agents: roles, communication topology, shared state, coordination protocols, conflict resolution and evaluation versus single-agent baselines. Use when a task may benefit from several specialized agents, designing planner/worker or debate setups, or diagnosing multi-agent systems that are costly or inconsistent. Keywords: multiple agents, planner and workers, agent team, debate, crew, collaborating agents."
 ---
 
 # Multi-Agent Systems

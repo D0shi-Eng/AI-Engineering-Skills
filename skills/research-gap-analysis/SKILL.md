@@ -1,6 +1,6 @@
 ---
 name: research-gap-analysis
-description: "Identifies research gaps: unexplored questions, conflicting results, methodological weaknesses, under-studied populations or settings, and promising directions grounded in literature. Use when looking for research opportunities, writing a gap statement, or planning future work."
+description: "Identifies research gaps: unexplored questions, conflicting results, methodological weaknesses, under-studied populations or settings, and promising directions grounded in literature. Use when looking for research opportunities, writing a gap statement, or planning future work. Keywords: research gaps, open problems, future work, unexplored."
 ---
 
 # Research Gap Analysis

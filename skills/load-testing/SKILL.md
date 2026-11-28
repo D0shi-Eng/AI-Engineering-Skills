@@ -1,6 +1,6 @@
 ---
 name: load-testing
-description: "Load-tests services at expected and peak traffic with k6, Locust, JMeter or wrk: realistic scenarios, ramp profiles, SLO-based thresholds and bottleneck analysis. Use when validating that a service meets latency/throughput targets, capacity planning, or comparing performance before and after changes."
+description: "Load-tests services at expected and peak traffic with k6, Locust, JMeter or wrk: realistic scenarios, ramp profiles, SLO-based thresholds and bottleneck analysis. Use when validating that a service meets latency/throughput targets, capacity planning, or comparing performance before and after changes. Keywords: load test, k6, JMeter, Locust, requests per second, capacity, p95 latency."
 ---
 
 # Load Testing

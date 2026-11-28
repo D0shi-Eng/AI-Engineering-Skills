@@ -1,6 +1,6 @@
 ---
 name: rollback-engineering
-description: "Designs and executes rollbacks: reversible deployments, database migration rollback, feature flags, backups, blue-green/canary, and tested rollback procedures. Use when planning risky changes, a deployment fails, or ensuring any change can be undone safely."
+description: "Designs and executes rollbacks: reversible deployments, database migration rollback, feature flags, backups, blue-green/canary, and tested rollback procedures. Use when planning risky changes, a deployment fails, or ensuring any change can be undone safely. Keywords: rollback, revert, undo deployment, restore, backout plan."
 ---
 
 # Rollback Engineering

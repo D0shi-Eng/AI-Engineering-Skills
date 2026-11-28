@@ -1,6 +1,6 @@
 ---
 name: javascript-engineering
-description: "Writes modern JavaScript for Node.js and browsers: ES modules, async patterns, error handling, the event loop, npm packaging, bundling and performance. Use when writing or reviewing plain JavaScript, Node.js scripts or services, debugging async or event-loop issues, or packaging JS libraries."
+description: "Writes modern JavaScript for Node.js and browsers: ES modules, async patterns, error handling, the event loop, npm packaging, bundling and performance. Use when writing or reviewing plain JavaScript, Node.js scripts or services, debugging async or event-loop issues, or packaging JS libraries. Keywords: JavaScript, Node.js, npm script, promises, async/await, ESM, CommonJS, event loop, browser JS."
 ---
 
 # JavaScript Engineering

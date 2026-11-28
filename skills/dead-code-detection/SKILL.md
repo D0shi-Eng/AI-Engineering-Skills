@@ -1,6 +1,6 @@
 ---
 name: dead-code-detection
-description: "Finds and safely removes dead code: unused functions, files, exports, dependencies, feature flags and unreachable branches, using static tools, coverage and runtime data. Use when cleaning up a codebase, reducing bundle size, or verifying whether code is still used before deleting it."
+description: "Finds and safely removes dead code: unused functions, files, exports, dependencies, feature flags and unreachable branches, using static tools, coverage and runtime data. Use when cleaning up a codebase, reducing bundle size, or verifying whether code is still used before deleting it. Keywords: unused code, dead code, remove unused, unused dependencies, cleanup."
 ---
 
 # Dead Code Detection

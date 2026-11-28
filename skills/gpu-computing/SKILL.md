@@ -1,6 +1,6 @@
 ---
 name: gpu-computing
-description: "Uses GPUs for general computation: CUDA, ROCm, OpenCL, Vulkan compute, DirectML, GPU libraries (cuBLAS, cuDNN, CuPy, Numba), and decisions about when GPU acceleration pays off. Use when accelerating computation on GPUs, choosing a GPU compute stack, or diagnosing GPU utilization and compatibility issues."
+description: "Uses GPUs for general computation: CUDA, ROCm, OpenCL, Vulkan compute, DirectML, GPU libraries (cuBLAS, cuDNN, CuPy, Numba), and decisions about when GPU acceleration pays off. Use when accelerating computation on GPUs, choosing a GPU compute stack, or diagnosing GPU utilization and compatibility issues. Keywords: GPU, CuPy, Numba, GPU acceleration, OpenCL, compute on GPU."
 ---
 
 # GPU Computing

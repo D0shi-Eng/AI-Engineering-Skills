@@ -1,6 +1,6 @@
 ---
 name: non-destructive-execution
-description: "Executes safely without destroying data: inspecting targets before delete or overwrite, backups, dry runs, reversible operations, verified paths, and approval for irreversible actions. Use before deleting, overwriting, moving, migrating or resetting files, data, branches, databases or configurations."
+description: "Executes safely without destroying data: inspecting targets before delete or overwrite, backups, dry runs, reversible operations, verified paths, and approval for irreversible actions. Use before deleting, overwriting, moving, migrating or resetting files, data, branches, databases or configurations. Keywords: don't lose data, safe delete, backup first, careful cleanup, irreversible."
 ---
 
 # Non-Destructive Execution

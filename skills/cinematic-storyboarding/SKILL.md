@@ -1,6 +1,6 @@
 ---
 name: cinematic-storyboarding
-description: "Creates cinematic storyboards and shot lists: scene breakdown, shot types, camera angles and movement, composition, lighting notes, timing and AI-assisted frame generation. Use when planning video, film or animation shots, creating storyboards for AI video generation, or visualizing scripts."
+description: "Creates cinematic storyboards and shot lists: scene breakdown, shot types, camera angles and movement, composition, lighting notes, timing and AI-assisted frame generation. Use when planning video, film or animation shots, creating storyboards for AI video generation, or visualizing scripts. Keywords: storyboard, shot list, scenes, camera angles, shots."
 ---
 
 # Cinematic Storyboarding

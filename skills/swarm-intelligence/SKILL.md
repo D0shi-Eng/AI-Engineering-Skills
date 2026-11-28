@@ -1,6 +1,6 @@
 ---
 name: swarm-intelligence
-description: "Applies swarm and collective intelligence: particle swarm and ant colony optimization, decentralized agent swarms, emergent coordination, and large populations of simple LLM agents. Use when solving optimization problems with swarm algorithms, simulating collective behavior, or designing decentralized agent populations."
+description: "Applies swarm and collective intelligence: particle swarm and ant colony optimization, decentralized agent swarms, emergent coordination, and large populations of simple LLM agents. Use when solving optimization problems with swarm algorithms, simulating collective behavior, or designing decentralized agent populations. Keywords: swarm, particle swarm, ant colony, collective behavior, decentralized agents."
 ---
 
 # Swarm Intelligence

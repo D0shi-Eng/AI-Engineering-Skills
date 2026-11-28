@@ -1,6 +1,6 @@
 ---
 name: modular-neural-architecture
-description: "Designs modular neural systems: composable blocks, adapters, routing between modules, mixture of specialists, plug-in components, and module-level training and replacement. Use when building networks from reusable modules, adding capabilities without retraining the whole model, or designing systems where components can be swapped or upgraded."
+description: "Designs modular neural systems: composable blocks, adapters, routing between modules, mixture of specialists, plug-in components, and module-level training and replacement. Use when building networks from reusable modules, adding capabilities without retraining the whole model, or designing systems where components can be swapped or upgraded. Keywords: swappable modules, adapters, frozen backbone, composable network, specialists, add capabilities."
 ---
 
 # Modular Neural Architecture

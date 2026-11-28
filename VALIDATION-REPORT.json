@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "date": "2026-11-29",
-  "libraryVersion": "2.0.0",
+  "libraryVersion": "2.1.0",
   "scope": "Library structure, YAML frontmatter, content shape, integrity and bounded installer behavior. Not Claude behavioral evaluation.",
-  "result": "PASS_STRUCTURAL; BEHAVIORAL_NOT_RUN",
+  "result": "PASS_STRUCTURAL; TRIGGER_EVAL_PASS; TASK_QUALITY_NOT_RUN",
   "structuralChecks": {
     "expectedSkills": 300,
     "actualSkills": 300,
@@ -40,7 +40,13 @@
     ]
   },
   "behavioralEvaluation": {
-    "status": "NOT_RUN",
-    "reason": "Trigger accuracy and task uplift inside Claude were not measured in this release."
+    "triggerAccuracy": {
+      "heldoutClaudeHaikuTop1": "60/60",
+      "negativesRejected": "9/10 before fix, 10/10 after (fix seen, not held-out)",
+      "lexicalDevTop1": 0.8967,
+      "lexicalHeldoutTop1": 0.55,
+      "details": "tools/eval/README.md"
+    },
+    "taskQuality": "NOT_RUN"
   }
 }

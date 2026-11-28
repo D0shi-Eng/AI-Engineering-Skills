@@ -1,6 +1,6 @@
 ---
 name: gap-analysis
-description: "Compares current state with a target (requirements, spec, standard, roadmap) to find missing, partial and incorrect items, with evidence and prioritized remediation. Use when checking what is missing to meet requirements, comparing implementation against a spec, or preparing a compliance or readiness gap list."
+description: "Compares current state with a target (requirements, spec, standard, roadmap) to find missing, partial and incorrect items, with evidence and prioritized remediation. Use when checking what is missing to meet requirements, comparing implementation against a spec, or preparing a compliance or readiness gap list. Keywords: gaps, missing, compare against spec, compliance, what's left, requirements coverage."
 ---
 
 # Gap Analysis
