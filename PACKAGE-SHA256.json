@@ -3,6 +3,16 @@
   "selfExcluded": true,
   "files": [
     {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 25,
+      "sha256": "65c449a9610b8dd8255e76529e5ec9bd335bad7b743b30650a626c55b7b280d1"
+    },
+    {
       "path": "assets/architecture.svg",
       "bytes": 11956,
       "sha256": "94945320ec373effd394c67f619b536d561d3bbff0c9b38860bdf0659e186d59"
