@@ -135,6 +135,74 @@ $m = Get-Content .\SKILLS-MANIFEST.json -Raw -Encoding UTF8 | ConvertFrom-Json
 Compress-Archive -Path .\skills\rag-engineering -DestinationPath .\rag-engineering.zip
 ```
 
+## 📘 دليل المستخدم: كيف تحمّل المهارات وتستخدمها
+
+### 1) اختر المكان المناسب
+
+| أين تعمل؟ | أين تضع المهارة؟ | من يراها؟ |
+|---|---|---|
+| Claude Code لكل مشاريعك | `~/.claude/skills/<skill-name>/SKILL.md` (Windows: `%USERPROFILE%\.claude\skills`) | أنت، في كل المشاريع |
+| Claude Code لمشروع واحد | `<project>/.claude/skills/<skill-name>/SKILL.md` | كل من يعمل على المستودع |
+| تطبيق Claude (الويب وسطح المكتب) | ارفع ZIP لمجلد المهارة من **Settings → Capabilities → Skills** | حسابك |
+
+> المهم أن يكون **مجلد المهارة نفسه** داخل `skills/`، وليس مجلد المكتبة كاملاً.
+
+### 2) التحميل خطوة بخطوة
+
+**بدون أي سكربت (كل الأنظمة):**
+
+1. نزّل المستودع: زر **Code → Download ZIP** أو `git clone`.
+2. افتح مجلد `skills/` واختر المهارات التي تحتاجها.
+3. انسخ مجلد كل مهارة كما هو إلى `~/.claude/skills/`.
+4. افتح جلسة Claude Code جديدة. تُكتشف المهارات عند بدء الجلسة.
+
+**على Windows بالمثبّت الآمن:** استخدم `Install-Skills.ps1` كما في قسم التثبيت أعلاه. يتحقق من البصمات، ولا يستبدل شيئاً موجوداً.
+
+**على تطبيق Claude:** فعّل Code execution/Skills من الإعدادات إن طُلب منك ذلك، ثم ارفع ZIP لكل مهارة على حدة.
+
+### 3) كيف تتعامل معها
+
+- **تلقائياً:** اكتب طلبك عادياً، مثل *"عندي اختبار يفشل بشكل متقطع"*. يقرأ Claude أوصاف المهارات ويفعّل المناسبة منها (`systematic-debugging` هنا) دون أن تذكرها.
+- **صراحةً في Claude Code:** اكتب اسم المهارة كأمر:
+  ```text
+  /rag-engineering حلّل لماذا يجيب نظام البحث عندي بإجابات غير موجودة في المستندات
+  ```
+- **بالاسم في أي واجهة:** *"استخدم مهارة threat-modeling وراجع تصميم تسجيل الدخول"*.
+- **دمج المهارات:** تعمل المهارات معاً، مثل `anti-hallucination` + `literature-review` لمراجعة أبحاث بمراجع موثقة.
+
+### 4) أمثلة جاهزة
+
+| تريد أن… | اكتب لـ Claude | المهارة التي تتفعّل |
+|---|---|---|
+| تصلح خطأ | "هذا الاختبار يفشل، اعرف السبب قبل أي تعديل" | `systematic-debugging` |
+| تراجع كوداً | "راجع هذا الـ PR وركّز على الأخطاء المنطقية" | `code-review` |
+| تشغّل نموذجاً محلياً | "llama-server بطيء على كرت 16GB، حسّن الإعدادات" | `llama-cpp-engineering` |
+| تبني خادم MCP | "اعمل MCP server يعرض API المهام عندي" | `mcp-server-engineering` |
+| تكتب بالعربية | "اكتب خطاب عرض رسمي لعميل حكومي" | `arabic-professional-writing` |
+| تسعّر منتجاً | "كيف أسعّر اشتراك SaaS للسوق السعودي؟" | `pricing-strategy` |
+
+### 5) كيف تتأكد أن المهارة اشتغلت؟
+
+- في Claude Code تظهر في قائمة `/` بعد بدء جلسة جديدة، ويُذكر اسمها عند تفعيلها.
+- اسأل: *"ما المهارات المتاحة لديك؟"*.
+- علامة عملية: الرد يتبع بنية المهارة، فيه خطوات وفحوصات بحالة PASS/FAIL/NOT_RUN، ويوضح ما لم يُتحقق منه.
+
+### 6) نصائح لأفضل نتيجة
+
+- **ثبّت ما تحتاجه فقط.** كل وصف يأخذ مساحة دائمة من السياق، و20–60 مهارة لمجالك أفضل من 300 لا تستخدمها.
+- **ابدأ بحزمة الأساس:** `anti-hallucination`, `evidence-first-execution`, `scope-control`, `non-destructive-execution`, `systematic-debugging`.
+- **أعطِ سياقاً:** الإصدارات، والقيود، وما لا يجب لمسه. المهارة تحدد الطريقة، وأنت تحدد الهدف.
+- **للتحديث:** احذف مجلد المهارة القديم ثم انسخ الجديد. المثبّت لا يستبدل عمداً.
+- **للإزالة:** احذف مجلد المهارة من `skills/`.
+
+### ❓ أسئلة شائعة
+
+**هل تعمل مع نماذج أخرى غير Claude؟** صيغة `SKILL.md` معيار مفتوح تدعمه أدوات أخرى، لكن المكتبة مصممة لـ Claude ومختبرة بنيوياً فقط.
+
+**هل تعطي Claude صلاحيات جديدة؟** لا. المهارة تعليمات فقط، والصلاحيات تبقى كما تضبطها أنت.
+
+**المهارة لا تتفعّل تلقائياً؟** اذكر اسمها صراحةً أو استخدم `/name`، وتأكد أن المجلد في المسار الصحيح وأنك بدأت جلسة جديدة.
+
 ## 🛠️ التطوير والصيانة
 
 المحتوى مكتوب في ملفات مصدر قابلة للمراجعة، والملفات تُبنى منها آلياً:
@@ -185,6 +253,13 @@ cp -r AI-Engineering-Skills/skills/systematic-debugging ~/.claude/skills/
 ```
 
 On Windows, use `Install-Skills.ps1` (validated, non-overwriting, `-WhatIf` supported).
+
+**Using the skills**
+
+- *Where:* `~/.claude/skills/<name>/` (all projects), `<project>/.claude/skills/<name>/` (one repo), or upload a per-skill ZIP in the Claude app under **Settings → Capabilities → Skills**.
+- *Automatic:* describe your task normally; Claude matches it against the skill descriptions.
+- *Explicit:* `/systematic-debugging …` in Claude Code, or "use the threat-modeling skill …" anywhere.
+- *Tip:* install only the 20–60 skills you use. Descriptions are always in context; bodies load on demand.
 
 **Status:** structural validation passes for all 300 skills. Behavioral evaluation inside Claude (trigger accuracy, task uplift) has not been run yet; contributions with eval results are welcome.
 
