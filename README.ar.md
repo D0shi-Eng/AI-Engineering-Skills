@@ -12,6 +12,7 @@
 ![Skills](https://img.shields.io/badge/skills-304-f59e0b?style=for-the-badge)
 ![Domains](https://img.shields.io/badge/domains-15-38bdf8?style=for-the-badge)
 ![Format](https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-a78bfa?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MIT-94a3b8?style=for-the-badge)
 ![Validation](https://img.shields.io/badge/structural%20validation-PASS%20304%2F304-4ade80?style=for-the-badge)
 ![Trigger eval](https://img.shields.io/badge/trigger%20accuracy%20(held--out)-60%2F60-22d3ee?style=for-the-badge)
 ![Quality eval](https://img.shields.io/badge/task%20quality-86%25%20%E2%86%92%2099%25-fb7185?style=for-the-badge)
@@ -286,6 +287,10 @@ python tools/eval/run_quality_eval.py --gen-model haiku        # مقارنة ا
 ```
 
 المولّد يرفض: مهارة ناقصة من الفهرس أو زائدة عليه، ووصفاً أطول من 1024 حرفاً أو بلا شرط تفعيل، وأقل من 5 خطوات.
+
+## 📄 الترخيص
+
+[MIT](LICENSE). لك أن تستعمل المهارات وتعدّلها وتشاركها، حتى تجاريًا، بشرط الإبقاء على إشعار حقوق النشر.
 
 <div align="center"><sub>بُنيت لمهندسين يريدون من Claude أن يعمل بالدليل، والانضباط في النطاق، والعمق في المجال.</sub></div>
 
