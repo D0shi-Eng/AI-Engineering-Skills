@@ -7,12 +7,16 @@
     C: فحص | فحص
     P: خطأ شائع | خطأ شائع
     O: المخرَج
+
+المهارات المعلَّمة authored في SKILLS-MANIFEST.json تُكتب يدويًا في skills/<name>/SKILL.md ولا تُولَّد.
+ويبني أيضًا .claude-plugin/marketplace.json وPACKAGE-SHA256.json.
 """
 from __future__ import annotations
 
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -20,6 +24,24 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "tools" / "skill-src"
 SKILLS = ROOT / "skills"
 MANIFEST = ROOT / "SKILLS-MANIFEST.json"
+MARKETPLACE = ROOT / ".claude-plugin" / "marketplace.json"
+FINGERPRINTS = ROOT / "PACKAGE-SHA256.json"
+VERSION = "2.2.0"
+
+# الحزمة الأولى المقترحة لأي مستخدم جديد.
+STARTER = ["anti-hallucination", "evidence-first-execution", "scope-control", "non-destructive-execution",
+           "systematic-debugging", "test-driven-development", "code-review", "vacuous-test-detection",
+           "dependency-update-triage", "session-handoff"]
+
+PACK_TITLES = {
+    "software-systems": "Software engineering and systems", "programming-languages": "Programming languages",
+    "ai-models": "AI models", "training-inference": "Training and inference", "agents": "Agents and MCP",
+    "verification": "Verification and testing", "security": "Cybersecurity",
+    "hardware-os": "Hardware and operating systems", "research-science": "Scientific research and mathematics",
+    "ui-desktop": "UI and desktop applications", "media": "Media, video and audio",
+    "project-execution": "Project execution and operations", "business": "Entrepreneurship and strategy",
+    "content": "Content and writing", "ai-quality": "AI work quality",
+}
 
 # مبادئ مشتركة قصيرة لكل فئة، بدل الفقرة المكررة الطويلة في النسخة السابقة.
 CATEGORY_RULES = {
@@ -176,24 +198,73 @@ def render(name: str, category: str, s: dict) -> str:
     return "\n".join(out)
 
 
+def authored_description(name: str, text: str) -> str:
+    """وصف مهارة مكتوبة يدويًا: يُقرأ من الملف نفسه لأنه هو المصدر."""
+    match = re.match(r'---\nname: ([a-z0-9-]+)\ndescription: ("[^\n]*")\n---\n', text)
+    if not match or match.group(1) != name:
+        sys.exit(f"{name}: invalid frontmatter")
+    desc = json.loads(match.group(2))
+    if not (80 <= len(desc) <= 1024) or not TRIGGER.search(desc):
+        sys.exit(f"{name}: description must be 80-1024 chars and state when to use it")
+    return desc
+
+
+def pack(name: str, description: str, skills: list[str]) -> dict:
+    """حزمة تثبيت واحدة في سوق Claude Code، تشير إلى مجلدات المهارات نفسها بلا نسخ."""
+    return {"name": name, "description": description, "source": "./", "strict": False,
+            "skills": [f"./skills/{skill}" for skill in skills]}
+
+
+def write_marketplace(manifest: dict) -> None:
+    by_category: dict[str, list[str]] = {}
+    for m in manifest["skills"]:
+        by_category.setdefault(m["category"], []).append(m["name"])
+    plugins = [pack("starter", f"Start here: {len(STARTER)} everyday skills for debugging, testing, review and honest results.", STARTER)]
+    plugins += [pack(c["id"], f"{PACK_TITLES[c['id']]} ({len(by_category[c['id']])} skills).", by_category[c["id"]])
+                for c in manifest["categories"]]
+    data = {"name": "ai-engineering-skills", "owner": {"name": "D0shi-Eng"},
+            "metadata": {"description": "Agent Skills for Claude, in installable packs."}, "plugins": plugins}
+    MARKETPLACE.parent.mkdir(exist_ok=True)
+    MARKETPLACE.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def write_fingerprints() -> None:
+    """بصمات كل الملفات المتعقَّبة في git ما عدا ملف البصمات نفسه. أضف الملفات الجديدة إلى git قبل التشغيل."""
+    listed = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, check=True).stdout.decode().split("\0")
+    files = []
+    for rel in sorted(f for f in listed if f and f != FINGERPRINTS.name and (ROOT / f).is_file()):
+        data = (ROOT / rel).read_bytes()
+        files.append({"path": rel, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()})
+    out = {"algorithm": "SHA256", "scope": "git-tracked files", "selfExcluded": True, "files": files}
+    FINGERPRINTS.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def main() -> None:
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     sources = parse_sources()
-    names = {m["name"] for m in manifest["skills"]}
+    names = {m["name"] for m in manifest["skills"] if not m.get("authored")}
     missing, extra = names - sources.keys(), sources.keys() - names
     if missing or extra:
         sys.exit(f"missing={sorted(missing)} extra={sorted(extra)}")
     for m in manifest["skills"]:
-        text = render(m["name"], m["category"], sources[m["name"]])
         path = SKILLS / m["name"] / "SKILL.md"
+        if m.get("authored"):
+            text = path.read_text(encoding="utf-8")
+            description = authored_description(m["name"], text)
+        else:
+            text = render(m["name"], m["category"], sources[m["name"]])
+            description = sources[m["name"]]["D"]
         data = text.encode("utf-8")
         path.write_bytes(data)
         body = text.split("\n---\n", 1)[1]
-        m.update(description=sources[m["name"]]["D"], bytes=len(data),
+        m.update(description=description, bytes=len(data),
                  bodyWords=len(re.findall(r"\S+", body)), sha256=hashlib.sha256(data).hexdigest())
-    manifest["version"] = "2.0.0"
+    manifest["version"] = VERSION
+    manifest["expectedCount"] = len(manifest["skills"])
     manifest.pop("source", None)
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_marketplace(manifest)
+    write_fingerprints()
     print(f"built {len(manifest['skills'])} skills")
 
 

@@ -1,0 +1,25 @@
+# expected_skill<TAB>user prompt. New v2.2 skills, then neighbours they must not steal.
+dependency-update-triage	Renovate opened nine PRs this week and all of them are red. How do I clear them?
+dependency-update-triage	The same security audit job fails on every Dependabot PR, even the one that only bumps an action.
+dependency-update-triage	عندي طلبات Dependabot متراكمة وكلها فاشلة، كيف أدمجها؟
+vacuous-test-detection	All our tests are green but obvious bugs keep shipping. Do these tests actually check anything?
+vacuous-test-detection	I deleted the function body and the test still passes. Why?
+vacuous-test-detection	راجع الاختبارات اللي كتبها الذكاء الاصطناعي وتأكد إنها تفحص شيء فعلًا
+session-handoff	My context is almost full. Write me a prompt so a new chat can continue this work.
+session-handoff	Leave notes for the agent that takes over this branch tomorrow.
+session-handoff	اكتب لي ملخص أبدأ به جلسة جديدة ونكمل من نفس النقطة
+rtl-localization	We added Arabic and now file paths and version numbers show up scrambled in the UI.
+rtl-localization	Make our React app work in Hebrew, right to left.
+rtl-localization	الواجهة العربية فيها الأزرار والأسهم معكوسة، صلحها
+dependency-management	Two libraries need conflicting versions of protobuf; how do I resolve it?
+dependency-security-audit	Check our lockfile for packages with known CVEs and tell me which are exploitable.
+unit-testing	Write unit tests for this price calculator class.
+regression-testing	Build a suite that makes sure fixed bugs never come back.
+mock-detection	Find places where the app shows hard-coded fake data instead of the real backend.
+context-compression	Shrink this long tool output so it fits the context without losing key facts.
+task-progress-tracking	Keep a running status of which of the 12 tasks are done and which are blocked.
+technical-translation	Translate this API manual from English to Arabic, keeping terminology consistent.
+accessibility-engineering	Make our forms usable with a screen reader and keyboard only.
+ci-cd-engineering	Set up a GitHub Actions pipeline that builds, tests and deploys our service.
+none	What is the capital of Oman?
+none	Tell me a joke about cats.
