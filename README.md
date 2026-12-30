@@ -12,6 +12,7 @@
 ![Skills](https://img.shields.io/badge/skills-304-f59e0b?style=for-the-badge)
 ![Domains](https://img.shields.io/badge/domains-15-38bdf8?style=for-the-badge)
 ![Format](https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-a78bfa?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MIT-94a3b8?style=for-the-badge)
 ![Validation](https://img.shields.io/badge/structural%20validation-PASS%20304%2F304-4ade80?style=for-the-badge)
 ![Trigger eval](https://img.shields.io/badge/trigger%20accuracy%20(held--out)-60%2F60-22d3ee?style=for-the-badge)
 ![Quality eval](https://img.shields.io/badge/task%20quality-86%25%20%E2%86%92%2099%25-fb7185?style=for-the-badge)
@@ -268,5 +269,9 @@ python tools/eval/run_quality_eval.py --gen-model haiku        # with/without sk
 ```
 
 The generator rejects: a skill missing from or extra to the manifest, a description over 1024 characters or without a trigger clause, and fewer than 5 steps.
+
+## 📄 License
+
+[MIT](LICENSE). Use, change and share the skills, also commercially, as long as you keep the copyright notice.
 
 <div align="center"><sub>Built for engineers who want Claude to work with evidence, scope discipline and domain depth.</sub></div>

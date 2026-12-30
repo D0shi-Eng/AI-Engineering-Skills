@@ -5,8 +5,8 @@
   "files": [
     {
       "path": ".claude-plugin/marketplace.json",
-      "bytes": 15798,
-      "sha256": "bfd002f2f45a711e627921919ba014db7750b107516b250b2a88edb3eec698da"
+      "bytes": 16182,
+      "sha256": "c059181a06961d342dc4337ada9cfd673f292a19313118d8f9456fbd992b2075"
     },
     {
       "path": ".gitattributes",
@@ -49,14 +49,19 @@
       "sha256": "1f42f42ec2e857d89529d834b82f8dae022f3cb9914401833482fd20dca69edc"
     },
     {
+      "path": "LICENSE",
+      "bytes": 1075,
+      "sha256": "fa8d156d6ac3a3bceb32cf64f56a9065f9f2be4be331b0708c7a71c95c312786"
+    },
+    {
       "path": "README.ar.md",
-      "bytes": 20689,
-      "sha256": "6cd8d545d54db55285a75ba98e06605d712cca12098c6dd6c2ca15d2f360552f"
+      "bytes": 20973,
+      "sha256": "6ff6d4ba226027932bf4514f2dc402a6c5efdaeb34d270142d9290776cb25783"
     },
     {
       "path": "README.md",
-      "bytes": 16163,
-      "sha256": "8a3b02bcd1bbd2a8271668f6e943a4f7995ba9a77506699ee015c5e09f3bdc87"
+      "bytes": 16372,
+      "sha256": "6ef01467ea4ebb2da6bd5386181803d186d6f58222a2f723a7ace589bc8b73ae"
     },
     {
       "path": "SKILLS-MANIFEST.json",
@@ -1600,8 +1605,8 @@
     },
     {
       "path": "tools/build_skills.py",
-      "bytes": 15127,
-      "sha256": "036bef27e15eb925c5ac504a6ffe49d4b40433854950175cd3fe3ff7e09ebb23"
+      "bytes": 15145,
+      "sha256": "c53eba06a820674a3c9036735d58d32a3b51159a563da478b74b326c5c1dfb39"
     },
     {
       "path": "tools/eval/README.ar.md",
