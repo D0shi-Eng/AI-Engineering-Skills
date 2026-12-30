@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "library": "AI Engineering & Research Skills Library",
-  "version": "2.1.0",
-  "expectedCount": 300,
+  "version": "2.2.0",
+  "expectedCount": 304,
   "formatReferences": [
     {
       "url": "https://agentskills.io/specification",
@@ -3691,6 +3691,58 @@
       "bodyWords": 230,
       "sha256": "61b9fa9a82e5a93c098f6658deae62cd0512418660bea78699d29e98b7e2ab09",
       "behavioralStatus": "NOT_RUN"
+    },
+    {
+      "number": 301,
+      "name": "dependency-update-triage",
+      "category": "project-execution",
+      "titleArabic": "فرز طلبات تحديث المكتبات ودمجها دفعة واحدة",
+      "description": "Triages a queue of dependency update pull requests: separates failures the updates cause from failures already on the base branch, then lands them as one verified batch. Use when Dependabot or Renovate PRs are piling up, several update PRs are red at once, the same audit or security job fails on every Dependabot PR, or a lockfile, licence or notices check blocks a merge. Keywords: Dependabot, Renovate, bump, dependency PR, npm audit, cargo audit, lockfile conflict, GHSA, superseded PR.",
+      "path": "skills/dependency-update-triage/SKILL.md",
+      "bytes": 4468,
+      "bodyWords": 685,
+      "sha256": "4880eb4cbaa13cab1d0e4e46df6c5a4ae205220c8c6aee4beef8f97c582a762e",
+      "behavioralStatus": "EVALUATED",
+      "authored": true
+    },
+    {
+      "number": 302,
+      "name": "vacuous-test-detection",
+      "category": "verification",
+      "titleArabic": "كشف الاختبارات التي تنجح دون أن تفحص شيئًا",
+      "description": "Finds and fixes tests that pass without checking anything: unawaited assertions, assertions that never run, tests of a mock instead of the code, and suites that collected zero tests. Use when upgrading a test library, reviewing generated or AI-written tests, a test still passes after the code is broken or deleted, a bug shipped despite green tests, or asked whether tests really test something. Keywords: false green, test always passes, unawaited promise, floating promise, mutation testing, no assertions, fast-check, flaky confidence.",
+      "path": "skills/vacuous-test-detection/SKILL.md",
+      "bytes": 3909,
+      "bodyWords": 566,
+      "sha256": "4e42175df75406b16fb43b7d5f6b91b1ebeebf8e78212484ecf9bf2e6a447662",
+      "behavioralStatus": "EVALUATED",
+      "authored": true
+    },
+    {
+      "number": 303,
+      "name": "session-handoff",
+      "category": "ai-quality",
+      "titleArabic": "تسليم العمل إلى جلسة جديدة دون فقد السياق",
+      "description": "Writes a handoff that lets a fresh AI session or another engineer continue work without the old conversation: verified state, unverified work, hard constraints, failed approaches and the first command to run. Use when the context window is nearly full, work moves to a new session, agent or machine, or the user asks for a continuation prompt or handoff notes. Keywords: handoff, continue in new session, next session prompt, context full, resume work, summary for next agent, compaction.",
+      "path": "skills/session-handoff/SKILL.md",
+      "bytes": 3114,
+      "bodyWords": 454,
+      "sha256": "b1e64e60037a3918141dd6459d2846d9c4fd969a8a3e4a5ffe1f5483cab1a3e3",
+      "behavioralStatus": "EVALUATED",
+      "authored": true
+    },
+    {
+      "number": 304,
+      "name": "rtl-localization",
+      "category": "ui-desktop",
+      "titleArabic": "تعريب الواجهات ودعم الاتجاه من اليمين لليسار",
+      "description": "Builds and fixes right-to-left user interfaces for Arabic, Hebrew, Persian or Urdu: layout mirroring, bidirectional text isolation, plural forms, numerals, icons and verification in both directions. Use when adding Arabic or RTL support, or when paths, versions, numbers, punctuation or buttons look reversed or misplaced in a right-to-left interface. Covers application code, not translating documents. Keywords: Arabic UI, RTL, bidi, right to left, dir=rtl, i18n, plural, mirrored layout, واجهة عربية.",
+      "path": "skills/rtl-localization/SKILL.md",
+      "bytes": 3605,
+      "bodyWords": 464,
+      "sha256": "44e91e960357f2590180ac179137f8bf19a856dcb9020ac2ba7e251ffd88836b",
+      "behavioralStatus": "EVALUATED",
+      "authored": true
     }
   ]
 }

@@ -24,7 +24,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate 300 skills
+      - name: Validate skills
         shell: pwsh
         run: ./Validate-Skills.ps1
       - name: Verify package fingerprints

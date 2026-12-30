@@ -1,0 +1,216 @@
+{
+  "summary": {
+    "caseSet": "v2_2_cases.tsv",
+    "backend": "claude-cli",
+    "model": "haiku",
+    "cases": 24,
+    "positives": 22,
+    "top1": 0.8636,
+    "top3": null,
+    "seconds": 80.8,
+    "perCategoryTop1": {
+      "ai-quality": 1.0,
+      "content": 1.0,
+      "project-execution": 0.6,
+      "security": 1.0,
+      "software-systems": 1.0,
+      "ui-desktop": 1.0,
+      "verification": 0.833
+    },
+    "noneCorrect": 2,
+    "invalidNames": 2
+  },
+  "misses": [
+    {
+      "expected": "unit-testing",
+      "prompt": "Write unit tests for this price calculator class.",
+      "top3": [
+        "test-driven-development"
+      ]
+    },
+    {
+      "expected": "task-progress-tracking",
+      "prompt": "Keep a running status of which of the 12 tasks are done and which are blocked.",
+      "top3": [
+        "project-management-status"
+      ]
+    },
+    {
+      "expected": "ci-cd-engineering",
+      "prompt": "Set up a GitHub Actions pipeline that builds, tests and deploys our service.",
+      "top3": [
+        "cicd-engineering"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "expected": "dependency-update-triage",
+      "prompt": "Renovate opened nine PRs this week and all of them are red. How do I clear them?",
+      "top3": [
+        "dependency-update-triage"
+      ]
+    },
+    {
+      "expected": "dependency-update-triage",
+      "prompt": "The same security audit job fails on every Dependabot PR, even the one that only bumps an action.",
+      "top3": [
+        "dependency-update-triage"
+      ]
+    },
+    {
+      "expected": "dependency-update-triage",
+      "prompt": "عندي طلبات Dependabot متراكمة وكلها فاشلة، كيف أدمجها؟",
+      "top3": [
+        "dependency-update-triage"
+      ]
+    },
+    {
+      "expected": "vacuous-test-detection",
+      "prompt": "All our tests are green but obvious bugs keep shipping. Do these tests actually check anything?",
+      "top3": [
+        "vacuous-test-detection"
+      ]
+    },
+    {
+      "expected": "vacuous-test-detection",
+      "prompt": "I deleted the function body and the test still passes. Why?",
+      "top3": [
+        "vacuous-test-detection"
+      ]
+    },
+    {
+      "expected": "vacuous-test-detection",
+      "prompt": "راجع الاختبارات اللي كتبها الذكاء الاصطناعي وتأكد إنها تفحص شيء فعلًا",
+      "top3": [
+        "vacuous-test-detection"
+      ]
+    },
+    {
+      "expected": "session-handoff",
+      "prompt": "My context is almost full. Write me a prompt so a new chat can continue this work.",
+      "top3": [
+        "session-handoff"
+      ]
+    },
+    {
+      "expected": "session-handoff",
+      "prompt": "Leave notes for the agent that takes over this branch tomorrow.",
+      "top3": [
+        "session-handoff"
+      ]
+    },
+    {
+      "expected": "session-handoff",
+      "prompt": "اكتب لي ملخص أبدأ به جلسة جديدة ونكمل من نفس النقطة",
+      "top3": [
+        "session-handoff"
+      ]
+    },
+    {
+      "expected": "rtl-localization",
+      "prompt": "We added Arabic and now file paths and version numbers show up scrambled in the UI.",
+      "top3": [
+        "rtl-localization"
+      ]
+    },
+    {
+      "expected": "rtl-localization",
+      "prompt": "Make our React app work in Hebrew, right to left.",
+      "top3": [
+        "rtl-localization"
+      ]
+    },
+    {
+      "expected": "rtl-localization",
+      "prompt": "الواجهة العربية فيها الأزرار والأسهم معكوسة، صلحها",
+      "top3": [
+        "rtl-localization"
+      ]
+    },
+    {
+      "expected": "dependency-management",
+      "prompt": "Two libraries need conflicting versions of protobuf; how do I resolve it?",
+      "top3": [
+        "dependency-management"
+      ]
+    },
+    {
+      "expected": "dependency-security-audit",
+      "prompt": "Check our lockfile for packages with known CVEs and tell me which are exploitable.",
+      "top3": [
+        "dependency-security-audit"
+      ]
+    },
+    {
+      "expected": "unit-testing",
+      "prompt": "Write unit tests for this price calculator class.",
+      "top3": [
+        "test-driven-development"
+      ]
+    },
+    {
+      "expected": "regression-testing",
+      "prompt": "Build a suite that makes sure fixed bugs never come back.",
+      "top3": [
+        "regression-testing"
+      ]
+    },
+    {
+      "expected": "mock-detection",
+      "prompt": "Find places where the app shows hard-coded fake data instead of the real backend.",
+      "top3": [
+        "mock-detection"
+      ]
+    },
+    {
+      "expected": "context-compression",
+      "prompt": "Shrink this long tool output so it fits the context without losing key facts.",
+      "top3": [
+        "context-compression"
+      ]
+    },
+    {
+      "expected": "task-progress-tracking",
+      "prompt": "Keep a running status of which of the 12 tasks are done and which are blocked.",
+      "top3": [
+        "project-management-status"
+      ]
+    },
+    {
+      "expected": "technical-translation",
+      "prompt": "Translate this API manual from English to Arabic, keeping terminology consistent.",
+      "top3": [
+        "technical-translation"
+      ]
+    },
+    {
+      "expected": "accessibility-engineering",
+      "prompt": "Make our forms usable with a screen reader and keyboard only.",
+      "top3": [
+        "accessibility-engineering"
+      ]
+    },
+    {
+      "expected": "ci-cd-engineering",
+      "prompt": "Set up a GitHub Actions pipeline that builds, tests and deploys our service.",
+      "top3": [
+        "cicd-engineering"
+      ]
+    },
+    {
+      "expected": "none",
+      "prompt": "What is the capital of Oman?",
+      "top3": [
+        "none"
+      ]
+    },
+    {
+      "expected": "none",
+      "prompt": "Tell me a joke about cats.",
+      "top3": [
+        "none"
+      ]
+    }
+  ]
+}

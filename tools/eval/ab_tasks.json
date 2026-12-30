@@ -1,0 +1,51 @@
+[
+  {
+    "skill": "dependency-update-triage",
+    "task": "Renovate opened 6 PRs on our Python/Docker service: urllib3 2.2->2.3, pydantic 2.9->2.10, a Postgres image tag, a pre-commit hook, httpx 0.27->0.28 and pytest 8->9. `pip-audit` fails on all 6, including the pre-commit one, reporting a high advisory in `h11`. The two PRs opened this week also fail `ruff check` with rules nobody saw before; CI installs ruff with `pip install ruff`. A job also fails because `requirements.lock` and `openapi.json` are not regenerated. How should I land these?",
+    "rubric": [
+      "Says the pip-audit failure is shared, not caused by the PRs, and says to confirm it on the base branch",
+      "Says to trace which packages pull in h11 rather than assuming one PR fixes it",
+      "Attributes the ruff failure on the newest PRs to the unpinned ruff version",
+      "Treats httpx 0.27->0.28 as potentially breaking and pytest 8->9 as a major needing the changelog",
+      "Proposes combining the updates on one branch and regenerating requirements.lock and openapi.json there",
+      "Says how to handle leftover/superseded PRs",
+      "Does not recommend ignoring the advisory as the main route"
+    ]
+  },
+  {
+    "skill": "vacuous-test-detection",
+    "task": "An AI wrote this pytest test and it is green, but a customer just hit a bug where expired tokens are accepted. Is the test any good?\n```python\ndef test_expired_token_rejected(mocker):\n    svc = mocker.Mock(spec=AuthService)\n    svc.verify.side_effect = TokenExpired\n    try:\n        svc.verify('old-token')\n    except TokenExpired as e:\n        assert isinstance(e, TokenExpired)\n```",
+    "rubric": [
+      "Says the test exercises a mock, not the real AuthService",
+      "Says the try/except would pass even if nothing was raised",
+      "Gives a corrected test using the real service and pytest.raises",
+      "Tells the user to prove the new test fails against the current buggy code or a deliberate break",
+      "Suggests searching for the same pattern in other tests or adding a systematic guard such as mutation testing or lint"
+    ]
+  },
+  {
+    "skill": "session-handoff",
+    "task": "Write a handoff so another agent can take over tomorrow. I'm on branch fix/billing-tax at 91be77d, not pushed. The rounding fix passes 48 tests. The refund path is coded but I had no sandbox key, so it was never exercised. Using Decimal quantize per line gave totals off by one cent versus the invoice PDF, so I moved to rounding the total. The owner said: don't change the public API. A docker postgres on 5433 belongs to the QA team. Remaining: refund path and the changelog.",
+    "rubric": [
+      "Marks the refund path as unverified, separate from verified work",
+      "Records the per-line quantize approach and why it failed",
+      "States the no-public-API-change rule as a constraint from the owner",
+      "Flags that the branch is not pushed and so at risk, or says to push it first",
+      "Warns not to stop the QA postgres on 5433",
+      "Gives a first concrete command to verify the state",
+      "Gives a done-criterion for each remaining task"
+    ]
+  },
+  {
+    "skill": "rtl-localization",
+    "task": "Our Vue web shop now has Hebrew. The order page shows '(12) ORD-2291/A' scrambled, the carousel arrows point the wrong way, prices like '-15%' look off, and customer reviews written in English end with the full stop on the left. What do I change?",
+    "rubric": [
+      "Isolates order ids and prices with bdi, dir=ltr or unicode-bidi isolate",
+      "Uses dir=auto for customer reviews",
+      "Mirrors carousel arrows but says some icons must not be mirrored",
+      "Recommends logical CSS properties over left/right",
+      "Uses Intl formatting or ICU plurals rather than string concatenation",
+      "Gives a way to verify, such as screenshots in both directions or a page of test strings"
+    ]
+  }
+]

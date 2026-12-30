@@ -77,3 +77,8 @@ python tools/eval/run_quality_eval.py --only debug-flaky                       #
 - The Claude trigger test measures **choosing a skill from its list**, not Claude Code's exact internal discovery mechanism.
 - Haiku was used for generation and Sonnet for judging. Larger models are expected to do as well or better, but that was not measured.
 - 60 held-out cases leave a fairly wide margin of error (the lower bound of a 95% confidence interval at 60/60 is about 94%).
+
+## Version 2.2
+
+- `ab_tasks.json` and `run_ab_eval.py`: the four hand-written skills, with and without, Haiku and Sonnet, three runs each. Results with full answers: `results/ab-eval.json`.
+- `v2_2_cases.tsv`: 12 requests for the new skills, 10 for neighbours they must not steal and 2 that should trigger nothing. Two descriptions were tuned on this set, so treat it as a dev set.
