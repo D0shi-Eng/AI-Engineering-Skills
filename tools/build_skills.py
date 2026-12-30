@@ -211,7 +211,7 @@ def authored_description(name: str, text: str) -> str:
 
 def pack(name: str, description: str, skills: list[str]) -> dict:
     """حزمة تثبيت واحدة في سوق Claude Code، تشير إلى مجلدات المهارات نفسها بلا نسخ."""
-    return {"name": name, "description": description, "source": "./", "strict": False,
+    return {"name": name, "description": description, "source": "./", "strict": False, "license": "MIT",
             "skills": [f"./skills/{skill}" for skill in skills]}
 
 

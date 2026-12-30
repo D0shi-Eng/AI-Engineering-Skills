@@ -12,6 +12,7 @@
       "description": "Start here: 10 everyday skills for debugging, testing, review and honest results.",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/anti-hallucination",
         "./skills/evidence-first-execution",
@@ -30,6 +31,7 @@
       "description": "Software engineering and systems (20 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/software-architecture",
         "./skills/clean-architecture",
@@ -58,6 +60,7 @@
       "description": "Programming languages (20 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/python-engineering",
         "./skills/rust-engineering",
@@ -86,6 +89,7 @@
       "description": "AI models (25 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/ai-system-architecture",
         "./skills/llm-architecture",
@@ -119,6 +123,7 @@
       "description": "Training and inference (25 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/llm-pretraining",
         "./skills/supervised-fine-tuning",
@@ -152,6 +157,7 @@
       "description": "Agents and MCP (25 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/agent-architecture",
         "./skills/multi-agent-systems",
@@ -185,6 +191,7 @@
       "description": "Verification and testing (21 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/systematic-debugging",
         "./skills/root-cause-analysis",
@@ -214,6 +221,7 @@
       "description": "Cybersecurity (15 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/secure-coding",
         "./skills/application-security",
@@ -237,6 +245,7 @@
       "description": "Hardware and operating systems (20 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/windows-internals",
         "./skills/linux-internals",
@@ -265,6 +274,7 @@
       "description": "Scientific research and mathematics (30 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/scientific-research",
         "./skills/literature-review",
@@ -303,6 +313,7 @@
       "description": "UI and desktop applications (16 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/ui-ux-engineering",
         "./skills/frontend-design",
@@ -327,6 +338,7 @@
       "description": "Media, video and audio (20 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/video-generation-engineering",
         "./skills/image-generation-engineering",
@@ -355,6 +367,7 @@
       "description": "Project execution and operations (16 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/project-discovery",
         "./skills/requirements-engineering",
@@ -379,6 +392,7 @@
       "description": "Entrepreneurship and strategy (15 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/startup-strategy",
         "./skills/market-research",
@@ -402,6 +416,7 @@
       "description": "Content and writing (15 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/technical-content-writing",
         "./skills/arabic-professional-writing",
@@ -425,6 +440,7 @@
       "description": "AI work quality (21 skills).",
       "source": "./",
       "strict": false,
+      "license": "MIT",
       "skills": [
         "./skills/anti-hallucination",
         "./skills/evidence-first-execution",
