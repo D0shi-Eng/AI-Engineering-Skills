@@ -7,14 +7,15 @@ $timer = [Diagnostics.Stopwatch]::StartNew()
 $root = (Resolve-Path -LiteralPath $LibraryRoot).ProviderPath
 $manifestPath = Join-Path $root 'SKILLS-MANIFEST.json'
 $manifest = Get-Content -LiteralPath $manifestPath -Raw -Encoding UTF8 | ConvertFrom-Json
-if ($manifest.schemaVersion -ne 1 -or $manifest.expectedCount -ne 300) { throw 'Unsupported manifest or wrong expected count.' }
+if ($manifest.schemaVersion -ne 1 -or $manifest.expectedCount -lt 300) { throw 'Unsupported manifest or wrong expected count.' }
+$expected = [int]$manifest.expectedCount
 $skills = @($manifest.skills)
-if ($skills.Count -ne 300) { throw 'Manifest must contain exactly 300 skills.' }
+if ($skills.Count -ne $expected) { throw "Manifest must contain exactly $expected skills." }
 $seen = @{}
 $numbers = @{}
 $skillsRoot = Join-Path $root 'skills'
 $folders = @(Get-ChildItem -LiteralPath $skillsRoot -Directory -Force)
-if ($folders.Count -ne 300) { throw 'Expected exactly 300 immediate skill directories.' }
+if ($folders.Count -ne $expected) { throw "Expected exactly $expected immediate skill directories." }
 foreach ($s in $skills) {
     if ($timer.Elapsed.TotalSeconds -gt 60 -or [Diagnostics.Process]::GetCurrentProcess().WorkingSet64 -gt 536870912) { throw 'BLOCKED_RESOURCE_LIMIT: validation time or memory cap.' }
     $name = [string]$s.name
@@ -22,7 +23,7 @@ foreach ($s in $skills) {
     if ($seen.ContainsKey($name) -or $numbers.ContainsKey([string]$s.number)) { throw 'Duplicate name or source number.' }
     $seen[$name] = $true
     $numbers[[string]$s.number] = $true
-    if ($s.number -lt 1 -or $s.number -gt 300) { throw 'Out-of-range source number.' }
+    if ($s.number -lt 1 -or $s.number -gt $expected) { throw 'Out-of-range source number.' }
     if ($s.path -cne "skills/$name/SKILL.md") { throw "Unsafe or unexpected path for $name" }
     $folder = Join-Path $skillsRoot $name
     $fi = Get-Item -LiteralPath $folder -Force
@@ -50,7 +51,7 @@ foreach ($s in $skills) {
 }
 foreach ($folder in $folders) { if (-not $seen.ContainsKey($folder.Name)) { throw "Unexpected folder: $($folder.Name)" } }
 $files = @(Get-ChildItem -LiteralPath $skillsRoot -Recurse -File -Force)
-if ($files.Count -ne 300) { throw 'Unexpected supporting files inside skills.' }
+if ($files.Count -ne $expected) { throw 'Unexpected supporting files inside skills.' }
 [pscustomobject]@{
     Result = 'PASS'; Skills = $skills.Count; Frontmatter = 'Generated YAML subset checked'
     Integrity = 'SHA256 verified'; BehavioralEvaluation = 'NOT_RUN'

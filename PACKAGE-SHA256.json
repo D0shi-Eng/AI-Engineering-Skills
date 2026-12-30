@@ -4,14 +4,19 @@
   "selfExcluded": true,
   "files": [
     {
+      "path": ".claude-plugin/marketplace.json",
+      "bytes": 15798,
+      "sha256": "bfd002f2f45a711e627921919ba014db7750b107516b250b2a88edb3eec698da"
+    },
+    {
       "path": ".gitattributes",
       "bytes": 8,
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     {
       "path": ".github/workflows/checks.yml",
-      "bytes": 960,
-      "sha256": "178d41a35764b140f431cc44bc0cc300796908d8200b8a6c795a6e85c86f0545"
+      "bytes": 956,
+      "sha256": "dc7ad75b350a0c3438c7c7c81c1a48b8d6ec1d7b9a72c3dce728ea81326de46f"
     },
     {
       "path": ".gitignore",
@@ -30,8 +35,8 @@
     },
     {
       "path": "CATALOG-AR.md",
-      "bytes": 36111,
-      "sha256": "c356310c661938210b26fd2023c411e8f3d771d353ed3fa14a5cf80758295344"
+      "bytes": 36489,
+      "sha256": "bd64d875fe2cb7d1a5842403aa07789226a97f42127f31208788818d45617f1d"
     },
     {
       "path": "CLAUDE.md",
@@ -45,18 +50,18 @@
     },
     {
       "path": "README.ar.md",
-      "bytes": 20312,
-      "sha256": "cb56f884e22ffda89b50d7d8330d4221fa51efce3b8bec8ad9aedd1df5aebe98"
+      "bytes": 20689,
+      "sha256": "6cd8d545d54db55285a75ba98e06605d712cca12098c6dd6c2ca15d2f360552f"
     },
     {
       "path": "README.md",
-      "bytes": 16285,
-      "sha256": "2bf82fb3a02a074a112c909cdf11d995e397b162df57467e072abd59ac2cfdcc"
+      "bytes": 16163,
+      "sha256": "8a3b02bcd1bbd2a8271668f6e943a4f7995ba9a77506699ee015c5e09f3bdc87"
     },
     {
       "path": "SKILLS-MANIFEST.json",
-      "bytes": 247348,
-      "sha256": "2d41f5040d55976b1112b90c6714880b8d62b734b5431427b326adc0ff226c61"
+      "bytes": 247593,
+      "sha256": "c1481338cd369e22f015c1e3d0abcde1052ed6134ff2083979b6be8a1f9ed414"
     },
     {
       "path": "VALIDATION-REPORT.json",
@@ -65,13 +70,13 @@
     },
     {
       "path": "Validate-Skills.ps1",
-      "bytes": 3966,
-      "sha256": "83c8b79cd0d3cf38f921b38972b58a57d54dcca821f65bfcd5aa7d0e4d3e059e"
+      "bytes": 4043,
+      "sha256": "e902ba423fc5e831cbae33f7d702a7956d071fb7ff20f6d0bf9291f7aecb832e"
     },
     {
       "path": "assets/architecture.svg",
       "bytes": 11956,
-      "sha256": "94945320ec373effd394c67f619b536d561d3bbff0c9b38860bdf0659e186d59"
+      "sha256": "ef88cc6521645afdb77d15686183d6372e428e3dac1322beec1f9b15ae7ae51f"
     },
     {
       "path": "skills/ablation-study/SKILL.md",
@@ -467,6 +472,11 @@
       "path": "skills/dependency-security-audit/SKILL.md",
       "bytes": 1859,
       "sha256": "3387722dced32a2dcfccbc5ba5fb3494e4e238cfe2e5231f441aafdc8370b0ec"
+    },
+    {
+      "path": "skills/dependency-update-triage/SKILL.md",
+      "bytes": 4468,
+      "sha256": "4880eb4cbaa13cab1d0e4e46df6c5a4ae205220c8c6aee4beef8f97c582a762e"
     },
     {
       "path": "skills/design-patterns/SKILL.md",
@@ -1209,6 +1219,11 @@
       "sha256": "ae8e5b0f73899da74a38c1cd27e94b50c9cedf580b0dd5a301812b380ccfa498"
     },
     {
+      "path": "skills/rtl-localization/SKILL.md",
+      "bytes": 3605,
+      "sha256": "44e91e960357f2590180ac179137f8bf19a856dcb9020ac2ba7e251ffd88836b"
+    },
+    {
       "path": "skills/rust-engineering/SKILL.md",
       "bytes": 2252,
       "sha256": "4bc84a717abf7b17165ec59a862fcc99b64063d8574af765196437b6a665d9c3"
@@ -1287,6 +1302,11 @@
       "path": "skills/semiconductor-architecture/SKILL.md",
       "bytes": 1884,
       "sha256": "0ee4043e13b6818875bdf75133170cc2a94db0a1066ae0a62e35554c9f0a05c1"
+    },
+    {
+      "path": "skills/session-handoff/SKILL.md",
+      "bytes": 3114,
+      "sha256": "b1e64e60037a3918141dd6459d2846d9c4fd969a8a3e4a5ffe1f5483cab1a3e3"
     },
     {
       "path": "skills/shader-programming/SKILL.md",
@@ -1499,6 +1519,11 @@
       "sha256": "b479e75aa0cc998f1e93bd93e804fa6991f407c22ad3bc3b6011233cbc1c3b97"
     },
     {
+      "path": "skills/vacuous-test-detection/SKILL.md",
+      "bytes": 3909,
+      "sha256": "4e42175df75406b16fb43b7d5f6b91b1ebeebf8e78212484ecf9bf2e6a447662"
+    },
+    {
       "path": "skills/video-compositing/SKILL.md",
       "bytes": 1724,
       "sha256": "5a97b4923cc9c969571f8326ec345a68e26393fc0d29923492546ce0b495631a"
@@ -1575,18 +1600,23 @@
     },
     {
       "path": "tools/build_skills.py",
-      "bytes": 11038,
-      "sha256": "45d06a554011061c1b525389a9540004b1c2a6df0627a23ad115a2cad4671a6d"
+      "bytes": 15127,
+      "sha256": "036bef27e15eb925c5ac504a6ffe49d4b40433854950175cd3fe3ff7e09ebb23"
     },
     {
       "path": "tools/eval/README.ar.md",
-      "bytes": 6116,
-      "sha256": "bf9ff719281e6ac7431f7c33b297caf2fc8495634b95f2a1125bd29ca85ce964"
+      "bytes": 6690,
+      "sha256": "a5b715f837f5bb96ea472e102b06130151e4f30867482abba9109461af648135"
     },
     {
       "path": "tools/eval/README.md",
-      "bytes": 4866,
-      "sha256": "58861890d2787f2c2a7474c0f01b7907e801e180f346838c5548f60bd529b5ed"
+      "bytes": 5249,
+      "sha256": "52a08d4fca81be05d2f072b827967ce6cce3587c65ba52918b3874f313d33343"
+    },
+    {
+      "path": "tools/eval/ab_tasks.json",
+      "bytes": 3900,
+      "sha256": "90c10a8647409d4b7e027fef00a3be2ebbe8649a12e2657cc48c27cea79caade"
     },
     {
       "path": "tools/eval/baseline/heldout_cases-lexical.json",
@@ -1607,6 +1637,11 @@
       "path": "tools/eval/quality_tasks.jsonl",
       "bytes": 11898,
       "sha256": "92e84785ba2f8f84d84877bd98a75cc7a1360ad79dfc47fb2fca6e49e21a3763"
+    },
+    {
+      "path": "tools/eval/results/ab-eval.json",
+      "bytes": 155077,
+      "sha256": "d6fb9fb3b791bef52d6602cbb2aaf66bbbaee2bdf3f4224d116ae8d38a84f1f5"
     },
     {
       "path": "tools/eval/results/heldout_cases-claude-cli-haiku.json",
@@ -1729,6 +1764,16 @@
       "sha256": "2824cdf93d2b9b5e2493f098bacbc70211a3c09f223993fd51907e6db2437ea0"
     },
     {
+      "path": "tools/eval/results/v2_2_cases-claude-cli-haiku.json",
+      "bytes": 5909,
+      "sha256": "ab4d695bf504e3092be1705a652cb2e2e95592688bd894085b7007d493921cee"
+    },
+    {
+      "path": "tools/eval/run_ab_eval.py",
+      "bytes": 2139,
+      "sha256": "9f8e53f825172cee3afbf4bf7010e711f45d4b1a31656856cf6c84b7af2e4204"
+    },
+    {
       "path": "tools/eval/run_quality_eval.py",
       "bytes": 7185,
       "sha256": "39509118409d10b92d4cb00e774fb37a895f87768e9b41b1378257e2b6fcdc2c"
@@ -1742,6 +1787,11 @@
       "path": "tools/eval/trigger_cases.tsv",
       "bytes": 29750,
       "sha256": "bfa00cd9aae4a63f7257fdaf2633149a05307ff66809aa95d63726ce98662691"
+    },
+    {
+      "path": "tools/eval/v2_2_cases.tsv",
+      "bytes": 2351,
+      "sha256": "eda6d3b5242597e406679be770239ba49fece1d315d0ede5771b62396a713d0d"
     },
     {
       "path": "tools/skill-src/01-software-systems.txt",
